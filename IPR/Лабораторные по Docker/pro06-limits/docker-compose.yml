@@ -1,0 +1,15 @@
+services:
+  cpu:
+    image: python:3.8-slim
+    command: ["python", "/load.py", "cpu"]
+    volumes: ["./load.py:/load.py:ro"]
+    mem_limit: 128m
+    memswap_limit: 128m
+    cpus: 0.5
+  memory:
+    image: python:3.8-slim
+    command: ["python", "/load.py", "memory"]
+    volumes: ["./load.py:/load.py:ro"]
+    mem_limit: 128m
+    memswap_limit: 128m
+    cpus: 0.5

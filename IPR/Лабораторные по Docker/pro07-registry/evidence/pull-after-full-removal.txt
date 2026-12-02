@@ -1,0 +1,22 @@
+1: Pulling from hse-pro-web
+3497824eada5: Pulling fs layer
+030d7bdc20a6: Pulling fs layer
+352a5381a73d: Pulling fs layer
+3971691a3637: Pulling fs layer
+a3f1dfe736c5: Pulling fs layer
+2f4e87c687d0: Pulling fs layer
+302e3ee49805: Pulling fs layer
+1d66c25721ee: Pulling fs layer
+3497824eada5: Already exists
+3971691a3637: Already exists
+302e3ee49805: Already exists
+030d7bdc20a6: Already exists
+352a5381a73d: Already exists
+a3f1dfe736c5: Already exists
+1d66c25721ee: Already exists
+2f4e87c687d0: Already exists
+44136fa355b3: Already exists
+dfac1c1d017d: Download complete
+Digest: sha256:c26697d39cd204489e3c01235a0c922a2ef8154605571da15d3932e1a5120478
+Status: Downloaded newer image for localhost:5000/hse-pro-web:1
+localhost:5000/hse-pro-web:1

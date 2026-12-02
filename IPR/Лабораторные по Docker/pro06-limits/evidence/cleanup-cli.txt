@@ -1,0 +1,3 @@
+hse-pro06-cpu
+hse-pro06-memory
+hse-pro06-evidence

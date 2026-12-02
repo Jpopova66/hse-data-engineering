@@ -1,0 +1,4 @@
+NAME                IMAGE                COMMAND                  SERVICE   CREATED              STATUS                        PORTS
+hse-pro03-cache-1   redis:7-alpine       "docker-entrypoint.s…"   cache     About a minute ago   Up About a minute (healthy)   6379/tcp
+hse-pro03-db-1      postgres:16-alpine   "docker-entrypoint.s…"   db        About a minute ago   Up About a minute (healthy)   5432/tcp
+hse-pro03-web-1     hse-pro-web:1        "gunicorn --bind 0.0…"   web       About a minute ago   Up About a minute             127.0.0.1:18103->5001/tcp

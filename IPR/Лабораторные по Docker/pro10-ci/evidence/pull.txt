@@ -1,0 +1,25 @@
+37c2860f6d991600a95ebbcfdf6e35e272e19597: Pulling from juliapo66/hse-docker-pro-ci
+302e3ee49805: Pulling fs layer
+3d41224655c3: Pulling fs layer
+97311a5f196a: Pulling fs layer
+a3f1dfe736c5: Pulling fs layer
+3971691a3637: Pulling fs layer
+030d7bdc20a6: Pulling fs layer
+39ed2dc9c270: Pulling fs layer
+5ba725f96619: Pulling fs layer
+302e3ee49805: Already exists
+3971691a3637: Already exists
+a3f1dfe736c5: Already exists
+030d7bdc20a6: Already exists
+6f3edd249363: Download complete
+3d41224655c3: Download complete
+3d41224655c3: Pull complete
+39ed2dc9c270: Download complete
+5ba725f96619: Download complete
+97311a5f196a: Download complete
+5ba725f96619: Pull complete
+97311a5f196a: Pull complete
+39ed2dc9c270: Pull complete
+Digest: sha256:08de00601c8381bf108b836c4ea7be911bc0208b9ac955ed711ab5ceda334db1
+Status: Downloaded newer image for juliapo66/hse-docker-pro-ci:37c2860f6d991600a95ebbcfdf6e35e272e19597
+docker.io/juliapo66/hse-docker-pro-ci:37c2860f6d991600a95ebbcfdf6e35e272e19597

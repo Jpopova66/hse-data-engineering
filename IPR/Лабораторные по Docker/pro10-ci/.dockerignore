@@ -1,0 +1,6 @@
+.git
+.env
+backups
+evidence
+__pycache__
+*.tar

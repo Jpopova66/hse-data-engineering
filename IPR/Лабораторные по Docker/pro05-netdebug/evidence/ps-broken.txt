@@ -1,0 +1,4 @@
+CONTAINER ID   IMAGE                COMMAND                  CREATED              STATUS                        PORTS                       NAMES
+9bf433ce193c   hse-pro-web:1        "gunicorn --bind 0.0…"   About a minute ago   Up About a minute             127.0.0.1:18103->5001/tcp   hse-pro03-web-1
+5a85c96bb82d   postgres:16-alpine   "docker-entrypoint.s…"   About a minute ago   Up About a minute (healthy)                               hse-pro03-db-1
+5e5a888e9617   redis:7-alpine       "docker-entrypoint.s…"   About a minute ago   Up About a minute (healthy)   6379/tcp                    hse-pro03-cache-1

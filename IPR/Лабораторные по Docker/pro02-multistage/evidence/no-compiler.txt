@@ -1,0 +1,2 @@
+gcc-absent
+2.9.9 (dt dec pq3 ext lo64)

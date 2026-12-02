@@ -1,0 +1,48 @@
+ Image registry:2 Pulling
+ 6d464ea18732 Pulling fs layer 0B
+ 3493bf46cdec Pulling fs layer 0B
+ 8e82f80af0de Pulling fs layer 0B
+ 44cf07d57ee4 Pulling fs layer 0B
+ bbbdd6c6894b Pulling fs layer 0B
+ 32a76c78501f Download complete 0B
+ b537bf6d1146 Download complete 0B
+ 3493bf46cdec Download complete 0B
+ 8e82f80af0de Downloading 1.049MB
+ 6d464ea18732 Download complete 0B
+ 8e82f80af0de Downloading 1.049MB
+ 8e82f80af0de Downloading 2.097MB
+ 8e82f80af0de Downloading 4.194MB
+ 8e82f80af0de Downloading 5.243MB
+ bbbdd6c6894b Download complete 0B
+ 8e82f80af0de Download complete 0B
+ 44cf07d57ee4 Downloading 1.049MB
+ 44cf07d57ee4 Downloading 1.049MB
+ 44cf07d57ee4 Downloading 2.097MB
+ 44cf07d57ee4 Downloading 2.097MB
+ 44cf07d57ee4 Downloading 2.097MB
+ 44cf07d57ee4 Downloading 3.146MB
+ 44cf07d57ee4 Downloading 3.418MB
+ 44cf07d57ee4 Download complete 0B
+ 44cf07d57ee4 Extracting 1B
+ bbbdd6c6894b Extracting 1B
+ 44cf07d57ee4 Pull complete 0B
+ bbbdd6c6894b Extracting 1B
+ bbbdd6c6894b Pull complete 0B
+ 8e82f80af0de Extracting 1B
+ 8e82f80af0de Extracting 1B
+ 3493bf46cdec Pull complete 0B
+ 6d464ea18732 Pull complete 0B
+ 8e82f80af0de Pull complete 0B
+ Image registry:2 Pulled
+ Network hse-pro07_default Creating
+ Network hse-pro07_default Creating
+ Volume hse-pro07_registry-data Creating
+ Volume hse-pro07_registry-data Creating
+ Volume hse-pro07_registry-data Created
+ Volume hse-pro07_registry-data Created
+ Network hse-pro07_default Created
+ Network hse-pro07_default Created
+ Container hse-pro07-registry-1 Creating
+ Container hse-pro07-registry-1 Created
+ Container hse-pro07-registry-1 Starting
+ Container hse-pro07-registry-1 Started

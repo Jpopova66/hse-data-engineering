@@ -1,0 +1,39 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile.entrypoint
+#1 transferring dockerfile: 130B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load metadata for docker.io/library/alpine:latest
+#2 DONE 0.0s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 2B done
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 27B done
+#4 DONE 0.0s
+
+#5 [1/3] FROM docker.io/library/alpine:latest@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+#5 resolve docker.io/library/alpine:latest@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf 0.0s done
+#5 DONE 0.0s
+
+#6 [2/3] WORKDIR /app
+#6 CACHED
+
+#7 [3/3] COPY --chmod=755 app.sh .
+#7 CACHED
+
+#8 exporting to image
+#8 exporting layers done
+#8 exporting manifest sha256:4354286adb74b1396624a6499254ab8f1c1f6fa99a3690cf0f01c70d4226e1ac 0.0s done
+#8 exporting config sha256:f74e1da4e3b0e8563b98946c31ea6d5b2ceea076f4b262eb960a6ae3888ca42a 0.0s done
+#8 exporting attestation manifest sha256:7f7e75acfc0aa6c7467fab52baa17188e1ac71c23111892e5562e1d23db946a1
+#8 exporting attestation manifest sha256:7f7e75acfc0aa6c7467fab52baa17188e1ac71c23111892e5562e1d23db946a1 0.0s done
+#8 exporting manifest list sha256:0bfa65cf0f0e6be8f76d18a4cbd1c79422869418d531910b9f06deb92bb93f8b 0.0s done
+#8 naming to docker.io/library/hse-pro08:entrypoint done
+#8 unpacking to docker.io/library/hse-pro08:entrypoint 0.0s done
+#8 DONE 0.2s
+
+View build details: docker-desktop://dashboard/build/desktop-linux/desktop-linux/6q9h699l5dr5k4qr2cmt0d0gj

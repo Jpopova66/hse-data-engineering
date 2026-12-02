@@ -1,0 +1,129 @@
+{
+  "name": "hse-pro09",
+  "networks": {
+    "default": {
+      "name": "hse-pro09_default",
+      "ipam": {}
+    }
+  },
+  "services": {
+    "cache": {
+      "restart": "always",
+      "cpus": 0.5,
+      "command": [
+        "redis-server",
+        "--appendonly",
+        "yes",
+        "--appendfsync",
+        "always"
+      ],
+      "entrypoint": null,
+      "image": "redis:7-alpine",
+      "mem_limit": "134217728",
+      "networks": {
+        "default": null
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "cache-data",
+          "target": "/data",
+          "volume": {}
+        }
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD",
+          "redis-cli",
+          "ping"
+        ],
+        "timeout": "3s",
+        "interval": "2s",
+        "retries": 30
+      }
+    },
+    "db": {
+      "restart": "always",
+      "cpus": 0.5,
+      "command": null,
+      "entrypoint": null,
+      "environment": {
+        "POSTGRES_DB": "mydb",
+        "POSTGRES_PASSWORD": "REDACTED",
+        "DB_PASSWORD": "REDACTED"
+      },
+      "image": "postgres:16-alpine",
+      "mem_limit": "268435456",
+      "networks": {
+        "default": null
+      },
+      "volumes": [
+        {
+          "type": "volume",
+          "source": "db-data",
+          "target": "/var/lib/postgresql/data",
+          "volume": {}
+        },
+        {
+          "type": "bind",
+          "source": "D:\\\u00d0\u2019\u00d0\u00a8\u00d0\u00ad\\Docker\\pro\\pro09-override\\init.sql",
+          "target": "/docker-entrypoint-initdb.d/init.sql",
+          "read_only": true,
+          "bind": {}
+        }
+      ],
+      "healthcheck": {
+        "test": [
+          "CMD-SHELL",
+          "pg_isready -U postgres -d mydb"
+        ],
+        "timeout": "3s",
+        "interval": "2s",
+        "retries": 30
+      }
+    },
+    "web": {
+      "restart": "always",
+      "cpus": 0.5,
+      "command": null,
+      "entrypoint": null,
+      "environment": {
+        "CACHE_HOST": "cache",
+        "DB_PASSWORD": "REDACTED",
+        "POSTGRES_PASSWORD": "REDACTED"
+      },
+      "image": "localhost:5000/hse-pro-web:1",
+      "mem_limit": "134217728",
+      "networks": {
+        "default": null
+      },
+      "depends_on": {
+        "cache": {
+          "condition": "service_healthy",
+          "required": true
+        },
+        "db": {
+          "condition": "service_healthy",
+          "required": true
+        }
+      },
+      "ports": [
+        {
+          "mode": "ingress",
+          "host_ip": "127.0.0.1",
+          "target": 5001,
+          "published": "18110",
+          "protocol": "tcp"
+        }
+      ]
+    }
+  },
+  "volumes": {
+    "cache-data": {
+      "name": "hse-pro09_cache-data"
+    },
+    "db-data": {
+      "name": "hse-pro09_db-data"
+    }
+  }
+}

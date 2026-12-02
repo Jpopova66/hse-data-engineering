@@ -1,0 +1,1 @@
+["juliapo66/hse-docker-pro-ci@sha256:08de00601c8381bf108b836c4ea7be911bc0208b9ac955ed711ab5ceda334db1"]

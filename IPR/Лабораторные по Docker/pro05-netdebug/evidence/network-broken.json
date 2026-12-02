@@ -1,0 +1,64 @@
+[
+    {
+        "Name": "hse-pro03_default",
+        "Id": "a4523962097662553dc070733d00d945013fef2fbc3a0e81bd6870ff5e75c158",
+        "Created": "2026-12-02T17:22:29.906990367Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.22.0.0/16",
+                    "Gateway": "172.22.0.1"
+                }
+            ]
+        },
+        "Internal": false,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "095950c8b46a60ced0a71adeb184e79e9a8b7df9812eb56adcc61dabbd93c277",
+            "com.docker.compose.network": "default",
+            "com.docker.compose.project": "hse-pro03",
+            "com.docker.compose.version": "5.7.0"
+        },
+        "Containers": {
+            "5e5a888e9617dc86f206475204b029c286955bcd800be281f38ef8372d4df457": {
+                "Name": "hse-pro03-cache-1",
+                "EndpointID": "3a50e158ef7cf11c86a41ad7c95442e9f2f4276bd4b26bd5701c003152d9920e",
+                "MacAddress": "82:f7:4c:8e:33:46",
+                "IPv4Address": "172.22.0.2/16",
+                "IPv6Address": ""
+            },
+            "9bf433ce193c417e315cd0549b25db5c6e656cfcb955fb702c0cc2e901e0e168": {
+                "Name": "hse-pro03-web-1",
+                "EndpointID": "d92ee6d7a279f281e0c960590972c5ab88bf0e2b7319dd6c256d9a46d682c9d3",
+                "MacAddress": "b6:d9:3f:2a:01:3b",
+                "IPv4Address": "172.22.0.4/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.22.0.0/16": {
+                        "IPsInUse": 5,
+                        "DynamicIPsAvailable": 65531
+                    }
+                }
+            }
+        }
+    }
+]

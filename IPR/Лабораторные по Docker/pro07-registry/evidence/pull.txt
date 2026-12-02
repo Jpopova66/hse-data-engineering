@@ -1,0 +1,4 @@
+1: Pulling from hse-pro-web
+Digest: sha256:c26697d39cd204489e3c01235a0c922a2ef8154605571da15d3932e1a5120478
+Status: Downloaded newer image for localhost:5000/hse-pro-web:1
+localhost:5000/hse-pro-web:1

@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    image: hse-pro-dev:1
+    volumes: ["./app.py:/app/app.py:ro"]
+    environment:
+      FLASK_DEBUG: "1"
+    command: ["flask", "--app", "app", "run", "--debug", "--host=0.0.0.0", "--port=5001"]
+    ports: ["127.0.0.1:18109:5001"]

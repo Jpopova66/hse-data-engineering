@@ -1,0 +1,122 @@
+ Image hse-pro-web:1 Building
+#1 [internal] load local bake definitions
+#1 reading from stdin 525B 0.0s done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 235B 0.0s done
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/python:3.8-slim
+#3 DONE 0.0s
+
+#4 [internal] load .dockerignore
+#4 transferring context: 91B 0.0s done
+#4 DONE 0.1s
+
+#5 [internal] load build context
+#5 transferring context: 1.06kB 0.0s done
+#5 DONE 0.1s
+
+#6 [1/5] FROM docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f
+#6 resolve docker.io/library/python:3.8-slim@sha256:1d52838af602b4b5a831beb13a0e4d073280665ea7be7f69ce2382f29c5a613f 0.0s done
+#6 DONE 0.0s
+
+#7 [2/5] WORKDIR /app
+#7 CACHED
+
+#8 [3/5] COPY requirements.txt .
+#8 DONE 0.1s
+
+#9 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#9 3.210 Collecting Flask==3.0.3
+#9 3.466   Downloading flask-3.0.3-py3-none-any.whl (101 kB)
+#9 3.608      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 101.7/101.7 kB 997.8 kB/s eta 0:00:00
+#9 4.026 Collecting psycopg2-binary==2.9.9
+#9 4.096   Downloading psycopg2_binary-2.9.9-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.0 MB)
+#9 4.573      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.0/3.0 MB 6.4 MB/s eta 0:00:00
+#9 4.784 Collecting redis==5.0.8
+#9 4.848   Downloading redis-5.0.8-py3-none-any.whl (255 kB)
+#9 4.890      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 255.6/255.6 kB 6.4 MB/s eta 0:00:00
+#9 4.999 Collecting gunicorn==22.0.0
+#9 5.059   Downloading gunicorn-22.0.0-py3-none-any.whl (84 kB)
+#9 5.068      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 84.4/84.4 kB 14.0 MB/s eta 0:00:00
+#9 5.164 Collecting blinker>=1.6.2
+#9 5.234   Downloading blinker-1.8.2-py3-none-any.whl (9.5 kB)
+#9 5.404 Collecting importlib-metadata>=3.6.0
+#9 5.470   Downloading importlib_metadata-8.5.0-py3-none-any.whl (26 kB)
+#9 5.590 Collecting Werkzeug>=3.0.0
+#9 5.656   Downloading werkzeug-3.0.6-py3-none-any.whl (227 kB)
+#9 5.676      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 228.0/228.0 kB 13.4 MB/s eta 0:00:00
+#9 5.779 Collecting click>=8.1.3
+#9 5.843   Downloading click-8.1.8-py3-none-any.whl (98 kB)
+#9 5.855      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 98.2/98.2 kB 10.4 MB/s eta 0:00:00
+#9 5.950 Collecting Jinja2>=3.1.2
+#9 6.012   Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#9 6.030      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 134.9/134.9 kB 12.7 MB/s eta 0:00:00
+#9 6.112 Collecting itsdangerous>=2.1.2
+#9 6.174   Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#9 6.270 Collecting async-timeout>=4.0.3
+#9 6.330   Downloading async_timeout-5.0.1-py3-none-any.whl (6.2 kB)
+#9 6.447 Collecting packaging
+#9 6.511   Downloading packaging-26.2-py3-none-any.whl (100 kB)
+#9 6.522      ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 100.2/100.2 kB 14.2 MB/s eta 0:00:00
+#9 6.662 Collecting zipp>=3.20
+#9 6.732   Downloading zipp-3.20.2-py3-none-any.whl (9.2 kB)
+#9 7.044 Collecting MarkupSafe>=2.0
+#9 7.112   Downloading MarkupSafe-2.1.5-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (26 kB)
+#9 7.372 Installing collected packages: zipp, psycopg2-binary, packaging, MarkupSafe, itsdangerous, click, blinker, async-timeout, Werkzeug, redis, Jinja2, importlib-metadata, gunicorn, Flask
+#9 8.607 Successfully installed Flask-3.0.3 Jinja2-3.1.6 MarkupSafe-2.1.5 Werkzeug-3.0.6 async-timeout-5.0.1 blinker-1.8.2 click-8.1.8 gunicorn-22.0.0 importlib-metadata-8.5.0 itsdangerous-2.2.0 packaging-26.2 psycopg2-binary-2.9.9 redis-5.0.8 zipp-3.20.2
+#9 8.607 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+#9 8.968
+#9 8.968 [notice] A new release of pip is available: 23.0.1 -> 25.0.1
+#9 8.968 [notice] To update, run: pip install --upgrade pip
+#9 DONE 9.3s
+
+#10 [5/5] COPY app.py .
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers
+#11 exporting layers 1.5s done
+#11 exporting manifest sha256:98b7064658d61fbe2b2ef3576a51518f774f25faeaa0a1b4781cb8a83da538c2 0.0s done
+#11 exporting config sha256:d1228a77ac7109c49fffcdd3af203a2f773df9b5dc196bc51e281edf8ca64777 0.0s done
+#11 exporting attestation manifest sha256:f75a69b240d2e5a91a09958d40eaf088783370037fea169acceef4551deeb9e2 0.0s done
+#11 exporting manifest list sha256:c26697d39cd204489e3c01235a0c922a2ef8154605571da15d3932e1a5120478 0.0s done
+#11 naming to docker.io/library/hse-pro-web:1
+#11 naming to docker.io/library/hse-pro-web:1 done
+#11 unpacking to docker.io/library/hse-pro-web:1
+#11 unpacking to docker.io/library/hse-pro-web:1 0.5s done
+#11 DONE 2.2s
+
+#12 resolving provenance for metadata file
+#12 DONE 0.0s
+ Image hse-pro-web:1 Built
+ Network hse-pro03_default Creating
+ Volume hse-pro03_db-data Creating
+ Volume hse-pro03_db-data Creating
+ Volume hse-pro03_cache-data Creating
+ Network hse-pro03_default Creating
+ Volume hse-pro03_cache-data Creating
+ Volume hse-pro03_cache-data Created
+ Volume hse-pro03_cache-data Created
+ Volume hse-pro03_db-data Created
+ Volume hse-pro03_db-data Created
+ Network hse-pro03_default Created
+ Network hse-pro03_default Created
+ Container hse-pro03-db-1 Creating
+ Container hse-pro03-cache-1 Creating
+ Container hse-pro03-db-1 Created
+ Container hse-pro03-cache-1 Created
+ Container hse-pro03-web-1 Creating
+ Container hse-pro03-web-1 Created
+ Container hse-pro03-cache-1 Starting
+ Container hse-pro03-db-1 Starting
+ Container hse-pro03-cache-1 Started
+ Container hse-pro03-cache-1 Waiting
+ Container hse-pro03-db-1 Started
+ Container hse-pro03-db-1 Waiting
+ Container hse-pro03-cache-1 Healthy
+ Container hse-pro03-db-1 Healthy
+ Container hse-pro03-web-1 Starting
+ Container hse-pro03-web-1 Started

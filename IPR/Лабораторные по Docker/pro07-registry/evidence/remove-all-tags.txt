@@ -1,0 +1,3 @@
+Untagged: localhost:5000/hse-pro-web:1
+Untagged: hse-pro-web:1
+Deleted: sha256:c26697d39cd204489e3c01235a0c922a2ef8154605571da15d3932e1a5120478

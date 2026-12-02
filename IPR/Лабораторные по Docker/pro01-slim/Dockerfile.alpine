@@ -1,0 +1,7 @@
+FROM python:3.8-alpine
+WORKDIR /app
+COPY requirements.txt .
+RUN apk add --no-cache libpq && apk add --no-cache --virtual .build-deps gcc musl-dev postgresql-dev && pip install --no-cache-dir --no-compile -r requirements.txt && apk del .build-deps
+COPY app.py .
+EXPOSE 5001
+CMD ["gunicorn", "--bind", "0.0.0.0:5001", "app:app"]

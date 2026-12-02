@@ -1,0 +1,4 @@
+IMAGE              ID             DISK USAGE   CONTENT SIZE   EXTRA
+hse-pro01:alpine   012c5353c0ac        109MB         27.4MB
+hse-pro01:full     aa972c870dcd       1.48GB          381MB
+hse-pro01:slim     135980672eca        222MB         55.1MB

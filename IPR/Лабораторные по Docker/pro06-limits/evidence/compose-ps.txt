@@ -1,0 +1,3 @@
+NAME                 IMAGE             COMMAND                  SERVICE   CREATED         STATUS                       PORTS
+hse-pro06-cpu-1      python:3.8-slim   "python /load.py cpu"    cpu       6 seconds ago   Up 5 seconds
+hse-pro06-memory-1   python:3.8-slim   "python /load.py mem…"   memory    6 seconds ago   Exited (137) 4 seconds ago
