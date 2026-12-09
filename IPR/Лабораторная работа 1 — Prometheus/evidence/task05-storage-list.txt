@@ -1,0 +1,7 @@
+total 36
+drwxrwxr-x    4 nobody   nobody        4096 Dec  9 17:07 .
+drwxr-xr-x    1 root     root          4096 Dec  9 17:07 ..
+drwxr-xr-x    2 nobody   nobody        4096 Dec  9 17:07 chunks_head
+-rw-r--r--    1 nobody   nobody           0 Dec  9 17:07 lock
+-rw-r--r--    1 nobody   nobody       20001 Dec  9 17:13 queries.active
+drwxr-xr-x    2 nobody   nobody        4096 Dec  9 17:07 wal

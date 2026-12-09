@@ -1,0 +1,9 @@
+NAME                                      IMAGE                                                   COMMAND                  SERVICE             CREATED         STATUS                   PORTS
+hse-monitoring-lab1-alertmanager-1        prom/alertmanager:v0.29.0                               "/bin/alertmanager -…"   alertmanager        5 minutes ago   Up 5 minutes             127.0.0.1:9093->9093/tcp
+hse-monitoring-lab1-app-1                 hse-monitoring-lab1-app                                 "python app.py"          app                 5 minutes ago   Up 5 minutes             127.0.0.1:5001->5001/tcp
+hse-monitoring-lab1-blackbox-1            prom/blackbox-exporter:v0.27.0                          "/bin/blackbox_expor…"   blackbox            5 minutes ago   Up 5 minutes             9115/tcp
+hse-monitoring-lab1-db-1                  postgres:16                                             "docker-entrypoint.s…"   db                  5 minutes ago   Up 5 minutes (healthy)   5432/tcp
+hse-monitoring-lab1-grafana-1             grafana/grafana:13.3                                    "/run.sh"                grafana             5 minutes ago   Up 5 minutes             127.0.0.1:3000->3000/tcp
+hse-monitoring-lab1-node-exporter-1       prom/node-exporter:v1.13.1                              "/bin/node_exporter …"   node-exporter       5 minutes ago   Up 5 minutes             9100/tcp
+hse-monitoring-lab1-postgres-exporter-1   quay.io/prometheuscommunity/postgres-exporter:v0.17.1   "/bin/postgres_expor…"   postgres-exporter   5 minutes ago   Up 4 minutes             9187/tcp
+hse-monitoring-lab1-prometheus-1          prom/prometheus:v3.8.0                                  "/bin/prometheus --c…"   prometheus          5 minutes ago   Up 5 minutes             127.0.0.1:9090->9090/tcp

@@ -1,0 +1,40 @@
+{
+  "pg_up": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "pg_up",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres"
+          },
+          "value": [
+            1796836432.782,
+            "0"
+          ]
+        }
+      ]
+    }
+  },
+  "exporter_up": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "up",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres"
+          },
+          "value": [
+            1796836434.837,
+            "1"
+          ]
+        }
+      ]
+    }
+  }
+}

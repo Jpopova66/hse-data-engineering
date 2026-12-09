@@ -1,0 +1,20 @@
+prometheus-1  | time=2026-12-09T17:07:34.850Z level=INFO source=memlimit.go:198 msg="GOMEMLIMIT is updated" component=automemlimit package=github.com/KimMachineGun/automemlimit/memlimit GOMEMLIMIT=30051905126 previous=9223372036854775807
+prometheus-1  | time=2026-12-09T17:07:34.850Z level=INFO source=main.go:781 msg="Starting Prometheus Server" mode=server version="(version=3.8.0, branch=HEAD, revision=e44ed351cdf0181f9fde56ba096f4d949f9e295d)"
+prometheus-1  | time=2026-12-09T17:07:34.850Z level=INFO source=main.go:786 msg="operational information" build_context="(go=go1.25.4, platform=linux/amd64, user=root@e0c39c41863e, date=20251202-09:08:25, tags=netgo,builtinassets)" host_details="(Linux 6.18.33.2-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Thu Jun 18 21:54:43 UTC 2026 x86_64 da12b202f9c1 localdomain)" fd_limits="(soft=1048576, hard=1048576)" vm_limits="(soft=unlimited, hard=unlimited)"
+prometheus-1  | time=2026-12-09T17:07:34.852Z level=INFO source=web.go:663 msg="Start listening for connections" component=web address=0.0.0.0:9090
+prometheus-1  | time=2026-12-09T17:07:34.858Z level=INFO source=main.go:1301 msg="Starting TSDB ..."
+prometheus-1  | time=2026-12-09T17:07:34.862Z level=INFO source=tls_config.go:354 msg="Listening on" component=web address=[::]:9090
+prometheus-1  | time=2026-12-09T17:07:34.862Z level=INFO source=tls_config.go:357 msg="TLS is disabled." component=web http2=false address=[::]:9090
+prometheus-1  | time=2026-12-09T17:07:34.865Z level=INFO source=head.go:666 msg="Replaying on-disk memory mappable chunks if any" component=tsdb
+prometheus-1  | time=2026-12-09T17:07:34.865Z level=INFO source=head.go:752 msg="On-disk memory mappable chunks replay completed" component=tsdb duration=9.649µs
+prometheus-1  | time=2026-12-09T17:07:34.865Z level=INFO source=head.go:760 msg="Replaying WAL, this may take a while" component=tsdb
+prometheus-1  | time=2026-12-09T17:07:34.866Z level=INFO source=head.go:833 msg="WAL segment loaded" component=tsdb segment=0 maxSegment=0 duration=960.786µs
+prometheus-1  | time=2026-12-09T17:07:34.866Z level=INFO source=head.go:870 msg="WAL replay completed" component=tsdb checkpoint_replay_duration=46.966µs wal_replay_duration=1.025694ms wbl_replay_duration=276ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=9.649µs total_replay_duration=1.115057ms
+prometheus-1  | time=2026-12-09T17:07:34.869Z level=INFO source=main.go:1322 msg="filesystem information" fs_type=EXT4_SUPER_MAGIC
+prometheus-1  | time=2026-12-09T17:07:34.869Z level=INFO source=main.go:1325 msg="TSDB started"
+prometheus-1  | time=2026-12-09T17:07:34.869Z level=INFO source=main.go:1510 msg="Loading configuration file" filename=/etc/prometheus/prometheus.yml
+prometheus-1  | time=2026-12-09T17:07:34.887Z level=INFO source=main.go:1550 msg="Completed loading of configuration file" db_storage=4.92µs remote_storage=4.197µs web_handler=1.221µs query_engine=3.388µs scrape=384.617µs scrape_sd=108.043µs notify=137.647µs notify_sd=9.236µs rules=8.811408ms tracing=12.446µs filename=/etc/prometheus/prometheus.yml totalDuration=17.935789ms
+prometheus-1  | time=2026-12-09T17:07:34.887Z level=INFO source=main.go:1286 msg="Server is ready to receive web requests."
+prometheus-1  | time=2026-12-09T17:07:34.887Z level=INFO source=manager.go:190 msg="Starting rule manager..." component="rule manager"
+prometheus-1  | time=2026-12-09T17:14:07.850Z level=INFO source=main.go:1510 msg="Loading configuration file" filename=/etc/prometheus/prometheus.yml
+prometheus-1  | time=2026-12-09T17:14:07.915Z level=INFO source=main.go:1550 msg="Completed loading of configuration file" db_storage=5.164µs remote_storage=3.428µs web_handler=1.921µs query_engine=5.225µs scrape=678.852µs scrape_sd=37.299µs notify=373.894µs notify_sd=13.801µs rules=17.053747ms tracing=14.387µs filename=/etc/prometheus/prometheus.yml totalDuration=64.472924ms

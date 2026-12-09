@@ -1,0 +1,107 @@
+{
+  "predict_linear(node_filesystem_avail_bytes{mountpoint=\"/\",job=\"node\"}[6h],24*3600)": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "device": "overlay",
+            "env": "lab",
+            "fstype": "overlay",
+            "instance": "node-exporter:9100",
+            "job": "node",
+            "mountpoint": "/",
+            "team": "jpopova66"
+          },
+          "value": [
+            1796836523.44,
+            "16694927360"
+          ]
+        }
+      ]
+    }
+  },
+  "probe_success": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "probe_success",
+            "instance": "http://app:5001/",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836523.445,
+            "1"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "probe_success",
+            "instance": "https://github.com",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836523.445,
+            "1"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "probe_success",
+            "instance": "http://prometheus:9090/-/healthy",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836523.445,
+            "1"
+          ]
+        }
+      ]
+    }
+  },
+  "probe_http_status_code": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "probe_http_status_code",
+            "instance": "http://app:5001/",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836523.449,
+            "200"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "probe_http_status_code",
+            "instance": "https://github.com",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836523.449,
+            "200"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "probe_http_status_code",
+            "instance": "http://prometheus:9090/-/healthy",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836523.449,
+            "200"
+          ]
+        }
+      ]
+    }
+  }
+}

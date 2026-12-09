@@ -1,0 +1,18 @@
+groups:
+  - name: lab
+    rules:
+      - alert: NodeDown
+        expr: up{job="node"} == 0
+        for: 20s
+        labels:
+          severity: critical
+        annotations:
+          summary: "node_exporter недоступен"
+      - alert: HighCPU
+        expr: 100 - (avg(rate(node_cpu_seconds_total{mode="idle"}[1m])) * 100) > 80
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "CPU выше 80 процентов"
+

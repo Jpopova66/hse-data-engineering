@@ -1,0 +1,7 @@
+.env
+*.log
+!evidence/*.log
+.browser*
+publish/
+upstream/
+

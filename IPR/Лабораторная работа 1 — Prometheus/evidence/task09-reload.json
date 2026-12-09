@@ -1,0 +1,45 @@
+{
+  "response": "",
+  "before": {
+    "status": "success",
+    "data": {
+      "startTime": "2026-12-09T17:07:34.851750519Z",
+      "CWD": "/prometheus",
+      "hostname": "da12b202f9c1",
+      "serverTime": "2026-12-09T17:14:05.786412734Z",
+      "reloadConfigSuccess": true,
+      "lastConfigTime": "2026-12-09T17:07:34Z",
+      "corruptionCount": 0,
+      "goroutineCount": 60,
+      "GOMAXPROCS": 22,
+      "GOMEMLIMIT": 30051905126,
+      "GOGC": "75",
+      "GODEBUG": "",
+      "storageRetention": "1w"
+    }
+  },
+  "after": {
+    "status": "success",
+    "data": {
+      "startTime": "2026-12-09T17:07:34.851750519Z",
+      "CWD": "/prometheus",
+      "hostname": "da12b202f9c1",
+      "serverTime": "2026-12-09T17:14:09.98110429Z",
+      "reloadConfigSuccess": true,
+      "lastConfigTime": "2026-12-09T17:14:07Z",
+      "corruptionCount": 0,
+      "goroutineCount": 66,
+      "GOMAXPROCS": 22,
+      "GOMEMLIMIT": 30051905126,
+      "GOGC": "75",
+      "GODEBUG": "",
+      "storageRetention": "1w"
+    }
+  },
+  "config": {
+    "status": "success",
+    "data": {
+      "yaml": "global:\n  scrape_interval: 5s\n  scrape_timeout: 5s\n  evaluation_interval: 5s\n  metric_name_validation_scheme: utf8\n  scrape_native_histograms: false\nruntime:\n  gogc: 75\nalerting:\n  alertmanagers:\n  - follow_redirects: true\n    enable_http2: true\n    scheme: http\n    timeout: 10s\n    api_version: v2\n    static_configs:\n    - targets:\n      - alertmanager:9093\nrule_files:\n- /etc/prometheus/alerts.yml\nscrape_configs:\n- job_name: prometheus\n  honor_timestamps: true\n  track_timestamps_staleness: false\n  scrape_interval: 5s\n  scrape_timeout: 5s\n  scrape_protocols:\n  - OpenMetricsText1.0.0\n  - OpenMetricsText0.0.1\n  - PrometheusText1.0.0\n  - PrometheusText0.0.4\n  scrape_native_histograms: false\n  always_scrape_classic_histograms: false\n  convert_classic_histograms_to_nhcb: false\n  metrics_path: /metrics\n  scheme: http\n  enable_compression: true\n  metric_name_validation_scheme: utf8\n  metric_name_escaping_scheme: allow-utf-8\n  follow_redirects: true\n  enable_http2: true\n  static_configs:\n  - targets:\n    - localhost:9090\n- job_name: node\n  honor_timestamps: true\n  track_timestamps_staleness: false\n  scrape_interval: 5s\n  scrape_timeout: 5s\n  scrape_protocols:\n  - OpenMetricsText1.0.0\n  - OpenMetricsText0.0.1\n  - PrometheusText1.0.0\n  - PrometheusText0.0.4\n  scrape_native_histograms: false\n  always_scrape_classic_histograms: false\n  convert_classic_histograms_to_nhcb: false\n  metrics_path: /metrics\n  scheme: http\n  enable_compression: true\n  metric_name_validation_scheme: utf8\n  metric_name_escaping_scheme: allow-utf-8\n  follow_redirects: true\n  enable_http2: true\n  static_configs:\n  - targets:\n    - node-exporter:9100\n    labels:\n      env: lab\n      team: jpopova66\n- job_name: app\n  honor_timestamps: true\n  track_timestamps_staleness: false\n  scrape_interval: 5s\n  scrape_timeout: 5s\n  scrape_protocols:\n  - OpenMetricsText1.0.0\n  - OpenMetricsText0.0.1\n  - PrometheusText1.0.0\n  - PrometheusText0.0.4\n  scrape_native_histograms: false\n  always_scrape_classic_histograms: false\n  convert_classic_histograms_to_nhcb: false\n  metrics_path: /metrics\n  scheme: http\n  enable_compression: true\n  metric_name_validation_scheme: utf8\n  metric_name_escaping_scheme: allow-utf-8\n  follow_redirects: true\n  enable_http2: true\n  static_configs:\n  - targets:\n    - app:5001\n- job_name: postgres\n  honor_timestamps: true\n  track_timestamps_staleness: false\n  scrape_interval: 5s\n  scrape_timeout: 5s\n  scrape_protocols:\n  - OpenMetricsText1.0.0\n  - OpenMetricsText0.0.1\n  - PrometheusText1.0.0\n  - PrometheusText0.0.4\n  scrape_native_histograms: false\n  always_scrape_classic_histograms: false\n  convert_classic_histograms_to_nhcb: false\n  metrics_path: /metrics\n  scheme: http\n  enable_compression: true\n  metric_name_validation_scheme: utf8\n  metric_name_escaping_scheme: allow-utf-8\n  follow_redirects: true\n  enable_http2: true\n  static_configs:\n  - targets:\n    - postgres-exporter:9187\n- job_name: blackbox\n  honor_timestamps: true\n  track_timestamps_staleness: false\n  params:\n    module:\n    - http_2xx\n  scrape_interval: 5s\n  scrape_timeout: 5s\n  scrape_protocols:\n  - OpenMetricsText1.0.0\n  - OpenMetricsText0.0.1\n  - PrometheusText1.0.0\n  - PrometheusText0.0.4\n  scrape_native_histograms: false\n  always_scrape_classic_histograms: false\n  convert_classic_histograms_to_nhcb: false\n  metrics_path: /probe\n  scheme: http\n  enable_compression: true\n  metric_name_validation_scheme: utf8\n  metric_name_escaping_scheme: allow-utf-8\n  follow_redirects: true\n  enable_http2: true\n  relabel_configs:\n  - source_labels: [__address__]\n    separator: ;\n    target_label: __param_target\n    replacement: $1\n    action: replace\n  - source_labels: [__param_target]\n    separator: ;\n    target_label: instance\n    replacement: $1\n    action: replace\n  - separator: ;\n    target_label: __address__\n    replacement: blackbox:9115\n    action: replace\n  static_configs:\n  - targets:\n    - http://prometheus:9090/-/healthy\n    - https://github.com\n    - http://app:5001/\n- job_name: file-targets\n  honor_timestamps: true\n  track_timestamps_staleness: false\n  scrape_interval: 5s\n  scrape_timeout: 5s\n  scrape_protocols:\n  - OpenMetricsText1.0.0\n  - OpenMetricsText0.0.1\n  - PrometheusText1.0.0\n  - PrometheusText0.0.4\n  scrape_native_histograms: false\n  always_scrape_classic_histograms: false\n  convert_classic_histograms_to_nhcb: false\n  metrics_path: /metrics\n  scheme: http\n  enable_compression: true\n  metric_name_validation_scheme: utf8\n  metric_name_escaping_scheme: allow-utf-8\n  follow_redirects: true\n  enable_http2: true\n  file_sd_configs:\n  - files:\n    - /etc/prometheus/targets.json\n    refresh_interval: 5s\notlp:\n  translation_strategy: UnderscoreEscapingWithSuffixes\n  label_name_underscore_sanitization: true\n  label_name_preserve_multiple_underscores: true\n"
+    }
+  }
+}

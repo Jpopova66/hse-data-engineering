@@ -1,0 +1,53 @@
+{
+  "status": "success",
+  "data": {
+    "groups": [
+      {
+        "name": "lab",
+        "file": "/etc/prometheus/alerts.yml",
+        "rules": [
+          {
+            "state": "inactive",
+            "name": "NodeDown",
+            "query": "up{job=\"node\"} == 0",
+            "duration": 20,
+            "keepFiringFor": 0,
+            "labels": {
+              "severity": "critical"
+            },
+            "annotations": {
+              "summary": "node_exporter недоступен"
+            },
+            "alerts": [],
+            "health": "ok",
+            "evaluationTime": 0.00031922,
+            "lastEvaluation": "2026-12-09T17:14:51.312707292Z",
+            "type": "alerting"
+          },
+          {
+            "state": "inactive",
+            "name": "HighCPU",
+            "query": "100 - (avg(rate(node_cpu_seconds_total{mode=\"idle\"}[1m])) * 100) > 80",
+            "duration": 60,
+            "keepFiringFor": 0,
+            "labels": {
+              "severity": "warning"
+            },
+            "annotations": {
+              "summary": "CPU выше 80 процентов"
+            },
+            "alerts": [],
+            "health": "ok",
+            "evaluationTime": 0.000418067,
+            "lastEvaluation": "2026-12-09T17:14:51.313032969Z",
+            "type": "alerting"
+          }
+        ],
+        "interval": 5,
+        "limit": 0,
+        "evaluationTime": 0.000960047,
+        "lastEvaluation": "2026-12-09T17:14:51.312494203Z"
+      }
+    ]
+  }
+}

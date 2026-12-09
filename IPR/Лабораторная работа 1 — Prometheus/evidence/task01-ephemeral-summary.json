@@ -1,0 +1,70 @@
+{
+  "port": 19091,
+  "old_timestamp": 1796836381.3950498,
+  "before": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "up",
+            "instance": "localhost:9090",
+            "job": "prometheus"
+          },
+          "value": [
+            1796836381.395,
+            "1"
+          ]
+        }
+      ]
+    }
+  },
+  "after": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "old_samples_before": 1,
+  "old_samples_after": 0,
+  "mounts": [
+    {
+      "Type": "volume",
+      "Name": "41d42051a9db24e9e9fcc1ad2150d9286a5b8d32717430d58d09b90e5c517b1d",
+      "Source": "/var/lib/docker/volumes/41d42051a9db24e9e9fcc1ad2150d9286a5b8d32717430d58d09b90e5c517b1d/_data",
+      "Destination": "/prometheus",
+      "Driver": "local",
+      "Mode": "",
+      "RW": true,
+      "Propagation": ""
+    },
+    {
+      "Type": "bind",
+      "Source": "C:\\Users\\yulia\\.codex\\visualizations\\2026\\10\\12\\01a13151-5bf3-7610-a6d0-20ac34b91c9a\\monitoring-lab1\\first-run",
+      "Destination": "/etc/prometheus",
+      "Mode": "ro",
+      "RW": false,
+      "Propagation": "rprivate"
+    },
+    {
+      "Type": "volume",
+      "Name": "2aa2662128c963ee4c7cf05f08792a80342124621319203059a492e62372ac8c",
+      "Source": "/var/lib/docker/volumes/2aa2662128c963ee4c7cf05f08792a80342124621319203059a492e62372ac8c/_data",
+      "Destination": "/prometheus",
+      "Driver": "local",
+      "Mode": "",
+      "RW": true,
+      "Propagation": ""
+    },
+    {
+      "Type": "bind",
+      "Source": "C:\\Users\\yulia\\.codex\\visualizations\\2026\\10\\12\\01a13151-5bf3-7610-a6d0-20ac34b91c9a\\monitoring-lab1\\first-run",
+      "Destination": "/etc/prometheus",
+      "Mode": "ro",
+      "RW": false,
+      "Propagation": "rprivate"
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "probe_success": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "probe_success",
+            "instance": "http://app:5001/",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836471.22,
+            "1"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "probe_success",
+            "instance": "https://github.com",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836471.22,
+            "1"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "probe_success",
+            "instance": "http://prometheus:9090/-/healthy",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836471.22,
+            "1"
+          ]
+        }
+      ]
+    }
+  },
+  "probe_http_status_code": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "probe_http_status_code",
+            "instance": "http://app:5001/",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836473.262,
+            "200"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "probe_http_status_code",
+            "instance": "https://github.com",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836473.262,
+            "200"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "probe_http_status_code",
+            "instance": "http://prometheus:9090/-/healthy",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836473.262,
+            "200"
+          ]
+        }
+      ]
+    }
+  },
+  "probe_duration_seconds": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "probe_duration_seconds",
+            "instance": "http://app:5001/",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836475.298,
+            "0.003457559"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "probe_duration_seconds",
+            "instance": "https://github.com",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836475.298,
+            "0.52885539"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "probe_duration_seconds",
+            "instance": "http://prometheus:9090/-/healthy",
+            "job": "blackbox"
+          },
+          "value": [
+            1796836475.298,
+            "0.002894186"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "__name__": "up",
+          "env": "lab",
+          "instance": "node-exporter:9100",
+          "job": "node",
+          "team": "jpopova66"
+        },
+        "value": [
+          1796836454.929,
+          "1"
+        ]
+      }
+    ]
+  }
+}

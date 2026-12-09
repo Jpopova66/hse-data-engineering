@@ -1,0 +1,70 @@
+{
+  "status": "success",
+  "data": {
+    "groups": [
+      {
+        "name": "lab",
+        "file": "/etc/prometheus/alerts.yml",
+        "rules": [
+          {
+            "state": "firing",
+            "name": "NodeDown",
+            "query": "up{job=\"node\"} == 0",
+            "duration": 20,
+            "keepFiringFor": 0,
+            "labels": {
+              "severity": "critical"
+            },
+            "annotations": {
+              "summary": "node_exporter недоступен"
+            },
+            "alerts": [
+              {
+                "labels": {
+                  "alertname": "NodeDown",
+                  "env": "lab",
+                  "instance": "node-exporter:9100",
+                  "job": "node",
+                  "severity": "critical",
+                  "team": "jpopova66"
+                },
+                "annotations": {
+                  "summary": "node_exporter недоступен"
+                },
+                "state": "firing",
+                "activeAt": "2026-12-09T17:14:56.311060229Z",
+                "value": "0e+00"
+              }
+            ],
+            "health": "ok",
+            "evaluationTime": 0.001034465,
+            "lastEvaluation": "2026-12-09T17:15:16.313526265Z",
+            "type": "alerting"
+          },
+          {
+            "state": "inactive",
+            "name": "HighCPU",
+            "query": "100 - (avg(rate(node_cpu_seconds_total{mode=\"idle\"}[1m])) * 100) > 80",
+            "duration": 60,
+            "keepFiringFor": 0,
+            "labels": {
+              "severity": "warning"
+            },
+            "annotations": {
+              "summary": "CPU выше 80 процентов"
+            },
+            "alerts": [],
+            "health": "ok",
+            "evaluationTime": 0.000516985,
+            "lastEvaluation": "2026-12-09T17:15:16.314601284Z",
+            "type": "alerting"
+          }
+        ],
+        "interval": 5,
+        "limit": 0,
+        "evaluationTime": 0.001693924,
+        "lastEvaluation": "2026-12-09T17:15:16.313428719Z"
+      }
+    ]
+  }
+}

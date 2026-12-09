@@ -1,0 +1,222 @@
+[
+  {
+    "discoveredLabels": {
+      "__address__": "app:5001",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "5s",
+      "__scrape_timeout__": "5s",
+      "job": "app"
+    },
+    "labels": {
+      "instance": "app:5001",
+      "job": "app"
+    },
+    "scrapePool": "app",
+    "scrapeUrl": "http://app:5001/metrics",
+    "globalUrl": "http://app:5001/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-09T17:25:18.382114451Z",
+    "lastScrapeDuration": 0.003835279,
+    "health": "up",
+    "scrapeInterval": "5s",
+    "scrapeTimeout": "5s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "http://prometheus:9090/-/healthy",
+      "__metrics_path__": "/probe",
+      "__param_module": "http_2xx",
+      "__scheme__": "http",
+      "__scrape_interval__": "5s",
+      "__scrape_timeout__": "5s",
+      "job": "blackbox"
+    },
+    "labels": {
+      "instance": "http://prometheus:9090/-/healthy",
+      "job": "blackbox"
+    },
+    "scrapePool": "blackbox",
+    "scrapeUrl": "http://blackbox:9115/probe?module=http_2xx&target=http%3A%2F%2Fprometheus%3A9090%2F-%2Fhealthy",
+    "globalUrl": "http://blackbox:9115/probe?module=http_2xx&target=http%3A%2F%2Fprometheus%3A9090%2F-%2Fhealthy",
+    "lastError": "",
+    "lastScrape": "2026-12-09T17:25:16.009620289Z",
+    "lastScrapeDuration": 0.003902937,
+    "health": "up",
+    "scrapeInterval": "5s",
+    "scrapeTimeout": "5s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "https://github.com",
+      "__metrics_path__": "/probe",
+      "__param_module": "http_2xx",
+      "__scheme__": "http",
+      "__scrape_interval__": "5s",
+      "__scrape_timeout__": "5s",
+      "job": "blackbox"
+    },
+    "labels": {
+      "instance": "https://github.com",
+      "job": "blackbox"
+    },
+    "scrapePool": "blackbox",
+    "scrapeUrl": "http://blackbox:9115/probe?module=http_2xx&target=https%3A%2F%2Fgithub.com",
+    "globalUrl": "http://blackbox:9115/probe?module=http_2xx&target=https%3A%2F%2Fgithub.com",
+    "lastError": "",
+    "lastScrape": "2026-12-09T17:25:15.181636135Z",
+    "lastScrapeDuration": 0.353902374,
+    "health": "up",
+    "scrapeInterval": "5s",
+    "scrapeTimeout": "5s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "http://app:5001/",
+      "__metrics_path__": "/probe",
+      "__param_module": "http_2xx",
+      "__scheme__": "http",
+      "__scrape_interval__": "5s",
+      "__scrape_timeout__": "5s",
+      "job": "blackbox"
+    },
+    "labels": {
+      "instance": "http://app:5001/",
+      "job": "blackbox"
+    },
+    "scrapePool": "blackbox",
+    "scrapeUrl": "http://blackbox:9115/probe?module=http_2xx&target=http%3A%2F%2Fapp%3A5001%2F",
+    "globalUrl": "http://blackbox:9115/probe?module=http_2xx&target=http%3A%2F%2Fapp%3A5001%2F",
+    "lastError": "",
+    "lastScrape": "2026-12-09T17:25:18.164207295Z",
+    "lastScrapeDuration": 0.004093547,
+    "health": "up",
+    "scrapeInterval": "5s",
+    "scrapeTimeout": "5s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:9090",
+      "__meta_filepath": "/etc/prometheus/targets.json",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "5s",
+      "__scrape_timeout__": "5s",
+      "job": "prometheus-from-file",
+      "source": "file"
+    },
+    "labels": {
+      "instance": "localhost:9090",
+      "job": "prometheus-from-file",
+      "source": "file"
+    },
+    "scrapePool": "file-targets",
+    "scrapeUrl": "http://localhost:9090/metrics",
+    "globalUrl": "http://25ed79357f8c:9090/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-09T17:25:18.463520129Z",
+    "lastScrapeDuration": 0.007784576,
+    "health": "up",
+    "scrapeInterval": "5s",
+    "scrapeTimeout": "5s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "node-exporter:9100",
+      "__meta_filepath": "/etc/prometheus/targets.json",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "5s",
+      "__scrape_timeout__": "5s",
+      "job": "node-from-file",
+      "source": "file"
+    },
+    "labels": {
+      "instance": "node-exporter:9100",
+      "job": "node-from-file",
+      "source": "file"
+    },
+    "scrapePool": "file-targets",
+    "scrapeUrl": "http://node-exporter:9100/metrics",
+    "globalUrl": "http://node-exporter:9100/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-09T17:25:16.782005181Z",
+    "lastScrapeDuration": 0.039965849,
+    "health": "up",
+    "scrapeInterval": "5s",
+    "scrapeTimeout": "5s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "node-exporter:9100",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "5s",
+      "__scrape_timeout__": "5s",
+      "env": "lab",
+      "job": "node",
+      "team": "jpopova66"
+    },
+    "labels": {
+      "env": "lab",
+      "instance": "node-exporter:9100",
+      "job": "node",
+      "team": "jpopova66"
+    },
+    "scrapePool": "node",
+    "scrapeUrl": "http://node-exporter:9100/metrics",
+    "globalUrl": "http://node-exporter:9100/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-09T17:25:19.125809361Z",
+    "lastScrapeDuration": 0.032067685,
+    "health": "up",
+    "scrapeInterval": "5s",
+    "scrapeTimeout": "5s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "postgres-exporter:9187",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "5s",
+      "__scrape_timeout__": "5s",
+      "job": "postgres"
+    },
+    "labels": {
+      "instance": "postgres-exporter:9187",
+      "job": "postgres"
+    },
+    "scrapePool": "postgres",
+    "scrapeUrl": "http://postgres-exporter:9187/metrics",
+    "globalUrl": "http://postgres-exporter:9187/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-09T17:25:15.33942388Z",
+    "lastScrapeDuration": 0.03205455,
+    "health": "up",
+    "scrapeInterval": "5s",
+    "scrapeTimeout": "5s"
+  },
+  {
+    "discoveredLabels": {
+      "__address__": "localhost:9090",
+      "__metrics_path__": "/metrics",
+      "__scheme__": "http",
+      "__scrape_interval__": "5s",
+      "__scrape_timeout__": "5s",
+      "job": "prometheus"
+    },
+    "labels": {
+      "instance": "localhost:9090",
+      "job": "prometheus"
+    },
+    "scrapePool": "prometheus",
+    "scrapeUrl": "http://localhost:9090/metrics",
+    "globalUrl": "http://25ed79357f8c:9090/metrics",
+    "lastError": "",
+    "lastScrape": "2026-12-09T17:25:15.883567291Z",
+    "lastScrapeDuration": 0.010047463,
+    "health": "up",
+    "scrapeInterval": "5s",
+    "scrapeTimeout": "5s"
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "data": {
+    "resultType": "vector",
+    "result": [
+      {
+        "metric": {
+          "endpoint": "/",
+          "instance": "app:5001",
+          "job": "app"
+        },
+        "value": [
+          1796836367.798,
+          "0.19999999999999998"
+        ]
+      }
+    ]
+  }
+}

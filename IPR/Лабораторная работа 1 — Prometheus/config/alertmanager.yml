@@ -1,0 +1,11 @@
+route:
+  receiver: "null"
+  group_wait: 10s
+  group_interval: 1m
+  repeat_interval: 1h
+
+receivers:
+  # Получатель-заглушка: алерты видны в UI Alertmanager,
+  # наружу ничего не отправляется. В жизни здесь email/Telegram/Slack.
+  - name: "null"
+

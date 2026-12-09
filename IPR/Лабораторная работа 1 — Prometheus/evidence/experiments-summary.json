@@ -1,0 +1,35 @@
+{
+  "started_cpu_load_at": 1796836122.406861,
+  "persistent_history_timestamp": 1796836545.1787965,
+  "persistent_before": [
+    {
+      "metric": {
+        "__name__": "up",
+        "env": "lab",
+        "instance": "node-exporter:9100",
+        "job": "node",
+        "team": "jpopova66"
+      },
+      "value": [
+        1796836545.179,
+        "1"
+      ]
+    }
+  ],
+  "persistent_after": [
+    {
+      "metric": {
+        "__name__": "up",
+        "env": "lab",
+        "instance": "node-exporter:9100",
+        "job": "node",
+        "team": "jpopova66"
+      },
+      "value": [
+        1796836545.179,
+        "1"
+      ]
+    }
+  ],
+  "completed": true
+}

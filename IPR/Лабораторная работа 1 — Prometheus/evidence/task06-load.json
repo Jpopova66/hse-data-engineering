@@ -1,0 +1,10 @@
+{
+  "requests_sent": 100,
+  "start": 1796836122.406861,
+  "before": [
+    "app_requests_total{endpoint=\"/\"} 6.0"
+  ],
+  "after": [
+    "app_requests_total{endpoint=\"/\"} 119.0"
+  ]
+}

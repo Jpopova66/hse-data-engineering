@@ -1,0 +1,44 @@
+# 1. Доступность и время сбора
+up
+scrape_duration_seconds
+rate(prometheus_http_requests_total[5m])
+
+# 2. Селекторы, агрегации и приращение
+prometheus_http_requests_total
+prometheus_http_requests_total{handler="/metrics"}
+prometheus_http_requests_total{handler=~"/api.*"}
+sum by (handler) (rate(prometheus_http_requests_total[5m]))
+topk(3, sum by (handler) (rate(prometheus_http_requests_total[5m])))
+increase(prometheus_http_requests_total{handler="/metrics"}[10m])
+
+# 3–4. Метрики Linux-машины Docker; job исключает повторный сбор через file_sd.
+node_memory_MemAvailable_bytes{job="node"}
+100 - avg(rate(node_cpu_seconds_total{mode="idle",job="node"}[1m])) * 100
+100 * (1 - node_memory_MemAvailable_bytes{job="node"} / node_memory_MemTotal_bytes{job="node"})
+node_filesystem_avail_bytes{mountpoint="/",job="node"} / 1024^3
+predict_linear(node_filesystem_avail_bytes{mountpoint="/",job="node"}[6h],24*3600)
+histogram_quantile(0.9,sum by(le)(rate(prometheus_http_request_duration_seconds_bucket[5m])))
+
+# 6. Приложение
+app_requests_total
+rate(app_requests_total[1m])
+
+# 7. PostgreSQL
+pg_up
+pg_stat_activity_count
+pg_database_size_bytes{datname="shop"}
+rate(pg_stat_database_xact_commit{datname="shop"}[1m])
+
+# 8. Синтетические проверки
+probe_success
+probe_http_status_code
+probe_duration_seconds
+
+# 9. Метки и file discovery
+up{env="lab"}
+up{job="prometheus-from-file",source="file"}
+
+# 10. Условие алерта и состояния
+up{job="node"} == 0
+ALERTS{alertname="NodeDown"}
+

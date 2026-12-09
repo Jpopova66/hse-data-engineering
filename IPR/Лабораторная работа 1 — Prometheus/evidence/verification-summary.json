@@ -1,0 +1,294 @@
+{
+  "tasks": 10,
+  "healthy_targets": 9,
+  "all_targets_up": true,
+  "postgres_restored": true,
+  "http_probes_restored": true,
+  "ephemeral_history_lost": true,
+  "named_volume_history_preserved": true,
+  "isolated_down_v_history_removed": true,
+  "reload_without_restart": true,
+  "file_discovery_present": true,
+  "node_down_delivered_to_alertmanager": true,
+  "alerts_now": {
+    "NodeDown": "inactive",
+    "HighCPU": "inactive"
+  },
+  "alertmanager_active_alerts": 0,
+  "queries": {
+    "up": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "app:5001",
+              "job": "app"
+            },
+            "value": [
+              1796837120.299,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "http://app:5001/",
+              "job": "blackbox"
+            },
+            "value": [
+              1796837120.299,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "localhost:9090",
+              "job": "prometheus"
+            },
+            "value": [
+              1796837120.299,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "env": "lab",
+              "instance": "node-exporter:9100",
+              "job": "node",
+              "team": "jpopova66"
+            },
+            "value": [
+              1796837120.299,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "node-exporter:9100",
+              "job": "node-from-file",
+              "source": "file"
+            },
+            "value": [
+              1796837120.299,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "https://github.com",
+              "job": "blackbox"
+            },
+            "value": [
+              1796837120.299,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "http://prometheus:9090/-/healthy",
+              "job": "blackbox"
+            },
+            "value": [
+              1796837120.299,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "postgres-exporter:9187",
+              "job": "postgres"
+            },
+            "value": [
+              1796837120.299,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "up",
+              "instance": "localhost:9090",
+              "job": "prometheus-from-file",
+              "source": "file"
+            },
+            "value": [
+              1796837120.299,
+              "1"
+            ]
+          }
+        ]
+      }
+    },
+    "pg_up": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "pg_up",
+              "instance": "postgres-exporter:9187",
+              "job": "postgres"
+            },
+            "value": [
+              1796837120.302,
+              "1"
+            ]
+          }
+        ]
+      }
+    },
+    "probe_success": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "probe_success",
+              "instance": "http://app:5001/",
+              "job": "blackbox"
+            },
+            "value": [
+              1796837120.305,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "probe_success",
+              "instance": "https://github.com",
+              "job": "blackbox"
+            },
+            "value": [
+              1796837120.305,
+              "1"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "probe_success",
+              "instance": "http://prometheus:9090/-/healthy",
+              "job": "blackbox"
+            },
+            "value": [
+              1796837120.305,
+              "1"
+            ]
+          }
+        ]
+      }
+    },
+    "probe_http_status_code": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "__name__": "probe_http_status_code",
+              "instance": "http://app:5001/",
+              "job": "blackbox"
+            },
+            "value": [
+              1796837120.325,
+              "200"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "probe_http_status_code",
+              "instance": "https://github.com",
+              "job": "blackbox"
+            },
+            "value": [
+              1796837120.325,
+              "200"
+            ]
+          },
+          {
+            "metric": {
+              "__name__": "probe_http_status_code",
+              "instance": "http://prometheus:9090/-/healthy",
+              "job": "blackbox"
+            },
+            "value": [
+              1796837120.325,
+              "200"
+            ]
+          }
+        ]
+      }
+    },
+    "rate(app_requests_total[1m])": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "endpoint": "/",
+              "instance": "app:5001",
+              "job": "app"
+            },
+            "value": [
+              1796837120.342,
+              "0.19999999999999998"
+            ]
+          }
+        ]
+      }
+    },
+    "100*(1-node_memory_MemAvailable_bytes{job=\"node\"}/node_memory_MemTotal_bytes{job=\"node\"})": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "env": "lab",
+              "instance": "node-exporter:9100",
+              "job": "node",
+              "team": "jpopova66"
+            },
+            "value": [
+              1796837120.345,
+              "7.527617727012947"
+            ]
+          }
+        ]
+      }
+    },
+    "predict_linear(node_filesystem_avail_bytes{mountpoint=\"/\",job=\"node\"}[6h],24*3600)": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "device": "overlay",
+              "env": "lab",
+              "fstype": "overlay",
+              "instance": "node-exporter:9100",
+              "job": "node",
+              "mountpoint": "/",
+              "team": "jpopova66"
+            },
+            "value": [
+              1796837120.372,
+              "16694927360"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

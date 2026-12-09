@@ -1,0 +1,475 @@
+{
+  "100*(1-node_memory_MemAvailable_bytes{job=\"node\"}/node_memory_MemTotal_bytes{job=\"node\"})": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "env": "lab",
+            "instance": "node-exporter:9100",
+            "job": "node",
+            "team": "jpopova66"
+          },
+          "value": [
+            1796836369.859,
+            "7.894038604281272"
+          ]
+        }
+      ]
+    }
+  },
+  "node_filesystem_avail_bytes{mountpoint=\"/\",job=\"node\"}/1024/1024/1024": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "device": "overlay",
+            "env": "lab",
+            "fstype": "overlay",
+            "instance": "node-exporter:9100",
+            "job": "node",
+            "mountpoint": "/",
+            "team": "jpopova66"
+          },
+          "value": [
+            1796836371.902,
+            "15.548362731933594"
+          ]
+        }
+      ]
+    }
+  },
+  "predict_linear(node_filesystem_avail_bytes{mountpoint=\"/\",job=\"node\"}[6h],24*3600)": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": []
+    }
+  },
+  "histogram_quantile(0.9,sum by(le)(rate(prometheus_http_request_duration_seconds_bucket[5m])))": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {},
+          "value": [
+            1796836375.988,
+            "0.09000000000000002"
+          ]
+        }
+      ]
+    }
+  },
+  "pg_up": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "pg_up",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres"
+          },
+          "value": [
+            1796836378.022,
+            "1"
+          ]
+        }
+      ]
+    }
+  },
+  "pg_stat_activity_count": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "postgres",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "active"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "postgres",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "disabled"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "postgres",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "fastpath function call"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "postgres",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "postgres",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle in transaction"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "postgres",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle in transaction (aborted)"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "shop",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "disabled"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "shop",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "fastpath function call"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "shop",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "shop",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle in transaction"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "shop",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle in transaction (aborted)"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template0",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "active"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template0",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "disabled"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template0",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "fastpath function call"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template0",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template0",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle in transaction"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template0",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle in transaction (aborted)"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template1",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "active"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template1",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "disabled"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template1",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "fastpath function call"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template1",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template1",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle in transaction"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "datname": "template1",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "idle in transaction (aborted)"
+          },
+          "value": [
+            1796836380.095,
+            "0"
+          ]
+        },
+        {
+          "metric": {
+            "__name__": "pg_stat_activity_count",
+            "backend_type": "client backend",
+            "datname": "shop",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres",
+            "server": "db:5432",
+            "state": "active",
+            "usename": "postgres"
+          },
+          "value": [
+            1796836380.095,
+            "1"
+          ]
+        }
+      ]
+    }
+  },
+  "pg_database_size_bytes{datname=\"shop\"}": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "__name__": "pg_database_size_bytes",
+            "datname": "shop",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres"
+          },
+          "value": [
+            1796836382.159,
+            "8182807"
+          ]
+        }
+      ]
+    }
+  },
+  "rate(pg_stat_database_xact_commit{datname=\"shop\"}[1m])": {
+    "status": "success",
+    "data": {
+      "resultType": "vector",
+      "result": [
+        {
+          "metric": {
+            "datid": "16384",
+            "datname": "shop",
+            "instance": "postgres-exporter:9187",
+            "job": "postgres"
+          },
+          "value": [
+            1796836384.207,
+            "2.133333333333333"
+          ]
+        }
+      ]
+    },
+    "infos": [
+      "PromQL info: metric might not be a counter, name does not end in _total/_sum/_count/_bucket: \"pg_stat_database_xact_commit\" (1:6)"
+    ]
+  }
+}
