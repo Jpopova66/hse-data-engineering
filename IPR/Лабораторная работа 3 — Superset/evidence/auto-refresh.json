@@ -1,0 +1,1408 @@
+{
+  "before": "Dashboards\nCharts\nDatasets\nSQL\nSettings\nFilters\nКатегория\n5 options\nПериод\nNo filter\nFilters out of scope (0)\nApply filters\nClear all\nПродажи магазина\nПродажи магазина\nPublished\nNot available\na minute ago\nEdit dashboard\nВыручка магазина, июнь–ноябрь 2026\n\nPostgreSQL: продажи. MySQL: доставки.\n\nОбзор\n \nКатегории и города\n \nДетали\n \n01 — Общая выручка\n1\n47,346,630\nВыручка магазина\n02 — Выручка по месяцам\n1\n07 — Выручка по месяцам (SQL)\n1",
+  "after": "Dashboards\nCharts\nDatasets\nSQL\nSettings\nFilters\nКатегория\n5 options\nПериод\nNo filter\nFilters out of scope (0)\nApply filters\nClear all\nПродажи магазина\nПродажи магазина\nPublished\nNot available\na minute ago\nEdit dashboard\nВыручка магазина, июнь–ноябрь 2026\n\nPostgreSQL: продажи. MySQL: доставки.\n\nОбзор\n \nКатегории и города\n \nДетали\n \n01 — Общая выручка\n1\n48,719,540\nВыручка магазина\n02 — Выручка по месяцам\n1\n07 — Выручка по месяцам (SQL)\n1",
+  "responses": [
+    {
+      "at": "2026-12-09T16:35:56.233Z",
+      "request": {
+        "datasource": {
+          "id": 1,
+          "type": "table"
+        },
+        "force": false,
+        "queries": [
+          {
+            "time_range": "No filter",
+            "filters": [],
+            "extras": {
+              "time_grain_sqla": "P1M",
+              "having": "",
+              "where": ""
+            },
+            "applied_time_extras": {},
+            "columns": [
+              {
+                "timeGrain": "P1M",
+                "columnType": "BASE_AXIS",
+                "sqlExpression": "order_date",
+                "label": "order_date",
+                "expressionType": "SQL"
+              }
+            ],
+            "metrics": [
+              {
+                "aggregate": "SUM",
+                "column": {
+                  "column_name": "amount"
+                },
+                "expressionType": "SIMPLE",
+                "label": "SUM(amount)",
+                "optionName": "metric_SUM_amount"
+              }
+            ],
+            "orderby": [
+              [
+                {
+                  "aggregate": "SUM",
+                  "column": {
+                    "column_name": "amount"
+                  },
+                  "expressionType": "SIMPLE",
+                  "label": "SUM(amount)",
+                  "optionName": "metric_SUM_amount"
+                },
+                false
+              ]
+            ],
+            "annotation_layers": [],
+            "row_limit": 10000,
+            "series_columns": [],
+            "series_limit": 0,
+            "order_desc": true,
+            "url_params": {},
+            "custom_params": {},
+            "custom_form_data": {},
+            "time_offsets": [],
+            "post_processing": [
+              {
+                "operation": "pivot",
+                "options": {
+                  "index": [
+                    "order_date"
+                  ],
+                  "columns": [],
+                  "aggregates": {
+                    "SUM(amount)": {
+                      "operator": "mean"
+                    }
+                  },
+                  "drop_missing_columns": false
+                }
+              },
+              {
+                "operation": "flatten"
+              }
+            ]
+          }
+        ],
+        "form_data": {
+          "datasource": "1__table",
+          "viz_type": "echarts_timeseries_line",
+          "slice_id": 3,
+          "cache_timeout": 10,
+          "url_params": {},
+          "x_axis": "order_date",
+          "time_grain_sqla": "P1M",
+          "x_axis_sort_asc": true,
+          "x_axis_sort_series": "name",
+          "x_axis_sort_series_ascending": true,
+          "metrics": [
+            {
+              "aggregate": "SUM",
+              "column": {
+                "column_name": "amount"
+              },
+              "expressionType": "SIMPLE",
+              "label": "SUM(amount)",
+              "optionName": "metric_SUM_amount"
+            }
+          ],
+          "groupby": [],
+          "adhoc_filters": [],
+          "order_desc": true,
+          "row_limit": 10000,
+          "truncate_metric": true,
+          "show_empty_columns": true,
+          "comparison_type": "values",
+          "annotation_layers": [],
+          "forecastPeriods": 10,
+          "forecastInterval": 0.8,
+          "x_axis_title_margin": 15,
+          "y_axis_title_margin": 30,
+          "y_axis_title_position": "Left",
+          "sort_series_type": "sum",
+          "color_scheme": "supersetColors",
+          "time_shift_color": true,
+          "seriesType": "line",
+          "only_total": true,
+          "opacity": 0.2,
+          "markerSize": 6,
+          "show_legend": true,
+          "legendType": "scroll",
+          "legendOrientation": "top",
+          "x_axis_time_format": "smart_date",
+          "rich_tooltip": true,
+          "showTooltipTotal": true,
+          "tooltipTimeFormat": "smart_date",
+          "y_axis_format": "SMART_NUMBER",
+          "truncateXAxis": true,
+          "y_axis_bounds": [
+            null,
+            null
+          ],
+          "time_range": "No filter",
+          "chart_id": 3,
+          "label_colors": {},
+          "shared_label_colors": [
+            "SUM(amount)"
+          ],
+          "map_label_colors": {},
+          "own_color_scheme": "supersetColors",
+          "extra_filters": [],
+          "extra_form_data": {},
+          "dashboardId": 1,
+          "force": false,
+          "result_format": "json",
+          "result_type": "full"
+        },
+        "result_format": "json",
+        "result_type": "full"
+      },
+      "data": {
+        "result": [
+          {
+            "cache_key": "6da549ce3fb795798f68cce85647a5c3",
+            "cached_dttm": null,
+            "cache_timeout": 10,
+            "applied_template_filters": [],
+            "annotation_data": {},
+            "error": null,
+            "is_cached": null,
+            "query": "SELECT DATE_TRUNC('month', order_date) AS order_date, sum(amount) AS \"SUM(amount)\" \nFROM public.order_items GROUP BY DATE_TRUNC('month', order_date) ORDER BY \"SUM(amount)\" DESC \n LIMIT 10000;\n\n",
+            "status": "success",
+            "stacktrace": null,
+            "rowcount": 6,
+            "sql_rowcount": 6,
+            "from_dttm": null,
+            "to_dttm": null,
+            "label_map": {
+              "order_date": [
+                "order_date"
+              ],
+              "SUM(amount)": [
+                "SUM(amount)"
+              ]
+            },
+            "colnames": [
+              "order_date",
+              "SUM(amount)"
+            ],
+            "indexnames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "coltypes": [
+              2,
+              0
+            ],
+            "data": [
+              {
+                "order_date": 1780272000000,
+                "SUM(amount)": 7077240
+              },
+              {
+                "order_date": 1782864000000,
+                "SUM(amount)": 6701080
+              },
+              {
+                "order_date": 1785542400000,
+                "SUM(amount)": 7729880
+              },
+              {
+                "order_date": 1788220800000,
+                "SUM(amount)": 7438030
+              },
+              {
+                "order_date": 1790812800000,
+                "SUM(amount)": 9577050
+              },
+              {
+                "order_date": 1793491200000,
+                "SUM(amount)": 8823350
+              }
+            ],
+            "result_format": "json",
+            "applied_filters": [],
+            "rejected_filters": []
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T16:35:56.527Z",
+      "request": {
+        "datasource": {
+          "id": 1,
+          "type": "table"
+        },
+        "force": false,
+        "queries": [
+          {
+            "time_range": "No filter",
+            "filters": [],
+            "extras": {
+              "having": "",
+              "where": ""
+            },
+            "applied_time_extras": {},
+            "columns": [],
+            "metrics": [
+              {
+                "aggregate": "SUM",
+                "column": {
+                  "column_name": "amount"
+                },
+                "expressionType": "SIMPLE",
+                "label": "SUM(amount)",
+                "optionName": "metric_SUM_amount"
+              }
+            ],
+            "annotation_layers": [],
+            "row_limit": 10000,
+            "series_limit": 0,
+            "order_desc": true,
+            "url_params": {},
+            "custom_params": {},
+            "custom_form_data": {}
+          }
+        ],
+        "form_data": {
+          "datasource": "1__table",
+          "viz_type": "big_number_total",
+          "slice_id": 2,
+          "cache_timeout": 10,
+          "url_params": {},
+          "metric": {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "amount"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(amount)",
+            "optionName": "metric_SUM_amount"
+          },
+          "adhoc_filters": [],
+          "subheader": "Выручка магазина",
+          "header_font_size": 0.4,
+          "subheader_font_size": 0.15,
+          "y_axis_format": ",.0f",
+          "time_format": "smart_date",
+          "color_scheme": "supersetColors",
+          "row_limit": 10000,
+          "show_legend": true,
+          "time_range": "No filter",
+          "chart_id": 2,
+          "label_colors": {},
+          "shared_label_colors": [
+            "SUM(amount)"
+          ],
+          "map_label_colors": {},
+          "own_color_scheme": "supersetColors",
+          "extra_filters": [],
+          "extra_form_data": {},
+          "dashboardId": 1,
+          "force": false,
+          "result_format": "json",
+          "result_type": "full"
+        },
+        "result_format": "json",
+        "result_type": "full"
+      },
+      "data": {
+        "result": [
+          {
+            "cache_key": "83bb0e1514b1d67fde18d0dad5c5bd4a",
+            "cached_dttm": null,
+            "cache_timeout": 10,
+            "applied_template_filters": [],
+            "annotation_data": {},
+            "error": null,
+            "is_cached": null,
+            "query": "SELECT sum(amount) AS \"SUM(amount)\" \nFROM public.order_items \n LIMIT 10000;\n\n",
+            "status": "success",
+            "stacktrace": null,
+            "rowcount": 1,
+            "sql_rowcount": 1,
+            "from_dttm": null,
+            "to_dttm": null,
+            "label_map": {
+              "SUM(amount)": [
+                "SUM(amount)"
+              ]
+            },
+            "colnames": [
+              "SUM(amount)"
+            ],
+            "indexnames": [
+              0
+            ],
+            "coltypes": [
+              0
+            ],
+            "data": [
+              {
+                "SUM(amount)": 47346630
+              }
+            ],
+            "result_format": "json",
+            "applied_filters": [],
+            "rejected_filters": []
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T16:35:56.528Z",
+      "request": {
+        "datasource": {
+          "id": 3,
+          "type": "table"
+        },
+        "force": false,
+        "queries": [
+          {
+            "time_range": "No filter",
+            "filters": [],
+            "extras": {
+              "time_grain_sqla": "P1M",
+              "having": "",
+              "where": ""
+            },
+            "applied_time_extras": {},
+            "columns": [
+              {
+                "timeGrain": "P1M",
+                "columnType": "BASE_AXIS",
+                "sqlExpression": "month",
+                "label": "month",
+                "expressionType": "SQL"
+              }
+            ],
+            "metrics": [
+              {
+                "aggregate": "SUM",
+                "column": {
+                  "column_name": "revenue"
+                },
+                "expressionType": "SIMPLE",
+                "label": "SUM(revenue)",
+                "optionName": "metric_SUM_revenue"
+              }
+            ],
+            "orderby": [
+              [
+                {
+                  "aggregate": "SUM",
+                  "column": {
+                    "column_name": "revenue"
+                  },
+                  "expressionType": "SIMPLE",
+                  "label": "SUM(revenue)",
+                  "optionName": "metric_SUM_revenue"
+                },
+                false
+              ]
+            ],
+            "annotation_layers": [],
+            "row_limit": 10000,
+            "series_columns": [],
+            "series_limit": 0,
+            "order_desc": true,
+            "url_params": {},
+            "custom_params": {},
+            "custom_form_data": {},
+            "time_offsets": [],
+            "post_processing": [
+              {
+                "operation": "pivot",
+                "options": {
+                  "index": [
+                    "month"
+                  ],
+                  "columns": [],
+                  "aggregates": {
+                    "SUM(revenue)": {
+                      "operator": "mean"
+                    }
+                  },
+                  "drop_missing_columns": false
+                }
+              },
+              {
+                "operation": "flatten"
+              }
+            ]
+          }
+        ],
+        "form_data": {
+          "datasource": "3__table",
+          "viz_type": "echarts_timeseries_bar",
+          "slice_id": 8,
+          "cache_timeout": 10,
+          "url_params": {},
+          "x_axis": "month",
+          "time_grain_sqla": "P1M",
+          "x_axis_sort_asc": true,
+          "x_axis_sort_series": "name",
+          "x_axis_sort_series_ascending": true,
+          "metrics": [
+            {
+              "aggregate": "SUM",
+              "column": {
+                "column_name": "revenue"
+              },
+              "expressionType": "SIMPLE",
+              "label": "SUM(revenue)",
+              "optionName": "metric_SUM_revenue"
+            }
+          ],
+          "groupby": [],
+          "adhoc_filters": [],
+          "order_desc": true,
+          "row_limit": 10000,
+          "truncate_metric": true,
+          "show_empty_columns": true,
+          "comparison_type": "values",
+          "annotation_layers": [],
+          "forecastPeriods": 10,
+          "forecastInterval": 0.8,
+          "orientation": "vertical",
+          "x_axis_title_margin": 15,
+          "y_axis_title_margin": 30,
+          "y_axis_title_position": "Left",
+          "sort_series_type": "sum",
+          "color_scheme": "supersetColors",
+          "time_shift_color": true,
+          "only_total": true,
+          "show_legend": true,
+          "legendType": "scroll",
+          "legendOrientation": "top",
+          "x_axis_time_format": "smart_date",
+          "y_axis_format": "SMART_NUMBER",
+          "y_axis_bounds": [
+            null,
+            null
+          ],
+          "truncateXAxis": true,
+          "rich_tooltip": true,
+          "showTooltipTotal": true,
+          "tooltipTimeFormat": "smart_date",
+          "time_range": "No filter",
+          "chart_id": 8,
+          "label_colors": {},
+          "shared_label_colors": [
+            "SUM(amount)"
+          ],
+          "map_label_colors": {},
+          "own_color_scheme": "supersetColors",
+          "extra_filters": [],
+          "extra_form_data": {},
+          "dashboardId": 1,
+          "force": false,
+          "result_format": "json",
+          "result_type": "full"
+        },
+        "result_format": "json",
+        "result_type": "full"
+      },
+      "data": {
+        "result": [
+          {
+            "cache_key": "cc5dd2c96c4b03eebb9347b84e60ed85",
+            "cached_dttm": null,
+            "cache_timeout": 10,
+            "applied_template_filters": [],
+            "annotation_data": {},
+            "error": null,
+            "is_cached": null,
+            "query": "SELECT DATE_TRUNC('month', month) AS month, sum(revenue) AS \"SUM(revenue)\" \nFROM (SELECT date_trunc('month', o.order_date) AS month,\nSUM(o.quantity*p.price) AS revenue FROM orders o\nJOIN products p ON p.id=o.product_id GROUP BY 1\n) AS virtual_table GROUP BY DATE_TRUNC('month', month) ORDER BY \"SUM(revenue)\" DESC \n LIMIT 10000;\n\n",
+            "status": "success",
+            "stacktrace": null,
+            "rowcount": 6,
+            "sql_rowcount": 6,
+            "from_dttm": null,
+            "to_dttm": null,
+            "label_map": {
+              "month": [
+                "month"
+              ],
+              "SUM(revenue)": [
+                "SUM(revenue)"
+              ]
+            },
+            "colnames": [
+              "month",
+              "SUM(revenue)"
+            ],
+            "indexnames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5
+            ],
+            "coltypes": [
+              2,
+              0
+            ],
+            "data": [
+              {
+                "month": 1780272000000,
+                "SUM(revenue)": 7077240
+              },
+              {
+                "month": 1782864000000,
+                "SUM(revenue)": 6701080
+              },
+              {
+                "month": 1785542400000,
+                "SUM(revenue)": 7729880
+              },
+              {
+                "month": 1788220800000,
+                "SUM(revenue)": 7438030
+              },
+              {
+                "month": 1790812800000,
+                "SUM(revenue)": 9577050
+              },
+              {
+                "month": 1793491200000,
+                "SUM(revenue)": 8823350
+              }
+            ],
+            "result_format": "json",
+            "applied_filters": [],
+            "rejected_filters": []
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T16:35:56.795Z",
+      "request": {
+        "datasource": {
+          "id": 1,
+          "type": "table"
+        },
+        "force": false,
+        "queries": [
+          {
+            "filters": [],
+            "extras": {
+              "having": "",
+              "where": ""
+            },
+            "applied_time_extras": {},
+            "columns": [
+              "category"
+            ],
+            "metrics": [],
+            "orderby": [
+              [
+                "category",
+                true
+              ]
+            ],
+            "annotation_layers": [],
+            "row_limit": 1000,
+            "series_limit": 0,
+            "order_desc": true,
+            "url_params": {
+              "native_filters_key": "YtkwoKzuViw"
+            },
+            "custom_params": {},
+            "custom_form_data": {}
+          }
+        ],
+        "form_data": {
+          "enableEmptyFilter": false,
+          "multiSelect": true,
+          "searchAllOptions": false,
+          "datasource": "1__table",
+          "groupby": [
+            "category"
+          ],
+          "adhoc_filters": [],
+          "extra_filters": [],
+          "extra_form_data": {},
+          "metrics": [
+            "count"
+          ],
+          "row_limit": 1000,
+          "showSearch": true,
+          "url_params": {
+            "native_filters_key": "YtkwoKzuViw"
+          },
+          "inView": true,
+          "viz_type": "filter_select",
+          "type": "NATIVE_FILTER",
+          "dashboardId": 1,
+          "native_filter_id": "NATIVE_FILTER-category",
+          "force": false,
+          "result_format": "json",
+          "result_type": "full"
+        },
+        "result_format": "json",
+        "result_type": "full"
+      },
+      "data": {
+        "result": [
+          {
+            "cache_key": "a2a40aa6a961c5c4fa320aed103c2f63",
+            "cached_dttm": null,
+            "cache_timeout": 10,
+            "applied_template_filters": [],
+            "annotation_data": {},
+            "error": null,
+            "is_cached": null,
+            "query": "SELECT category AS category \nFROM public.order_items GROUP BY category ORDER BY category ASC \n LIMIT 1000;\n\n",
+            "status": "success",
+            "stacktrace": null,
+            "rowcount": 5,
+            "sql_rowcount": 5,
+            "from_dttm": null,
+            "to_dttm": null,
+            "label_map": {
+              "category": [
+                "category"
+              ]
+            },
+            "colnames": [
+              "category"
+            ],
+            "indexnames": [
+              0,
+              1,
+              2,
+              3,
+              4
+            ],
+            "coltypes": [
+              1
+            ],
+            "data": [
+              {
+                "category": "Книги"
+              },
+              {
+                "category": "Одежда"
+              },
+              {
+                "category": "Продукты"
+              },
+              {
+                "category": "Спорт"
+              },
+              {
+                "category": "Электроника"
+              }
+            ],
+            "result_format": "json",
+            "applied_filters": [],
+            "rejected_filters": []
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T16:35:56.808Z",
+      "request": {
+        "datasource": {
+          "id": 1,
+          "type": "table"
+        },
+        "force": false,
+        "queries": [
+          {
+            "filters": [],
+            "extras": {
+              "having": "",
+              "where": ""
+            },
+            "applied_time_extras": {},
+            "columns": [],
+            "metrics": [
+              "count"
+            ],
+            "annotation_layers": [],
+            "row_limit": 1000,
+            "series_limit": 0,
+            "order_desc": true,
+            "url_params": {
+              "native_filters_key": "YtkwoKzuViw"
+            },
+            "custom_params": {},
+            "custom_form_data": {}
+          }
+        ],
+        "form_data": {
+          "datasource": "1__table",
+          "adhoc_filters": [],
+          "extra_filters": [],
+          "extra_form_data": {},
+          "metrics": [
+            "count"
+          ],
+          "row_limit": 1000,
+          "showSearch": true,
+          "defaultValue": "No filter",
+          "url_params": {
+            "native_filters_key": "YtkwoKzuViw"
+          },
+          "inView": true,
+          "viz_type": "filter_time",
+          "type": "NATIVE_FILTER",
+          "dashboardId": 1,
+          "native_filter_id": "NATIVE_FILTER-time",
+          "force": false,
+          "result_format": "json",
+          "result_type": "full"
+        },
+        "result_format": "json",
+        "result_type": "full"
+      },
+      "data": {
+        "result": [
+          {
+            "cache_key": "d2506f95a3a8ee70fd1592264619d46c",
+            "cached_dttm": null,
+            "cache_timeout": 10,
+            "applied_template_filters": [],
+            "annotation_data": {},
+            "error": null,
+            "is_cached": null,
+            "query": "SELECT COUNT(*) AS count \nFROM public.order_items \n LIMIT 1000;\n\n",
+            "status": "success",
+            "stacktrace": null,
+            "rowcount": 1,
+            "sql_rowcount": 1,
+            "from_dttm": null,
+            "to_dttm": null,
+            "label_map": {
+              "count": [
+                "count"
+              ],
+              "COUNT(*)": [
+                "count"
+              ]
+            },
+            "colnames": [
+              "count"
+            ],
+            "indexnames": [
+              0
+            ],
+            "coltypes": [
+              0
+            ],
+            "data": [
+              {
+                "count": 1464
+              }
+            ],
+            "result_format": "json",
+            "applied_filters": [],
+            "rejected_filters": []
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T16:36:05.797Z",
+      "request": {
+        "datasource": {
+          "id": 1,
+          "type": "table"
+        },
+        "force": true,
+        "queries": [
+          {
+            "time_range": "No filter",
+            "filters": [],
+            "extras": {
+              "having": "",
+              "where": ""
+            },
+            "applied_time_extras": {},
+            "columns": [],
+            "metrics": [
+              {
+                "aggregate": "SUM",
+                "column": {
+                  "column_name": "amount"
+                },
+                "expressionType": "SIMPLE",
+                "label": "SUM(amount)",
+                "optionName": "metric_SUM_amount"
+              }
+            ],
+            "annotation_layers": [],
+            "row_limit": 10000,
+            "series_limit": 0,
+            "order_desc": true,
+            "url_params": {},
+            "custom_params": {},
+            "custom_form_data": {}
+          }
+        ],
+        "form_data": {
+          "datasource": "1__table",
+          "viz_type": "big_number_total",
+          "slice_id": 2,
+          "cache_timeout": 10,
+          "url_params": {},
+          "metric": {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "amount"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(amount)",
+            "optionName": "metric_SUM_amount"
+          },
+          "adhoc_filters": [],
+          "subheader": "Выручка магазина",
+          "header_font_size": 0.4,
+          "subheader_font_size": 0.15,
+          "y_axis_format": ",.0f",
+          "time_format": "smart_date",
+          "color_scheme": "supersetColors",
+          "row_limit": 10000,
+          "show_legend": true,
+          "time_range": "No filter",
+          "chart_id": 2,
+          "label_colors": {},
+          "shared_label_colors": [
+            "SUM(amount)"
+          ],
+          "map_label_colors": {},
+          "own_color_scheme": "supersetColors",
+          "extra_filters": [],
+          "extra_form_data": {},
+          "dashboardId": 1,
+          "force": true,
+          "result_format": "json",
+          "result_type": "full"
+        },
+        "result_format": "json",
+        "result_type": "full"
+      },
+      "data": {
+        "result": [
+          {
+            "cache_key": "83bb0e1514b1d67fde18d0dad5c5bd4a",
+            "cached_dttm": null,
+            "cache_timeout": 10,
+            "applied_template_filters": [],
+            "annotation_data": {},
+            "error": null,
+            "is_cached": null,
+            "query": "SELECT sum(amount) AS \"SUM(amount)\" \nFROM public.order_items \n LIMIT 10000;\n\n",
+            "status": "success",
+            "stacktrace": null,
+            "rowcount": 1,
+            "sql_rowcount": 1,
+            "from_dttm": null,
+            "to_dttm": null,
+            "label_map": {
+              "SUM(amount)": [
+                "SUM(amount)"
+              ]
+            },
+            "colnames": [
+              "SUM(amount)"
+            ],
+            "indexnames": [
+              0
+            ],
+            "coltypes": [
+              0
+            ],
+            "data": [
+              {
+                "SUM(amount)": 48719540
+              }
+            ],
+            "result_format": "json",
+            "applied_filters": [],
+            "rejected_filters": []
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T16:36:06.405Z",
+      "request": {
+        "datasource": {
+          "id": 1,
+          "type": "table"
+        },
+        "force": true,
+        "queries": [
+          {
+            "time_range": "No filter",
+            "filters": [],
+            "extras": {
+              "time_grain_sqla": "P1M",
+              "having": "",
+              "where": ""
+            },
+            "applied_time_extras": {},
+            "columns": [
+              {
+                "timeGrain": "P1M",
+                "columnType": "BASE_AXIS",
+                "sqlExpression": "order_date",
+                "label": "order_date",
+                "expressionType": "SQL"
+              }
+            ],
+            "metrics": [
+              {
+                "aggregate": "SUM",
+                "column": {
+                  "column_name": "amount"
+                },
+                "expressionType": "SIMPLE",
+                "label": "SUM(amount)",
+                "optionName": "metric_SUM_amount"
+              }
+            ],
+            "orderby": [
+              [
+                {
+                  "aggregate": "SUM",
+                  "column": {
+                    "column_name": "amount"
+                  },
+                  "expressionType": "SIMPLE",
+                  "label": "SUM(amount)",
+                  "optionName": "metric_SUM_amount"
+                },
+                false
+              ]
+            ],
+            "annotation_layers": [],
+            "row_limit": 10000,
+            "series_columns": [],
+            "series_limit": 0,
+            "order_desc": true,
+            "url_params": {},
+            "custom_params": {},
+            "custom_form_data": {},
+            "time_offsets": [],
+            "post_processing": [
+              {
+                "operation": "pivot",
+                "options": {
+                  "index": [
+                    "order_date"
+                  ],
+                  "columns": [],
+                  "aggregates": {
+                    "SUM(amount)": {
+                      "operator": "mean"
+                    }
+                  },
+                  "drop_missing_columns": false
+                }
+              },
+              {
+                "operation": "flatten"
+              }
+            ]
+          }
+        ],
+        "form_data": {
+          "datasource": "1__table",
+          "viz_type": "echarts_timeseries_line",
+          "slice_id": 3,
+          "cache_timeout": 10,
+          "url_params": {},
+          "x_axis": "order_date",
+          "time_grain_sqla": "P1M",
+          "x_axis_sort_asc": true,
+          "x_axis_sort_series": "name",
+          "x_axis_sort_series_ascending": true,
+          "metrics": [
+            {
+              "aggregate": "SUM",
+              "column": {
+                "column_name": "amount"
+              },
+              "expressionType": "SIMPLE",
+              "label": "SUM(amount)",
+              "optionName": "metric_SUM_amount"
+            }
+          ],
+          "groupby": [],
+          "adhoc_filters": [],
+          "order_desc": true,
+          "row_limit": 10000,
+          "truncate_metric": true,
+          "show_empty_columns": true,
+          "comparison_type": "values",
+          "annotation_layers": [],
+          "forecastPeriods": 10,
+          "forecastInterval": 0.8,
+          "x_axis_title_margin": 15,
+          "y_axis_title_margin": 30,
+          "y_axis_title_position": "Left",
+          "sort_series_type": "sum",
+          "color_scheme": "supersetColors",
+          "time_shift_color": true,
+          "seriesType": "line",
+          "only_total": true,
+          "opacity": 0.2,
+          "markerSize": 6,
+          "show_legend": true,
+          "legendType": "scroll",
+          "legendOrientation": "top",
+          "x_axis_time_format": "smart_date",
+          "rich_tooltip": true,
+          "showTooltipTotal": true,
+          "tooltipTimeFormat": "smart_date",
+          "y_axis_format": "SMART_NUMBER",
+          "truncateXAxis": true,
+          "y_axis_bounds": [
+            null,
+            null
+          ],
+          "time_range": "No filter",
+          "chart_id": 3,
+          "label_colors": {},
+          "shared_label_colors": [
+            "SUM(amount)"
+          ],
+          "map_label_colors": {},
+          "own_color_scheme": "supersetColors",
+          "extra_filters": [],
+          "extra_form_data": {},
+          "dashboardId": 1,
+          "force": true,
+          "result_format": "json",
+          "result_type": "full"
+        },
+        "result_format": "json",
+        "result_type": "full"
+      },
+      "data": {
+        "result": [
+          {
+            "cache_key": "6da549ce3fb795798f68cce85647a5c3",
+            "cached_dttm": null,
+            "cache_timeout": 10,
+            "applied_template_filters": [],
+            "annotation_data": {},
+            "error": null,
+            "is_cached": null,
+            "query": "SELECT DATE_TRUNC('month', order_date) AS order_date, sum(amount) AS \"SUM(amount)\" \nFROM public.order_items GROUP BY DATE_TRUNC('month', order_date) ORDER BY \"SUM(amount)\" DESC \n LIMIT 10000;\n\n",
+            "status": "success",
+            "stacktrace": null,
+            "rowcount": 7,
+            "sql_rowcount": 7,
+            "from_dttm": null,
+            "to_dttm": null,
+            "label_map": {
+              "order_date": [
+                "order_date"
+              ],
+              "SUM(amount)": [
+                "SUM(amount)"
+              ]
+            },
+            "colnames": [
+              "order_date",
+              "SUM(amount)"
+            ],
+            "indexnames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "coltypes": [
+              2,
+              0
+            ],
+            "data": [
+              {
+                "order_date": 1780272000000,
+                "SUM(amount)": 7077240
+              },
+              {
+                "order_date": 1782864000000,
+                "SUM(amount)": 6701080
+              },
+              {
+                "order_date": 1785542400000,
+                "SUM(amount)": 7729880
+              },
+              {
+                "order_date": 1788220800000,
+                "SUM(amount)": 7438030
+              },
+              {
+                "order_date": 1790812800000,
+                "SUM(amount)": 9577050
+              },
+              {
+                "order_date": 1793491200000,
+                "SUM(amount)": 8823350
+              },
+              {
+                "order_date": 1796083200000,
+                "SUM(amount)": 1372910
+              }
+            ],
+            "result_format": "json",
+            "applied_filters": [],
+            "rejected_filters": []
+          }
+        ]
+      }
+    },
+    {
+      "at": "2026-12-09T16:36:09.169Z",
+      "request": {
+        "datasource": {
+          "id": 3,
+          "type": "table"
+        },
+        "force": true,
+        "queries": [
+          {
+            "time_range": "No filter",
+            "filters": [],
+            "extras": {
+              "time_grain_sqla": "P1M",
+              "having": "",
+              "where": ""
+            },
+            "applied_time_extras": {},
+            "columns": [
+              {
+                "timeGrain": "P1M",
+                "columnType": "BASE_AXIS",
+                "sqlExpression": "month",
+                "label": "month",
+                "expressionType": "SQL"
+              }
+            ],
+            "metrics": [
+              {
+                "aggregate": "SUM",
+                "column": {
+                  "column_name": "revenue"
+                },
+                "expressionType": "SIMPLE",
+                "label": "SUM(revenue)",
+                "optionName": "metric_SUM_revenue"
+              }
+            ],
+            "orderby": [
+              [
+                {
+                  "aggregate": "SUM",
+                  "column": {
+                    "column_name": "revenue"
+                  },
+                  "expressionType": "SIMPLE",
+                  "label": "SUM(revenue)",
+                  "optionName": "metric_SUM_revenue"
+                },
+                false
+              ]
+            ],
+            "annotation_layers": [],
+            "row_limit": 10000,
+            "series_columns": [],
+            "series_limit": 0,
+            "order_desc": true,
+            "url_params": {},
+            "custom_params": {},
+            "custom_form_data": {},
+            "time_offsets": [],
+            "post_processing": [
+              {
+                "operation": "pivot",
+                "options": {
+                  "index": [
+                    "month"
+                  ],
+                  "columns": [],
+                  "aggregates": {
+                    "SUM(revenue)": {
+                      "operator": "mean"
+                    }
+                  },
+                  "drop_missing_columns": false
+                }
+              },
+              {
+                "operation": "flatten"
+              }
+            ]
+          }
+        ],
+        "form_data": {
+          "datasource": "3__table",
+          "viz_type": "echarts_timeseries_bar",
+          "slice_id": 8,
+          "cache_timeout": 10,
+          "url_params": {},
+          "x_axis": "month",
+          "time_grain_sqla": "P1M",
+          "x_axis_sort_asc": true,
+          "x_axis_sort_series": "name",
+          "x_axis_sort_series_ascending": true,
+          "metrics": [
+            {
+              "aggregate": "SUM",
+              "column": {
+                "column_name": "revenue"
+              },
+              "expressionType": "SIMPLE",
+              "label": "SUM(revenue)",
+              "optionName": "metric_SUM_revenue"
+            }
+          ],
+          "groupby": [],
+          "adhoc_filters": [],
+          "order_desc": true,
+          "row_limit": 10000,
+          "truncate_metric": true,
+          "show_empty_columns": true,
+          "comparison_type": "values",
+          "annotation_layers": [],
+          "forecastPeriods": 10,
+          "forecastInterval": 0.8,
+          "orientation": "vertical",
+          "x_axis_title_margin": 15,
+          "y_axis_title_margin": 30,
+          "y_axis_title_position": "Left",
+          "sort_series_type": "sum",
+          "color_scheme": "supersetColors",
+          "time_shift_color": true,
+          "only_total": true,
+          "show_legend": true,
+          "legendType": "scroll",
+          "legendOrientation": "top",
+          "x_axis_time_format": "smart_date",
+          "y_axis_format": "SMART_NUMBER",
+          "y_axis_bounds": [
+            null,
+            null
+          ],
+          "truncateXAxis": true,
+          "rich_tooltip": true,
+          "showTooltipTotal": true,
+          "tooltipTimeFormat": "smart_date",
+          "time_range": "No filter",
+          "chart_id": 8,
+          "label_colors": {},
+          "shared_label_colors": [
+            "SUM(amount)"
+          ],
+          "map_label_colors": {},
+          "own_color_scheme": "supersetColors",
+          "extra_filters": [],
+          "extra_form_data": {},
+          "dashboardId": 1,
+          "force": true,
+          "result_format": "json",
+          "result_type": "full"
+        },
+        "result_format": "json",
+        "result_type": "full"
+      },
+      "data": {
+        "result": [
+          {
+            "cache_key": "cc5dd2c96c4b03eebb9347b84e60ed85",
+            "cached_dttm": null,
+            "cache_timeout": 10,
+            "applied_template_filters": [],
+            "annotation_data": {},
+            "error": null,
+            "is_cached": null,
+            "query": "SELECT DATE_TRUNC('month', month) AS month, sum(revenue) AS \"SUM(revenue)\" \nFROM (SELECT date_trunc('month', o.order_date) AS month,\nSUM(o.quantity*p.price) AS revenue FROM orders o\nJOIN products p ON p.id=o.product_id GROUP BY 1\n) AS virtual_table GROUP BY DATE_TRUNC('month', month) ORDER BY \"SUM(revenue)\" DESC \n LIMIT 10000;\n\n",
+            "status": "success",
+            "stacktrace": null,
+            "rowcount": 7,
+            "sql_rowcount": 7,
+            "from_dttm": null,
+            "to_dttm": null,
+            "label_map": {
+              "month": [
+                "month"
+              ],
+              "SUM(revenue)": [
+                "SUM(revenue)"
+              ]
+            },
+            "colnames": [
+              "month",
+              "SUM(revenue)"
+            ],
+            "indexnames": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "coltypes": [
+              2,
+              0
+            ],
+            "data": [
+              {
+                "month": 1780272000000,
+                "SUM(revenue)": 7077240
+              },
+              {
+                "month": 1782864000000,
+                "SUM(revenue)": 6701080
+              },
+              {
+                "month": 1785542400000,
+                "SUM(revenue)": 7729880
+              },
+              {
+                "month": 1788220800000,
+                "SUM(revenue)": 7438030
+              },
+              {
+                "month": 1790812800000,
+                "SUM(revenue)": 9577050
+              },
+              {
+                "month": 1793491200000,
+                "SUM(revenue)": 8823350
+              },
+              {
+                "month": 1796083200000,
+                "SUM(revenue)": 1372910
+              }
+            ],
+            "result_format": "json",
+            "applied_filters": [],
+            "rejected_filters": []
+          }
+        ]
+      }
+    }
+  ]
+}

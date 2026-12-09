@@ -1,0 +1,30 @@
+{
+  "baseline_orders": 1464,
+  "baseline_revenue": "47346630.00",
+  "final_orders": 1514,
+  "final_revenue": "48719540.00",
+  "quarter_revenue": "25838430.00",
+  "charts": 11,
+  "dashboard_charts": 10,
+  "all_observed_chart_requests_successful": true,
+  "connections": {
+    "shop-pg": {
+      "status": 200,
+      "response": {
+        "message": "OK"
+      }
+    },
+    "delivery-mysql": {
+      "status": 200,
+      "response": {
+        "message": "OK"
+      }
+    }
+  },
+  "viewer_read_only": true,
+  "viewer_sqllab_redirected": true,
+  "import_status": 200,
+  "persistence_passed": true,
+  "auto_refresh_passed": true,
+  "time_filter_sql_checked": true
+}

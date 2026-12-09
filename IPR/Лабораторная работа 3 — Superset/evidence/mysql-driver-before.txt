@@ -1,0 +1,7 @@
+Unable to find image 'apache/superset:5.0.0' locally
+5.0.0: Pulling from apache/superset
+Digest: sha256:09735adaae3945c5a8fabbeca31a7954c8c74de195702ba61622aee8604d5c55
+Status: Downloaded newer image for apache/superset:5.0.0
+Traceback (most recent call last):
+  File "<string>", line 1, in <module>
+ModuleNotFoundError: No module named 'MySQLdb'

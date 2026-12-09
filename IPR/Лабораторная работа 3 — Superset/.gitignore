@@ -1,0 +1,8 @@
+.env
+*.log
+__pycache__/
+
+.browser*
+publish/
+upstream/
+!evidence/recreate.log

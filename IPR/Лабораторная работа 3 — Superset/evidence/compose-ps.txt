@@ -1,0 +1,4 @@
+NAME                             IMAGE                       COMMAND                  SERVICE    CREATED          STATUS                             PORTS
+hse-monitoring-lab3-db-1         postgres:16                 "docker-entrypoint.s…"   db         9 minutes ago    Up 9 minutes (healthy)             5432/tcp
+hse-monitoring-lab3-mysql-1      mysql:8.0                   "docker-entrypoint.s…"   mysql      9 minutes ago    Up 9 minutes (healthy)             3306/tcp, 33060/tcp
+hse-monitoring-lab3-superset-1   hse-monitoring-lab3:local   "/app/docker/entrypo…"   superset   16 seconds ago   Up 12 seconds (health: starting)   127.0.0.1:8089->8088/tcp

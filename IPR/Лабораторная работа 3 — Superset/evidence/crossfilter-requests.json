@@ -1,0 +1,1734 @@
+[
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "No filter",
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [],
+        "metrics": [
+          {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "amount"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(amount)",
+            "optionName": "metric_SUM_amount"
+          }
+        ],
+        "annotation_layers": [],
+        "row_limit": 10000,
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {}
+      }
+    ],
+    "form_data": {
+      "datasource": "1__table",
+      "viz_type": "big_number_total",
+      "slice_id": 2,
+      "cache_timeout": 10,
+      "url_params": {},
+      "metric": {
+        "aggregate": "SUM",
+        "column": {
+          "column_name": "amount"
+        },
+        "expressionType": "SIMPLE",
+        "label": "SUM(amount)",
+        "optionName": "metric_SUM_amount"
+      },
+      "adhoc_filters": [],
+      "subheader": "Выручка магазина",
+      "header_font_size": 0.4,
+      "subheader_font_size": 0.15,
+      "y_axis_format": ",.0f",
+      "time_format": "smart_date",
+      "color_scheme": "supersetColors",
+      "row_limit": 10000,
+      "show_legend": true,
+      "time_range": "No filter",
+      "chart_id": 2,
+      "label_colors": {},
+      "shared_label_colors": [
+        "SUM(amount)"
+      ],
+      "map_label_colors": {},
+      "own_color_scheme": "supersetColors",
+      "extra_filters": [],
+      "extra_form_data": {},
+      "dashboardId": 1,
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "No filter",
+        "filters": [],
+        "extras": {
+          "time_grain_sqla": "P1M",
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [
+          {
+            "timeGrain": "P1M",
+            "columnType": "BASE_AXIS",
+            "sqlExpression": "order_date",
+            "label": "order_date",
+            "expressionType": "SQL"
+          }
+        ],
+        "metrics": [
+          {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "amount"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(amount)",
+            "optionName": "metric_SUM_amount"
+          }
+        ],
+        "orderby": [
+          [
+            {
+              "aggregate": "SUM",
+              "column": {
+                "column_name": "amount"
+              },
+              "expressionType": "SIMPLE",
+              "label": "SUM(amount)",
+              "optionName": "metric_SUM_amount"
+            },
+            false
+          ]
+        ],
+        "annotation_layers": [],
+        "row_limit": 10000,
+        "series_columns": [],
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {},
+        "time_offsets": [],
+        "post_processing": [
+          {
+            "operation": "pivot",
+            "options": {
+              "index": [
+                "order_date"
+              ],
+              "columns": [],
+              "aggregates": {
+                "SUM(amount)": {
+                  "operator": "mean"
+                }
+              },
+              "drop_missing_columns": false
+            }
+          },
+          {
+            "operation": "flatten"
+          }
+        ]
+      }
+    ],
+    "form_data": {
+      "datasource": "1__table",
+      "viz_type": "echarts_timeseries_line",
+      "slice_id": 3,
+      "cache_timeout": 10,
+      "url_params": {},
+      "x_axis": "order_date",
+      "time_grain_sqla": "P1M",
+      "x_axis_sort_asc": true,
+      "x_axis_sort_series": "name",
+      "x_axis_sort_series_ascending": true,
+      "metrics": [
+        {
+          "aggregate": "SUM",
+          "column": {
+            "column_name": "amount"
+          },
+          "expressionType": "SIMPLE",
+          "label": "SUM(amount)",
+          "optionName": "metric_SUM_amount"
+        }
+      ],
+      "groupby": [],
+      "adhoc_filters": [],
+      "order_desc": true,
+      "row_limit": 10000,
+      "truncate_metric": true,
+      "show_empty_columns": true,
+      "comparison_type": "values",
+      "annotation_layers": [],
+      "forecastPeriods": 10,
+      "forecastInterval": 0.8,
+      "x_axis_title_margin": 15,
+      "y_axis_title_margin": 30,
+      "y_axis_title_position": "Left",
+      "sort_series_type": "sum",
+      "color_scheme": "supersetColors",
+      "time_shift_color": true,
+      "seriesType": "line",
+      "only_total": true,
+      "opacity": 0.2,
+      "markerSize": 6,
+      "show_legend": true,
+      "legendType": "scroll",
+      "legendOrientation": "top",
+      "x_axis_time_format": "smart_date",
+      "rich_tooltip": true,
+      "showTooltipTotal": true,
+      "tooltipTimeFormat": "smart_date",
+      "y_axis_format": "SMART_NUMBER",
+      "truncateXAxis": true,
+      "y_axis_bounds": [
+        null,
+        null
+      ],
+      "time_range": "No filter",
+      "chart_id": 3,
+      "label_colors": {},
+      "shared_label_colors": [
+        "SUM(amount)"
+      ],
+      "map_label_colors": {},
+      "own_color_scheme": "supersetColors",
+      "extra_filters": [],
+      "extra_form_data": {},
+      "dashboardId": 1,
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 3,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "No filter",
+        "filters": [],
+        "extras": {
+          "time_grain_sqla": "P1M",
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [
+          {
+            "timeGrain": "P1M",
+            "columnType": "BASE_AXIS",
+            "sqlExpression": "month",
+            "label": "month",
+            "expressionType": "SQL"
+          }
+        ],
+        "metrics": [
+          {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "revenue"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(revenue)",
+            "optionName": "metric_SUM_revenue"
+          }
+        ],
+        "orderby": [
+          [
+            {
+              "aggregate": "SUM",
+              "column": {
+                "column_name": "revenue"
+              },
+              "expressionType": "SIMPLE",
+              "label": "SUM(revenue)",
+              "optionName": "metric_SUM_revenue"
+            },
+            false
+          ]
+        ],
+        "annotation_layers": [],
+        "row_limit": 10000,
+        "series_columns": [],
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {},
+        "time_offsets": [],
+        "post_processing": [
+          {
+            "operation": "pivot",
+            "options": {
+              "index": [
+                "month"
+              ],
+              "columns": [],
+              "aggregates": {
+                "SUM(revenue)": {
+                  "operator": "mean"
+                }
+              },
+              "drop_missing_columns": false
+            }
+          },
+          {
+            "operation": "flatten"
+          }
+        ]
+      }
+    ],
+    "form_data": {
+      "datasource": "3__table",
+      "viz_type": "echarts_timeseries_bar",
+      "slice_id": 8,
+      "cache_timeout": 10,
+      "url_params": {},
+      "x_axis": "month",
+      "time_grain_sqla": "P1M",
+      "x_axis_sort_asc": true,
+      "x_axis_sort_series": "name",
+      "x_axis_sort_series_ascending": true,
+      "metrics": [
+        {
+          "aggregate": "SUM",
+          "column": {
+            "column_name": "revenue"
+          },
+          "expressionType": "SIMPLE",
+          "label": "SUM(revenue)",
+          "optionName": "metric_SUM_revenue"
+        }
+      ],
+      "groupby": [],
+      "adhoc_filters": [],
+      "order_desc": true,
+      "row_limit": 10000,
+      "truncate_metric": true,
+      "show_empty_columns": true,
+      "comparison_type": "values",
+      "annotation_layers": [],
+      "forecastPeriods": 10,
+      "forecastInterval": 0.8,
+      "orientation": "vertical",
+      "x_axis_title_margin": 15,
+      "y_axis_title_margin": 30,
+      "y_axis_title_position": "Left",
+      "sort_series_type": "sum",
+      "color_scheme": "supersetColors",
+      "time_shift_color": true,
+      "only_total": true,
+      "show_legend": true,
+      "legendType": "scroll",
+      "legendOrientation": "top",
+      "x_axis_time_format": "smart_date",
+      "y_axis_format": "SMART_NUMBER",
+      "y_axis_bounds": [
+        null,
+        null
+      ],
+      "truncateXAxis": true,
+      "rich_tooltip": true,
+      "showTooltipTotal": true,
+      "tooltipTimeFormat": "smart_date",
+      "time_range": "No filter",
+      "chart_id": 8,
+      "label_colors": {},
+      "shared_label_colors": [
+        "SUM(amount)"
+      ],
+      "map_label_colors": {},
+      "own_color_scheme": "supersetColors",
+      "extra_filters": [],
+      "extra_form_data": {},
+      "dashboardId": 1,
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "No filter",
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [
+          {
+            "columnType": "BASE_AXIS",
+            "sqlExpression": "category",
+            "label": "category",
+            "expressionType": "SQL"
+          }
+        ],
+        "metrics": [
+          {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "amount"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(amount)",
+            "optionName": "metric_SUM_amount"
+          }
+        ],
+        "orderby": [
+          [
+            {
+              "aggregate": "SUM",
+              "column": {
+                "column_name": "amount"
+              },
+              "expressionType": "SIMPLE",
+              "label": "SUM(amount)",
+              "optionName": "metric_SUM_amount"
+            },
+            false
+          ]
+        ],
+        "annotation_layers": [],
+        "row_limit": 10000,
+        "series_columns": [],
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {},
+        "time_offsets": [],
+        "post_processing": [
+          {
+            "operation": "pivot",
+            "options": {
+              "index": [
+                "category"
+              ],
+              "columns": [],
+              "aggregates": {
+                "SUM(amount)": {
+                  "operator": "mean"
+                }
+              },
+              "drop_missing_columns": false
+            }
+          },
+          {
+            "operation": "flatten"
+          }
+        ]
+      }
+    ],
+    "form_data": {
+      "datasource": "1__table",
+      "viz_type": "echarts_timeseries_bar",
+      "slice_id": 4,
+      "cache_timeout": 10,
+      "url_params": {},
+      "x_axis": "category",
+      "x_axis_sort_asc": true,
+      "x_axis_sort_series": "sum",
+      "x_axis_sort_series_ascending": false,
+      "metrics": [
+        {
+          "aggregate": "SUM",
+          "column": {
+            "column_name": "amount"
+          },
+          "expressionType": "SIMPLE",
+          "label": "SUM(amount)",
+          "optionName": "metric_SUM_amount"
+        }
+      ],
+      "groupby": [],
+      "adhoc_filters": [],
+      "order_desc": true,
+      "row_limit": 10000,
+      "truncate_metric": true,
+      "show_empty_columns": true,
+      "comparison_type": "values",
+      "annotation_layers": [],
+      "forecastPeriods": 10,
+      "forecastInterval": 0.8,
+      "orientation": "vertical",
+      "x_axis_title_margin": 15,
+      "y_axis_title_margin": 30,
+      "y_axis_title_position": "Left",
+      "sort_series_type": "sum",
+      "color_scheme": "supersetColors",
+      "time_shift_color": true,
+      "only_total": true,
+      "show_legend": true,
+      "legendType": "scroll",
+      "legendOrientation": "top",
+      "x_axis_time_format": "smart_date",
+      "y_axis_format": "SMART_NUMBER",
+      "y_axis_bounds": [
+        null,
+        null
+      ],
+      "truncateXAxis": true,
+      "rich_tooltip": true,
+      "showTooltipTotal": true,
+      "tooltipTimeFormat": "smart_date",
+      "time_range": "No filter",
+      "chart_id": 4,
+      "label_colors": {},
+      "shared_label_colors": [
+        "SUM(amount)"
+      ],
+      "map_label_colors": {},
+      "own_color_scheme": "supersetColors",
+      "extra_filters": [],
+      "extra_form_data": {},
+      "dashboardId": 1,
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "No filter",
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [
+          "city"
+        ],
+        "metrics": [
+          {
+            "expressionType": "SQL",
+            "label": "COUNT(*)",
+            "optionName": "metric_count",
+            "sqlExpression": "COUNT(*)"
+          }
+        ],
+        "orderby": [
+          [
+            {
+              "expressionType": "SQL",
+              "label": "COUNT(*)",
+              "optionName": "metric_count",
+              "sqlExpression": "COUNT(*)"
+            },
+            false
+          ]
+        ],
+        "annotation_layers": [],
+        "row_limit": 10000,
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {}
+      }
+    ],
+    "form_data": {
+      "datasource": "1__table",
+      "viz_type": "pie",
+      "slice_id": 5,
+      "cache_timeout": 10,
+      "url_params": {},
+      "groupby": [
+        "city"
+      ],
+      "metric": {
+        "expressionType": "SQL",
+        "label": "COUNT(*)",
+        "optionName": "metric_count",
+        "sqlExpression": "COUNT(*)"
+      },
+      "adhoc_filters": [],
+      "row_limit": 10000,
+      "sort_by_metric": true,
+      "color_scheme": "supersetColors",
+      "show_labels_threshold": 5,
+      "show_legend": true,
+      "legendType": "scroll",
+      "legendOrientation": "top",
+      "label_type": "key_percent",
+      "number_format": "SMART_NUMBER",
+      "date_format": "smart_date",
+      "show_labels": true,
+      "labels_outside": true,
+      "outerRadius": 70,
+      "innerRadius": 30,
+      "emit_filter": true,
+      "time_range": "No filter",
+      "chart_id": 5,
+      "label_colors": {},
+      "shared_label_colors": [
+        "SUM(amount)"
+      ],
+      "map_label_colors": {},
+      "own_color_scheme": "supersetColors",
+      "extra_filters": [],
+      "extra_form_data": {},
+      "dashboardId": 1,
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "No filter",
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [
+          "category",
+          "product"
+        ],
+        "metrics": [
+          {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "amount"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(amount)",
+            "optionName": "metric_SUM_amount"
+          }
+        ],
+        "annotation_layers": [],
+        "row_limit": 10000,
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {}
+      }
+    ],
+    "form_data": {
+      "datasource": "1__table",
+      "viz_type": "treemap_v2",
+      "slice_id": 7,
+      "cache_timeout": 10,
+      "url_params": {},
+      "groupby": [
+        "category",
+        "product"
+      ],
+      "metric": {
+        "aggregate": "SUM",
+        "column": {
+          "column_name": "amount"
+        },
+        "expressionType": "SIMPLE",
+        "label": "SUM(amount)",
+        "optionName": "metric_SUM_amount"
+      },
+      "row_limit": 10000,
+      "adhoc_filters": [],
+      "color_scheme": "supersetColors",
+      "show_labels": true,
+      "show_upper_labels": true,
+      "label_type": "key_value",
+      "number_format": "SMART_NUMBER",
+      "date_format": "smart_date",
+      "show_legend": true,
+      "time_range": "No filter",
+      "chart_id": 7,
+      "label_colors": {},
+      "shared_label_colors": [
+        "SUM(amount)"
+      ],
+      "map_label_colors": {},
+      "own_color_scheme": "supersetColors",
+      "extra_filters": [],
+      "extra_form_data": {},
+      "dashboardId": 1,
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [
+          "category"
+        ],
+        "metrics": [],
+        "orderby": [
+          [
+            "category",
+            true
+          ]
+        ],
+        "annotation_layers": [],
+        "row_limit": 1000,
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {
+          "native_filters_key": "YtkwoKzuViw"
+        },
+        "custom_params": {},
+        "custom_form_data": {}
+      }
+    ],
+    "form_data": {
+      "enableEmptyFilter": false,
+      "multiSelect": true,
+      "searchAllOptions": false,
+      "datasource": "1__table",
+      "groupby": [
+        "category"
+      ],
+      "adhoc_filters": [],
+      "extra_filters": [],
+      "extra_form_data": {},
+      "metrics": [
+        "count"
+      ],
+      "row_limit": 1000,
+      "showSearch": true,
+      "url_params": {
+        "native_filters_key": "YtkwoKzuViw"
+      },
+      "inView": true,
+      "viz_type": "filter_select",
+      "type": "NATIVE_FILTER",
+      "dashboardId": 1,
+      "native_filter_id": "NATIVE_FILTER-category",
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "filters": [],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [],
+        "metrics": [
+          "count"
+        ],
+        "annotation_layers": [],
+        "row_limit": 1000,
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {
+          "native_filters_key": "YtkwoKzuViw"
+        },
+        "custom_params": {},
+        "custom_form_data": {}
+      }
+    ],
+    "form_data": {
+      "datasource": "1__table",
+      "adhoc_filters": [],
+      "extra_filters": [],
+      "extra_form_data": {},
+      "metrics": [
+        "count"
+      ],
+      "row_limit": 1000,
+      "showSearch": true,
+      "defaultValue": "No filter",
+      "url_params": {
+        "native_filters_key": "YtkwoKzuViw"
+      },
+      "inView": true,
+      "viz_type": "filter_time",
+      "type": "NATIVE_FILTER",
+      "dashboardId": 1,
+      "native_filter_id": "NATIVE_FILTER-time",
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "No filter",
+        "filters": [
+          {
+            "col": "city",
+            "op": "IN",
+            "val": [
+              "Москва"
+            ]
+          }
+        ],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [],
+        "metrics": [
+          {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "amount"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(amount)",
+            "optionName": "metric_SUM_amount"
+          }
+        ],
+        "annotation_layers": [],
+        "row_limit": 10000,
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {}
+      }
+    ],
+    "form_data": {
+      "datasource": "1__table",
+      "viz_type": "big_number_total",
+      "slice_id": 2,
+      "cache_timeout": 10,
+      "url_params": {},
+      "metric": {
+        "aggregate": "SUM",
+        "column": {
+          "column_name": "amount"
+        },
+        "expressionType": "SIMPLE",
+        "label": "SUM(amount)",
+        "optionName": "metric_SUM_amount"
+      },
+      "adhoc_filters": [],
+      "subheader": "Выручка магазина",
+      "header_font_size": 0.4,
+      "subheader_font_size": 0.15,
+      "y_axis_format": ",.0f",
+      "time_format": "smart_date",
+      "color_scheme": "supersetColors",
+      "row_limit": 10000,
+      "show_legend": true,
+      "time_range": "No filter",
+      "chart_id": 2,
+      "label_colors": {},
+      "shared_label_colors": [
+        "SUM(amount)"
+      ],
+      "map_label_colors": {},
+      "own_color_scheme": "supersetColors",
+      "extra_filters": [],
+      "extra_form_data": {
+        "filters": [
+          {
+            "col": "city",
+            "op": "IN",
+            "val": [
+              "Москва"
+            ]
+          }
+        ]
+      },
+      "dataMask": {
+        "3": {
+          "id": "3",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "4": {
+          "id": "4",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "5": {
+          "id": "5",
+          "extraFormData": {
+            "filters": [
+              {
+                "col": "city",
+                "op": "IN",
+                "val": [
+                  "Москва"
+                ]
+              }
+            ]
+          },
+          "filterState": {
+            "value": [
+              [
+                "Москва"
+              ]
+            ],
+            "selectedValues": [
+              "Москва"
+            ]
+          },
+          "ownState": {}
+        },
+        "6": {
+          "id": "6",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "7": {
+          "id": "7",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "8": {
+          "id": "8",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "9": {
+          "id": "9",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "10": {
+          "id": "10",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "11": {
+          "id": "11",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "NATIVE_FILTER-category": {
+          "id": "NATIVE_FILTER-category",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "NATIVE_FILTER-time": {
+          "id": "NATIVE_FILTER-time",
+          "extraFormData": {},
+          "filterState": {
+            "value": "No filter"
+          },
+          "ownState": {}
+        }
+      },
+      "extraControls": {},
+      "dashboardId": 1,
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "No filter",
+        "filters": [
+          {
+            "col": "city",
+            "op": "IN",
+            "val": [
+              "Москва"
+            ]
+          }
+        ],
+        "extras": {
+          "time_grain_sqla": "P1M",
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [
+          {
+            "timeGrain": "P1M",
+            "columnType": "BASE_AXIS",
+            "sqlExpression": "order_date",
+            "label": "order_date",
+            "expressionType": "SQL"
+          }
+        ],
+        "metrics": [
+          {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "amount"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(amount)",
+            "optionName": "metric_SUM_amount"
+          }
+        ],
+        "orderby": [
+          [
+            {
+              "aggregate": "SUM",
+              "column": {
+                "column_name": "amount"
+              },
+              "expressionType": "SIMPLE",
+              "label": "SUM(amount)",
+              "optionName": "metric_SUM_amount"
+            },
+            false
+          ]
+        ],
+        "annotation_layers": [],
+        "row_limit": 10000,
+        "series_columns": [],
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {},
+        "time_offsets": [],
+        "post_processing": [
+          {
+            "operation": "pivot",
+            "options": {
+              "index": [
+                "order_date"
+              ],
+              "columns": [],
+              "aggregates": {
+                "SUM(amount)": {
+                  "operator": "mean"
+                }
+              },
+              "drop_missing_columns": false
+            }
+          },
+          {
+            "operation": "flatten"
+          }
+        ]
+      }
+    ],
+    "form_data": {
+      "datasource": "1__table",
+      "viz_type": "echarts_timeseries_line",
+      "slice_id": 3,
+      "cache_timeout": 10,
+      "url_params": {},
+      "x_axis": "order_date",
+      "time_grain_sqla": "P1M",
+      "x_axis_sort_asc": true,
+      "x_axis_sort_series": "name",
+      "x_axis_sort_series_ascending": true,
+      "metrics": [
+        {
+          "aggregate": "SUM",
+          "column": {
+            "column_name": "amount"
+          },
+          "expressionType": "SIMPLE",
+          "label": "SUM(amount)",
+          "optionName": "metric_SUM_amount"
+        }
+      ],
+      "groupby": [],
+      "adhoc_filters": [],
+      "order_desc": true,
+      "row_limit": 10000,
+      "truncate_metric": true,
+      "show_empty_columns": true,
+      "comparison_type": "values",
+      "annotation_layers": [],
+      "forecastPeriods": 10,
+      "forecastInterval": 0.8,
+      "x_axis_title_margin": 15,
+      "y_axis_title_margin": 30,
+      "y_axis_title_position": "Left",
+      "sort_series_type": "sum",
+      "color_scheme": "supersetColors",
+      "time_shift_color": true,
+      "seriesType": "line",
+      "only_total": true,
+      "opacity": 0.2,
+      "markerSize": 6,
+      "show_legend": true,
+      "legendType": "scroll",
+      "legendOrientation": "top",
+      "x_axis_time_format": "smart_date",
+      "rich_tooltip": true,
+      "showTooltipTotal": true,
+      "tooltipTimeFormat": "smart_date",
+      "y_axis_format": "SMART_NUMBER",
+      "truncateXAxis": true,
+      "y_axis_bounds": [
+        null,
+        null
+      ],
+      "time_range": "No filter",
+      "chart_id": 3,
+      "label_colors": {},
+      "shared_label_colors": [
+        "SUM(amount)"
+      ],
+      "map_label_colors": {},
+      "own_color_scheme": "supersetColors",
+      "extra_filters": [],
+      "extra_form_data": {
+        "filters": [
+          {
+            "col": "city",
+            "op": "IN",
+            "val": [
+              "Москва"
+            ]
+          }
+        ]
+      },
+      "dataMask": {
+        "3": {
+          "id": "3",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "4": {
+          "id": "4",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "5": {
+          "id": "5",
+          "extraFormData": {
+            "filters": [
+              {
+                "col": "city",
+                "op": "IN",
+                "val": [
+                  "Москва"
+                ]
+              }
+            ]
+          },
+          "filterState": {
+            "value": [
+              [
+                "Москва"
+              ]
+            ],
+            "selectedValues": [
+              "Москва"
+            ]
+          },
+          "ownState": {}
+        },
+        "6": {
+          "id": "6",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "7": {
+          "id": "7",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "8": {
+          "id": "8",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "9": {
+          "id": "9",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "10": {
+          "id": "10",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "11": {
+          "id": "11",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "NATIVE_FILTER-category": {
+          "id": "NATIVE_FILTER-category",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "NATIVE_FILTER-time": {
+          "id": "NATIVE_FILTER-time",
+          "extraFormData": {},
+          "filterState": {
+            "value": "No filter"
+          },
+          "ownState": {}
+        }
+      },
+      "extraControls": {},
+      "dashboardId": 1,
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "No filter",
+        "filters": [
+          {
+            "col": "city",
+            "op": "IN",
+            "val": [
+              "Москва"
+            ]
+          }
+        ],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [
+          {
+            "columnType": "BASE_AXIS",
+            "sqlExpression": "category",
+            "label": "category",
+            "expressionType": "SQL"
+          }
+        ],
+        "metrics": [
+          {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "amount"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(amount)",
+            "optionName": "metric_SUM_amount"
+          }
+        ],
+        "orderby": [
+          [
+            {
+              "aggregate": "SUM",
+              "column": {
+                "column_name": "amount"
+              },
+              "expressionType": "SIMPLE",
+              "label": "SUM(amount)",
+              "optionName": "metric_SUM_amount"
+            },
+            false
+          ]
+        ],
+        "annotation_layers": [],
+        "row_limit": 10000,
+        "series_columns": [],
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {},
+        "time_offsets": [],
+        "post_processing": [
+          {
+            "operation": "pivot",
+            "options": {
+              "index": [
+                "category"
+              ],
+              "columns": [],
+              "aggregates": {
+                "SUM(amount)": {
+                  "operator": "mean"
+                }
+              },
+              "drop_missing_columns": false
+            }
+          },
+          {
+            "operation": "flatten"
+          }
+        ]
+      }
+    ],
+    "form_data": {
+      "datasource": "1__table",
+      "viz_type": "echarts_timeseries_bar",
+      "slice_id": 4,
+      "cache_timeout": 10,
+      "url_params": {},
+      "x_axis": "category",
+      "x_axis_sort_asc": true,
+      "x_axis_sort_series": "sum",
+      "x_axis_sort_series_ascending": false,
+      "metrics": [
+        {
+          "aggregate": "SUM",
+          "column": {
+            "column_name": "amount"
+          },
+          "expressionType": "SIMPLE",
+          "label": "SUM(amount)",
+          "optionName": "metric_SUM_amount"
+        }
+      ],
+      "groupby": [],
+      "adhoc_filters": [],
+      "order_desc": true,
+      "row_limit": 10000,
+      "truncate_metric": true,
+      "show_empty_columns": true,
+      "comparison_type": "values",
+      "annotation_layers": [],
+      "forecastPeriods": 10,
+      "forecastInterval": 0.8,
+      "orientation": "vertical",
+      "x_axis_title_margin": 15,
+      "y_axis_title_margin": 30,
+      "y_axis_title_position": "Left",
+      "sort_series_type": "sum",
+      "color_scheme": "supersetColors",
+      "time_shift_color": true,
+      "only_total": true,
+      "show_legend": true,
+      "legendType": "scroll",
+      "legendOrientation": "top",
+      "x_axis_time_format": "smart_date",
+      "y_axis_format": "SMART_NUMBER",
+      "y_axis_bounds": [
+        null,
+        null
+      ],
+      "truncateXAxis": true,
+      "rich_tooltip": true,
+      "showTooltipTotal": true,
+      "tooltipTimeFormat": "smart_date",
+      "time_range": "No filter",
+      "chart_id": 4,
+      "label_colors": {},
+      "shared_label_colors": [
+        "SUM(amount)"
+      ],
+      "map_label_colors": {},
+      "own_color_scheme": "supersetColors",
+      "extra_filters": [],
+      "extra_form_data": {
+        "filters": [
+          {
+            "col": "city",
+            "op": "IN",
+            "val": [
+              "Москва"
+            ]
+          }
+        ]
+      },
+      "dataMask": {
+        "3": {
+          "id": "3",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "4": {
+          "id": "4",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "5": {
+          "id": "5",
+          "extraFormData": {
+            "filters": [
+              {
+                "col": "city",
+                "op": "IN",
+                "val": [
+                  "Москва"
+                ]
+              }
+            ]
+          },
+          "filterState": {
+            "value": [
+              [
+                "Москва"
+              ]
+            ],
+            "selectedValues": [
+              "Москва"
+            ]
+          },
+          "ownState": {}
+        },
+        "6": {
+          "id": "6",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "7": {
+          "id": "7",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "8": {
+          "id": "8",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "9": {
+          "id": "9",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "10": {
+          "id": "10",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "11": {
+          "id": "11",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "NATIVE_FILTER-category": {
+          "id": "NATIVE_FILTER-category",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "NATIVE_FILTER-time": {
+          "id": "NATIVE_FILTER-time",
+          "extraFormData": {},
+          "filterState": {
+            "value": "No filter"
+          },
+          "ownState": {}
+        }
+      },
+      "extraControls": {},
+      "dashboardId": 1,
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  },
+  {
+    "datasource": {
+      "id": 1,
+      "type": "table"
+    },
+    "force": false,
+    "queries": [
+      {
+        "time_range": "No filter",
+        "filters": [
+          {
+            "col": "city",
+            "op": "IN",
+            "val": [
+              "Москва"
+            ]
+          }
+        ],
+        "extras": {
+          "having": "",
+          "where": ""
+        },
+        "applied_time_extras": {},
+        "columns": [
+          "category",
+          "product"
+        ],
+        "metrics": [
+          {
+            "aggregate": "SUM",
+            "column": {
+              "column_name": "amount"
+            },
+            "expressionType": "SIMPLE",
+            "label": "SUM(amount)",
+            "optionName": "metric_SUM_amount"
+          }
+        ],
+        "annotation_layers": [],
+        "row_limit": 10000,
+        "series_limit": 0,
+        "order_desc": true,
+        "url_params": {},
+        "custom_params": {},
+        "custom_form_data": {}
+      }
+    ],
+    "form_data": {
+      "datasource": "1__table",
+      "viz_type": "treemap_v2",
+      "slice_id": 7,
+      "cache_timeout": 10,
+      "url_params": {},
+      "groupby": [
+        "category",
+        "product"
+      ],
+      "metric": {
+        "aggregate": "SUM",
+        "column": {
+          "column_name": "amount"
+        },
+        "expressionType": "SIMPLE",
+        "label": "SUM(amount)",
+        "optionName": "metric_SUM_amount"
+      },
+      "row_limit": 10000,
+      "adhoc_filters": [],
+      "color_scheme": "supersetColors",
+      "show_labels": true,
+      "show_upper_labels": true,
+      "label_type": "key_value",
+      "number_format": "SMART_NUMBER",
+      "date_format": "smart_date",
+      "show_legend": true,
+      "time_range": "No filter",
+      "chart_id": 7,
+      "label_colors": {},
+      "shared_label_colors": [
+        "SUM(amount)"
+      ],
+      "map_label_colors": {},
+      "own_color_scheme": "supersetColors",
+      "extra_filters": [],
+      "extra_form_data": {
+        "filters": [
+          {
+            "col": "city",
+            "op": "IN",
+            "val": [
+              "Москва"
+            ]
+          }
+        ]
+      },
+      "dataMask": {
+        "3": {
+          "id": "3",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "4": {
+          "id": "4",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "5": {
+          "id": "5",
+          "extraFormData": {
+            "filters": [
+              {
+                "col": "city",
+                "op": "IN",
+                "val": [
+                  "Москва"
+                ]
+              }
+            ]
+          },
+          "filterState": {
+            "value": [
+              [
+                "Москва"
+              ]
+            ],
+            "selectedValues": [
+              "Москва"
+            ]
+          },
+          "ownState": {}
+        },
+        "6": {
+          "id": "6",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "7": {
+          "id": "7",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "8": {
+          "id": "8",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "9": {
+          "id": "9",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "10": {
+          "id": "10",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "11": {
+          "id": "11",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "NATIVE_FILTER-category": {
+          "id": "NATIVE_FILTER-category",
+          "extraFormData": {},
+          "filterState": {},
+          "ownState": {}
+        },
+        "NATIVE_FILTER-time": {
+          "id": "NATIVE_FILTER-time",
+          "extraFormData": {},
+          "filterState": {
+            "value": "No filter"
+          },
+          "ownState": {}
+        }
+      },
+      "extraControls": {},
+      "dashboardId": 1,
+      "force": false,
+      "result_format": "json",
+      "result_type": "full"
+    },
+    "result_format": "json",
+    "result_type": "full"
+  }
+]

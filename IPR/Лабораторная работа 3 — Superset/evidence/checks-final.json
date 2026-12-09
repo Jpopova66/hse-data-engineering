@@ -1,0 +1,180 @@
+{
+  "totals": [
+    {
+      "rows": 1514,
+      "orders": 1514,
+      "revenue": "48719540.00"
+    }
+  ],
+  "categories": [
+    {
+      "category": "Электроника",
+      "revenue": "33941690.00"
+    },
+    {
+      "category": "Спорт",
+      "revenue": "9444500.00"
+    },
+    {
+      "category": "Одежда",
+      "revenue": "4108060.00"
+    },
+    {
+      "category": "Книги",
+      "revenue": "772410.00"
+    },
+    {
+      "category": "Продукты",
+      "revenue": "452880.00"
+    }
+  ],
+  "cities": [
+    {
+      "city": "Москва",
+      "orders": 335,
+      "revenue": "12155430.00"
+    },
+    {
+      "city": "Санкт-Петербург",
+      "orders": 307,
+      "revenue": "9217330.00"
+    },
+    {
+      "city": "Казань",
+      "orders": 296,
+      "revenue": "10284990.00"
+    },
+    {
+      "city": "Екатеринбург",
+      "orders": 290,
+      "revenue": "8281390.00"
+    },
+    {
+      "city": "Новосибирск",
+      "orders": 286,
+      "revenue": "8780400.00"
+    }
+  ],
+  "monthly": [
+    {
+      "month": "2026-06-01 00:00:00+00:00",
+      "revenue": "7077240.00"
+    },
+    {
+      "month": "2026-07-01 00:00:00+00:00",
+      "revenue": "6701080.00"
+    },
+    {
+      "month": "2026-08-01 00:00:00+00:00",
+      "revenue": "7729880.00"
+    },
+    {
+      "month": "2026-09-01 00:00:00+00:00",
+      "revenue": "7438030.00"
+    },
+    {
+      "month": "2026-10-01 00:00:00+00:00",
+      "revenue": "9577050.00"
+    },
+    {
+      "month": "2026-11-01 00:00:00+00:00",
+      "revenue": "8823350.00"
+    },
+    {
+      "month": "2026-12-01 00:00:00+00:00",
+      "revenue": "1372910.00"
+    }
+  ],
+  "top5": [
+    {
+      "product": "Ноутбук Pro",
+      "revenue": "22767470.00"
+    },
+    {
+      "product": "Смартфон X1",
+      "revenue": "8937020.00"
+    },
+    {
+      "product": "Велосипед",
+      "revenue": "7946820.00"
+    },
+    {
+      "product": "Куртка зимняя",
+      "revenue": "2307690.00"
+    },
+    {
+      "product": "Наушники Air",
+      "revenue": "2237200.00"
+    }
+  ],
+  "avg_check": [
+    {
+      "city": "Москва",
+      "avg_check": "36284.87"
+    },
+    {
+      "city": "Казань",
+      "avg_check": "34746.59"
+    },
+    {
+      "city": "Новосибирск",
+      "avg_check": "30700.70"
+    },
+    {
+      "city": "Санкт-Петербург",
+      "avg_check": "30023.88"
+    },
+    {
+      "city": "Екатеринбург",
+      "avg_check": "28556.52"
+    }
+  ],
+  "electronics": [
+    {
+      "orders": 286,
+      "revenue": "33941690.00"
+    }
+  ],
+  "quarter": [
+    {
+      "orders": 728,
+      "revenue": "25838430.00"
+    }
+  ],
+  "deliveries": [
+    {
+      "district": "Юг",
+      "orders_count": "702"
+    },
+    {
+      "district": "Центр",
+      "orders_count": "697"
+    },
+    {
+      "district": "Запад",
+      "orders_count": "654"
+    },
+    {
+      "district": "Север",
+      "orders_count": "610"
+    },
+    {
+      "district": "Восток",
+      "orders_count": "596"
+    }
+  ],
+  "connections": {
+    "shop-pg": {
+      "status": 200,
+      "response": {
+        "message": "OK"
+      }
+    },
+    "delivery-mysql": {
+      "status": 200,
+      "response": {
+        "message": "OK"
+      }
+    }
+  }
+}

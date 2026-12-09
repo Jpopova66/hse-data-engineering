@@ -1,0 +1,1828 @@
+[
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A2%7D&dashboard_id=1",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "83bb0e1514b1d67fde18d0dad5c5bd4a",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT sum(amount) AS \"SUM(amount)\" \nFROM public.order_items \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 1,
+          "sql_rowcount": 1,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "SUM(amount)": [
+              "SUM(amount)"
+            ]
+          },
+          "colnames": [
+            "SUM(amount)"
+          ],
+          "indexnames": [
+            0
+          ],
+          "coltypes": [
+            0
+          ],
+          "data": [
+            {
+              "SUM(amount)": 47346630
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A8%7D&dashboard_id=1",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "cc5dd2c96c4b03eebb9347b84e60ed85",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT DATE_TRUNC('month', month) AS month, sum(revenue) AS \"SUM(revenue)\" \nFROM (SELECT date_trunc('month', o.order_date) AS month,\nSUM(o.quantity*p.price) AS revenue FROM orders o\nJOIN products p ON p.id=o.product_id GROUP BY 1\n) AS virtual_table GROUP BY DATE_TRUNC('month', month) ORDER BY \"SUM(revenue)\" DESC \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 6,
+          "sql_rowcount": 6,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "month": [
+              "month"
+            ],
+            "SUM(revenue)": [
+              "SUM(revenue)"
+            ]
+          },
+          "colnames": [
+            "month",
+            "SUM(revenue)"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "coltypes": [
+            2,
+            0
+          ],
+          "data": [
+            {
+              "month": 1780272000000,
+              "SUM(revenue)": 7077240
+            },
+            {
+              "month": 1782864000000,
+              "SUM(revenue)": 6701080
+            },
+            {
+              "month": 1785542400000,
+              "SUM(revenue)": 7729880
+            },
+            {
+              "month": 1788220800000,
+              "SUM(revenue)": 7438030
+            },
+            {
+              "month": 1790812800000,
+              "SUM(revenue)": 9577050
+            },
+            {
+              "month": 1793491200000,
+              "SUM(revenue)": 8823350
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A3%7D&dashboard_id=1",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "6da549ce3fb795798f68cce85647a5c3",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT DATE_TRUNC('month', order_date) AS order_date, sum(amount) AS \"SUM(amount)\" \nFROM public.order_items GROUP BY DATE_TRUNC('month', order_date) ORDER BY \"SUM(amount)\" DESC \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 6,
+          "sql_rowcount": 6,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "order_date": [
+              "order_date"
+            ],
+            "SUM(amount)": [
+              "SUM(amount)"
+            ]
+          },
+          "colnames": [
+            "order_date",
+            "SUM(amount)"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "coltypes": [
+            2,
+            0
+          ],
+          "data": [
+            {
+              "order_date": 1780272000000,
+              "SUM(amount)": 7077240
+            },
+            {
+              "order_date": 1782864000000,
+              "SUM(amount)": 6701080
+            },
+            {
+              "order_date": 1785542400000,
+              "SUM(amount)": 7729880
+            },
+            {
+              "order_date": 1788220800000,
+              "SUM(amount)": 7438030
+            },
+            {
+              "order_date": 1790812800000,
+              "SUM(amount)": 9577050
+            },
+            {
+              "order_date": 1793491200000,
+              "SUM(amount)": 8823350
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "a2a40aa6a961c5c4fa320aed103c2f63",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT category AS category \nFROM public.order_items GROUP BY category ORDER BY category ASC \n LIMIT 1000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 5,
+          "sql_rowcount": 5,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "category": [
+              "category"
+            ]
+          },
+          "colnames": [
+            "category"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "coltypes": [
+            1
+          ],
+          "data": [
+            {
+              "category": "Книги"
+            },
+            {
+              "category": "Одежда"
+            },
+            {
+              "category": "Продукты"
+            },
+            {
+              "category": "Спорт"
+            },
+            {
+              "category": "Электроника"
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "d2506f95a3a8ee70fd1592264619d46c",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT COUNT(*) AS count \nFROM public.order_items \n LIMIT 1000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 1,
+          "sql_rowcount": 1,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "count": [
+              "count"
+            ],
+            "COUNT(*)": [
+              "count"
+            ]
+          },
+          "colnames": [
+            "count"
+          ],
+          "indexnames": [
+            0
+          ],
+          "coltypes": [
+            0
+          ],
+          "data": [
+            {
+              "count": 1464
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A1%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "5793edda865a1cf6f5b41921dc2a22d1",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT product AS product, city AS city, amount AS amount \nFROM public.order_items \n LIMIT 100;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 100,
+          "sql_rowcount": 100,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "product": [
+              "product"
+            ],
+            "city": [
+              "city"
+            ],
+            "amount": [
+              "amount"
+            ]
+          },
+          "colnames": [
+            "product",
+            "city",
+            "amount"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17,
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34,
+            35,
+            36,
+            37,
+            38,
+            39,
+            40,
+            41,
+            42,
+            43,
+            44,
+            45,
+            46,
+            47,
+            48,
+            49,
+            50,
+            51,
+            52,
+            53,
+            54,
+            55,
+            56,
+            57,
+            58,
+            59,
+            60,
+            61,
+            62,
+            63,
+            64,
+            65,
+            66,
+            67,
+            68,
+            69,
+            70,
+            71,
+            72,
+            73,
+            74,
+            75,
+            76,
+            77,
+            78,
+            79,
+            80,
+            81,
+            82,
+            83,
+            84,
+            85,
+            86,
+            87,
+            88,
+            89,
+            90,
+            91,
+            92,
+            93,
+            94,
+            95,
+            96,
+            97,
+            98,
+            99
+          ],
+          "coltypes": [
+            1,
+            1,
+            0
+          ],
+          "data": [
+            {
+              "product": "Комикс",
+              "city": "Екатеринбург",
+              "amount": 980
+            },
+            {
+              "product": "Смартфон X1",
+              "city": "Санкт-Петербург",
+              "amount": 29990
+            },
+            {
+              "product": "Шоколад",
+              "city": "Казань",
+              "amount": 380
+            },
+            {
+              "product": "Комикс",
+              "city": "Екатеринбург",
+              "amount": 1470
+            },
+            {
+              "product": "Гантели 10 кг",
+              "city": "Москва",
+              "amount": 14950
+            },
+            {
+              "product": "Наушники Air",
+              "city": "Екатеринбург",
+              "amount": 15980
+            },
+            {
+              "product": "Ноутбук Pro",
+              "city": "Казань",
+              "amount": 449950
+            },
+            {
+              "product": "Джинсы",
+              "city": "Казань",
+              "amount": 11970
+            },
+            {
+              "product": "Велосипед",
+              "city": "Екатеринбург",
+              "amount": 124950
+            },
+            {
+              "product": "Куртка зимняя",
+              "city": "Новосибирск",
+              "amount": 29970
+            },
+            {
+              "product": "Футболка",
+              "city": "Санкт-Петербург",
+              "amount": 5960
+            },
+            {
+              "product": "Куртка зимняя",
+              "city": "Москва",
+              "amount": 19980
+            },
+            {
+              "product": "Гантели 10 кг",
+              "city": "Новосибирск",
+              "amount": 14950
+            },
+            {
+              "product": "Наушники Air",
+              "city": "Москва",
+              "amount": 39950
+            },
+            {
+              "product": "Футболка",
+              "city": "Екатеринбург",
+              "amount": 5960
+            },
+            {
+              "product": "Смартфон X1",
+              "city": "Москва",
+              "amount": 29990
+            },
+            {
+              "product": "Джинсы",
+              "city": "Москва",
+              "amount": 3990
+            },
+            {
+              "product": "Велосипед",
+              "city": "Санкт-Петербург",
+              "amount": 24990
+            },
+            {
+              "product": "Роман \"Мастер\"",
+              "city": "Москва",
+              "amount": 690
+            },
+            {
+              "product": "Шоколад",
+              "city": "Новосибирск",
+              "amount": 950
+            },
+            {
+              "product": "Шоколад",
+              "city": "Москва",
+              "amount": 380
+            },
+            {
+              "product": "Коврик для йоги",
+              "city": "Санкт-Петербург",
+              "amount": 1590
+            },
+            {
+              "product": "Джинсы",
+              "city": "Екатеринбург",
+              "amount": 11970
+            },
+            {
+              "product": "Ноутбук Pro",
+              "city": "Санкт-Петербург",
+              "amount": 179980
+            },
+            {
+              "product": "Велосипед",
+              "city": "Санкт-Петербург",
+              "amount": 124950
+            },
+            {
+              "product": "Куртка зимняя",
+              "city": "Москва",
+              "amount": 19980
+            },
+            {
+              "product": "Джинсы",
+              "city": "Екатеринбург",
+              "amount": 15960
+            },
+            {
+              "product": "Роман \"Мастер\"",
+              "city": "Казань",
+              "amount": 2070
+            },
+            {
+              "product": "Футболка",
+              "city": "Казань",
+              "amount": 7450
+            },
+            {
+              "product": "Роман \"Мастер\"",
+              "city": "Казань",
+              "amount": 690
+            },
+            {
+              "product": "Велосипед",
+              "city": "Москва",
+              "amount": 24990
+            },
+            {
+              "product": "Роман \"Мастер\"",
+              "city": "Новосибирск",
+              "amount": 3450
+            },
+            {
+              "product": "Чай зелёный",
+              "city": "Екатеринбург",
+              "amount": 1950
+            },
+            {
+              "product": "Наушники Air",
+              "city": "Москва",
+              "amount": 15980
+            },
+            {
+              "product": "Джинсы",
+              "city": "Москва",
+              "amount": 7980
+            },
+            {
+              "product": "Роман \"Мастер\"",
+              "city": "Санкт-Петербург",
+              "amount": 2070
+            },
+            {
+              "product": "Коврик для йоги",
+              "city": "Екатеринбург",
+              "amount": 6360
+            },
+            {
+              "product": "Велосипед",
+              "city": "Санкт-Петербург",
+              "amount": 124950
+            },
+            {
+              "product": "Кофе зерновой",
+              "city": "Екатеринбург",
+              "amount": 4450
+            },
+            {
+              "product": "Чай зелёный",
+              "city": "Казань",
+              "amount": 1950
+            },
+            {
+              "product": "Роман \"Мастер\"",
+              "city": "Екатеринбург",
+              "amount": 690
+            },
+            {
+              "product": "Шоколад",
+              "city": "Новосибирск",
+              "amount": 570
+            },
+            {
+              "product": "Кофе зерновой",
+              "city": "Москва",
+              "amount": 4450
+            },
+            {
+              "product": "Велосипед",
+              "city": "Казань",
+              "amount": 24990
+            },
+            {
+              "product": "Чай зелёный",
+              "city": "Екатеринбург",
+              "amount": 1560
+            },
+            {
+              "product": "Коврик для йоги",
+              "city": "Новосибирск",
+              "amount": 4770
+            },
+            {
+              "product": "Наушники Air",
+              "city": "Казань",
+              "amount": 7990
+            },
+            {
+              "product": "Велосипед",
+              "city": "Новосибирск",
+              "amount": 124950
+            },
+            {
+              "product": "Роман \"Мастер\"",
+              "city": "Екатеринбург",
+              "amount": 2760
+            },
+            {
+              "product": "Коврик для йоги",
+              "city": "Екатеринбург",
+              "amount": 4770
+            },
+            {
+              "product": "Велосипед",
+              "city": "Казань",
+              "amount": 74970
+            },
+            {
+              "product": "Кофе зерновой",
+              "city": "Казань",
+              "amount": 4450
+            },
+            {
+              "product": "Велосипед",
+              "city": "Санкт-Петербург",
+              "amount": 49980
+            },
+            {
+              "product": "Роман \"Мастер\"",
+              "city": "Казань",
+              "amount": 1380
+            },
+            {
+              "product": "Комикс",
+              "city": "Санкт-Петербург",
+              "amount": 2450
+            },
+            {
+              "product": "Кофе зерновой",
+              "city": "Казань",
+              "amount": 890
+            },
+            {
+              "product": "Кофе зерновой",
+              "city": "Екатеринбург",
+              "amount": 4450
+            },
+            {
+              "product": "Ноутбук Pro",
+              "city": "Казань",
+              "amount": 179980
+            },
+            {
+              "product": "Коврик для йоги",
+              "city": "Новосибирск",
+              "amount": 1590
+            },
+            {
+              "product": "Гантели 10 кг",
+              "city": "Новосибирск",
+              "amount": 14950
+            },
+            {
+              "product": "Джинсы",
+              "city": "Новосибирск",
+              "amount": 11970
+            },
+            {
+              "product": "Комикс",
+              "city": "Санкт-Петербург",
+              "amount": 1470
+            },
+            {
+              "product": "Шоколад",
+              "city": "Санкт-Петербург",
+              "amount": 570
+            },
+            {
+              "product": "Наушники Air",
+              "city": "Новосибирск",
+              "amount": 39950
+            },
+            {
+              "product": "Чай зелёный",
+              "city": "Новосибирск",
+              "amount": 1170
+            },
+            {
+              "product": "Гантели 10 кг",
+              "city": "Москва",
+              "amount": 14950
+            },
+            {
+              "product": "Смартфон X1",
+              "city": "Санкт-Петербург",
+              "amount": 29990
+            },
+            {
+              "product": "Учебник по SQL",
+              "city": "Москва",
+              "amount": 3870
+            },
+            {
+              "product": "Гантели 10 кг",
+              "city": "Санкт-Петербург",
+              "amount": 2990
+            },
+            {
+              "product": "Ноутбук Pro",
+              "city": "Москва",
+              "amount": 359960
+            },
+            {
+              "product": "Кофе зерновой",
+              "city": "Екатеринбург",
+              "amount": 4450
+            },
+            {
+              "product": "Куртка зимняя",
+              "city": "Москва",
+              "amount": 49950
+            },
+            {
+              "product": "Гантели 10 кг",
+              "city": "Санкт-Петербург",
+              "amount": 8970
+            },
+            {
+              "product": "Велосипед",
+              "city": "Санкт-Петербург",
+              "amount": 124950
+            },
+            {
+              "product": "Смартфон X1",
+              "city": "Санкт-Петербург",
+              "amount": 89970
+            },
+            {
+              "product": "Смартфон X1",
+              "city": "Новосибирск",
+              "amount": 29990
+            },
+            {
+              "product": "Ноутбук Pro",
+              "city": "Москва",
+              "amount": 449950
+            },
+            {
+              "product": "Чай зелёный",
+              "city": "Новосибирск",
+              "amount": 390
+            },
+            {
+              "product": "Наушники Air",
+              "city": "Новосибирск",
+              "amount": 23970
+            },
+            {
+              "product": "Учебник по SQL",
+              "city": "Екатеринбург",
+              "amount": 3870
+            },
+            {
+              "product": "Чай зелёный",
+              "city": "Казань",
+              "amount": 780
+            },
+            {
+              "product": "Кофе зерновой",
+              "city": "Екатеринбург",
+              "amount": 1780
+            },
+            {
+              "product": "Джинсы",
+              "city": "Новосибирск",
+              "amount": 19950
+            },
+            {
+              "product": "Гантели 10 кг",
+              "city": "Москва",
+              "amount": 2990
+            },
+            {
+              "product": "Коврик для йоги",
+              "city": "Новосибирск",
+              "amount": 4770
+            },
+            {
+              "product": "Роман \"Мастер\"",
+              "city": "Казань",
+              "amount": 2760
+            },
+            {
+              "product": "Гантели 10 кг",
+              "city": "Санкт-Петербург",
+              "amount": 2990
+            },
+            {
+              "product": "Роман \"Мастер\"",
+              "city": "Новосибирск",
+              "amount": 1380
+            },
+            {
+              "product": "Кофе зерновой",
+              "city": "Санкт-Петербург",
+              "amount": 890
+            },
+            {
+              "product": "Комикс",
+              "city": "Санкт-Петербург",
+              "amount": 980
+            },
+            {
+              "product": "Учебник по SQL",
+              "city": "Екатеринбург",
+              "amount": 1290
+            },
+            {
+              "product": "Велосипед",
+              "city": "Казань",
+              "amount": 74970
+            },
+            {
+              "product": "Кофе зерновой",
+              "city": "Казань",
+              "amount": 1780
+            },
+            {
+              "product": "Гантели 10 кг",
+              "city": "Казань",
+              "amount": 8970
+            },
+            {
+              "product": "Кофе зерновой",
+              "city": "Санкт-Петербург",
+              "amount": 1780
+            },
+            {
+              "product": "Ноутбук Pro",
+              "city": "Санкт-Петербург",
+              "amount": 269970
+            },
+            {
+              "product": "Коврик для йоги",
+              "city": "Санкт-Петербург",
+              "amount": 7950
+            },
+            {
+              "product": "Чай зелёный",
+              "city": "Екатеринбург",
+              "amount": 1950
+            },
+            {
+              "product": "Футболка",
+              "city": "Екатеринбург",
+              "amount": 1490
+            },
+            {
+              "product": "Футболка",
+              "city": "Екатеринбург",
+              "amount": 4470
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "order_date"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A2%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "443c2d610bd4cdbcc2f3afe0317a3dd9",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT sum(amount) AS \"SUM(amount)\" \nFROM public.order_items \n LIMIT 50000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 1,
+          "sql_rowcount": 1,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "SUM(amount)": [
+              "SUM(amount)"
+            ]
+          },
+          "colnames": [
+            "SUM(amount)"
+          ],
+          "indexnames": [
+            0
+          ],
+          "coltypes": [
+            0
+          ],
+          "data": [
+            {
+              "SUM(amount)": 47346630
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "order_date"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A3%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "d0fd42eb0352031648c5c1115e43e725",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT DATE_TRUNC('month', order_date) AS order_date, sum(amount) AS \"SUM(amount)\" \nFROM public.order_items GROUP BY DATE_TRUNC('month', order_date) ORDER BY \"SUM(amount)\" DESC \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 6,
+          "sql_rowcount": 6,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "order_date": [
+              "order_date"
+            ],
+            "SUM(amount)": [
+              "SUM(amount)"
+            ]
+          },
+          "colnames": [
+            "order_date",
+            "SUM(amount)"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "coltypes": [
+            2,
+            0
+          ],
+          "data": [
+            {
+              "order_date": 1780272000000,
+              "SUM(amount)": 7077240
+            },
+            {
+              "order_date": 1782864000000,
+              "SUM(amount)": 6701080
+            },
+            {
+              "order_date": 1785542400000,
+              "SUM(amount)": 7729880
+            },
+            {
+              "order_date": 1788220800000,
+              "SUM(amount)": 7438030
+            },
+            {
+              "order_date": 1790812800000,
+              "SUM(amount)": 9577050
+            },
+            {
+              "order_date": 1793491200000,
+              "SUM(amount)": 8823350
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "order_date"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A4%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "8ac500cb5ac39d8684def9e8af2e63bb",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT category AS category, sum(amount) AS \"SUM(amount)\" \nFROM public.order_items GROUP BY category ORDER BY \"SUM(amount)\" DESC \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 5,
+          "sql_rowcount": 5,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "category": [
+              "category"
+            ],
+            "SUM(amount)": [
+              "SUM(amount)"
+            ]
+          },
+          "colnames": [
+            "category",
+            "SUM(amount)"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "coltypes": [
+            1,
+            0
+          ],
+          "data": [
+            {
+              "category": "Книги",
+              "SUM(amount)": 718920
+            },
+            {
+              "category": "Одежда",
+              "SUM(amount)": 3935880
+            },
+            {
+              "category": "Продукты",
+              "SUM(amount)": 442490
+            },
+            {
+              "category": "Спорт",
+              "SUM(amount)": 9299450
+            },
+            {
+              "category": "Электроника",
+              "SUM(amount)": 32949890
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "order_date"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A5%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "f819fabdf4b683f1d2f8fce2533e7c9e",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT city AS city, COUNT(*) AS \"COUNT(*)\" \nFROM public.order_items GROUP BY city ORDER BY \"COUNT(*)\" DESC \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 5,
+          "sql_rowcount": 5,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "city": [
+              "city"
+            ],
+            "COUNT(*)": [
+              "COUNT(*)"
+            ]
+          },
+          "colnames": [
+            "city",
+            "COUNT(*)"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "coltypes": [
+            1,
+            0
+          ],
+          "data": [
+            {
+              "city": "Санкт-Петербург",
+              "COUNT(*)": 307
+            },
+            {
+              "city": "Казань",
+              "COUNT(*)": 296
+            },
+            {
+              "city": "Екатеринбург",
+              "COUNT(*)": 290
+            },
+            {
+              "city": "Новосибирск",
+              "COUNT(*)": 286
+            },
+            {
+              "city": "Москва",
+              "COUNT(*)": 285
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "order_date"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A6%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "7e8c792570ea60f874a1064fd6fc7b42",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT product AS product, sum(amount) AS \"SUM(amount)\", sum(quantity) AS \"SUM(quantity)\" \nFROM public.order_items GROUP BY product ORDER BY \"SUM(amount)\" DESC \n LIMIT 10;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 10,
+          "sql_rowcount": 10,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "product": [
+              "product"
+            ],
+            "SUM(amount)": [
+              "SUM(amount)"
+            ],
+            "SUM(quantity)": [
+              "SUM(quantity)"
+            ]
+          },
+          "colnames": [
+            "product",
+            "SUM(amount)",
+            "SUM(quantity)"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "coltypes": [
+            1,
+            0,
+            0
+          ],
+          "data": [
+            {
+              "product": "Ноутбук Pro",
+              "SUM(amount)": 22047550,
+              "SUM(quantity)": 245
+            },
+            {
+              "product": "Смартфон X1",
+              "SUM(amount)": 8697100,
+              "SUM(quantity)": 290
+            },
+            {
+              "product": "Велосипед",
+              "SUM(amount)": 7821870,
+              "SUM(quantity)": 313
+            },
+            {
+              "product": "Наушники Air",
+              "SUM(amount)": 2205240,
+              "SUM(quantity)": 276
+            },
+            {
+              "product": "Куртка зимняя",
+              "SUM(amount)": 2187810,
+              "SUM(quantity)": 219
+            },
+            {
+              "product": "Джинсы",
+              "SUM(amount)": 1260840,
+              "SUM(quantity)": 316
+            },
+            {
+              "product": "Гантели 10 кг",
+              "SUM(amount)": 1043510,
+              "SUM(quantity)": 349
+            },
+            {
+              "product": "Футболка",
+              "SUM(amount)": 487230,
+              "SUM(quantity)": 327
+            },
+            {
+              "product": "Коврик для йоги",
+              "SUM(amount)": 434070,
+              "SUM(quantity)": 273
+            },
+            {
+              "product": "Учебник по SQL",
+              "SUM(amount)": 359910,
+              "SUM(quantity)": 279
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "order_date"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A7%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "c8d247c98df279f8e7830e1cb6f317c5",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT category AS category, product AS product, sum(amount) AS \"SUM(amount)\" \nFROM public.order_items GROUP BY category, product \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 15,
+          "sql_rowcount": 15,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "category": [
+              "category"
+            ],
+            "product": [
+              "product"
+            ],
+            "SUM(amount)": [
+              "SUM(amount)"
+            ]
+          },
+          "colnames": [
+            "category",
+            "product",
+            "SUM(amount)"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14
+          ],
+          "coltypes": [
+            1,
+            1,
+            0
+          ],
+          "data": [
+            {
+              "category": "Электроника",
+              "product": "Смартфон X1",
+              "SUM(amount)": 8697100
+            },
+            {
+              "category": "Одежда",
+              "product": "Футболка",
+              "SUM(amount)": 487230
+            },
+            {
+              "category": "Электроника",
+              "product": "Наушники Air",
+              "SUM(amount)": 2205240
+            },
+            {
+              "category": "Спорт",
+              "product": "Гантели 10 кг",
+              "SUM(amount)": 1043510
+            },
+            {
+              "category": "Одежда",
+              "product": "Куртка зимняя",
+              "SUM(amount)": 2187810
+            },
+            {
+              "category": "Книги",
+              "product": "Комикс",
+              "SUM(amount)": 149940
+            },
+            {
+              "category": "Книги",
+              "product": "Учебник по SQL",
+              "SUM(amount)": 359910
+            },
+            {
+              "category": "Продукты",
+              "product": "Чай зелёный",
+              "SUM(amount)": 103350
+            },
+            {
+              "category": "Книги",
+              "product": "Роман \"Мастер\"",
+              "SUM(amount)": 209070
+            },
+            {
+              "category": "Продукты",
+              "product": "Кофе зерновой",
+              "SUM(amount)": 284800
+            },
+            {
+              "category": "Одежда",
+              "product": "Джинсы",
+              "SUM(amount)": 1260840
+            },
+            {
+              "category": "Спорт",
+              "product": "Велосипед",
+              "SUM(amount)": 7821870
+            },
+            {
+              "category": "Продукты",
+              "product": "Шоколад",
+              "SUM(amount)": 54340
+            },
+            {
+              "category": "Электроника",
+              "product": "Ноутбук Pro",
+              "SUM(amount)": 22047550
+            },
+            {
+              "category": "Спорт",
+              "product": "Коврик для йоги",
+              "SUM(amount)": 434070
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "order_date"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A8%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "52e2b4d2fce7b3b1bc03dca66f48c11d",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT DATE_TRUNC('month', month) AS month, sum(revenue) AS \"SUM(revenue)\" \nFROM (SELECT date_trunc('month', o.order_date) AS month,\nSUM(o.quantity*p.price) AS revenue FROM orders o\nJOIN products p ON p.id=o.product_id GROUP BY 1\n) AS virtual_table GROUP BY DATE_TRUNC('month', month) ORDER BY \"SUM(revenue)\" DESC \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 6,
+          "sql_rowcount": 6,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "month": [
+              "month"
+            ],
+            "SUM(revenue)": [
+              "SUM(revenue)"
+            ]
+          },
+          "colnames": [
+            "month",
+            "SUM(revenue)"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "coltypes": [
+            2,
+            0
+          ],
+          "data": [
+            {
+              "month": 1780272000000,
+              "SUM(revenue)": 7077240
+            },
+            {
+              "month": 1782864000000,
+              "SUM(revenue)": 6701080
+            },
+            {
+              "month": 1785542400000,
+              "SUM(revenue)": 7729880
+            },
+            {
+              "month": 1788220800000,
+              "SUM(revenue)": 7438030
+            },
+            {
+              "month": 1790812800000,
+              "SUM(revenue)": 9577050
+            },
+            {
+              "month": 1793491200000,
+              "SUM(revenue)": 8823350
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "month"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A9%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "bc3afc770b66bfe4835b77ca39f9fd99",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT district AS district, sum(orders_count) AS `SUM(orders_count)` \nFROM deliveries GROUP BY district ORDER BY `SUM(orders_count)` DESC \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 5,
+          "sql_rowcount": 5,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "district": [
+              "district"
+            ],
+            "SUM(orders_count)": [
+              "SUM(orders_count)"
+            ]
+          },
+          "colnames": [
+            "district",
+            "SUM(orders_count)"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "coltypes": [
+            1,
+            0
+          ],
+          "data": [
+            {
+              "district": "Ð¡ÐµÐ²ÐµÑ€",
+              "SUM(orders_count)": 610
+            },
+            {
+              "district": "Ð¦ÐµÐ½Ñ‚Ñ€",
+              "SUM(orders_count)": 697
+            },
+            {
+              "district": "Ð®Ð³",
+              "SUM(orders_count)": 702
+            },
+            {
+              "district": "Ð—Ð°Ð¿Ð°Ð´",
+              "SUM(orders_count)": 654
+            },
+            {
+              "district": "Ð’Ð¾ÑÑ‚Ð¾Ðº",
+              "SUM(orders_count)": 596
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "delivery_date"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A10%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "4172a3c7969cc7002158383e10656e16",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT city AS city, SUM(amount) / COUNT(DISTINCT id) AS \"Средний чек\" \nFROM public.order_items GROUP BY city ORDER BY \"Средний чек\" DESC \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 5,
+          "sql_rowcount": 5,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "city": [
+              "city"
+            ],
+            "Средний чек": [
+              "Средний чек"
+            ]
+          },
+          "colnames": [
+            "city",
+            "Средний чек"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "coltypes": [
+            1,
+            0
+          ],
+          "data": [
+            {
+              "city": "Екатеринбург",
+              "Средний чек": 28556.51724137931
+            },
+            {
+              "city": "Казань",
+              "Средний чек": 34746.58783783784
+            },
+            {
+              "city": "Москва",
+              "Средний чек": 37833.40350877193
+            },
+            {
+              "city": "Новосибирск",
+              "Средний чек": 30700.6993006993
+            },
+            {
+              "city": "Санкт-Петербург",
+              "Средний чек": 30023.876221498373
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "order_date"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  },
+  {
+    "url": "http://localhost:8089/api/v1/chart/data?form_data=%7B%22slice_id%22%3A11%7D",
+    "status": 200,
+    "data": {
+      "result": [
+        {
+          "cache_key": "d48fc01f6cb5441796d101cc0e102e0e",
+          "cached_dttm": null,
+          "cache_timeout": 10,
+          "applied_template_filters": [],
+          "annotation_data": {},
+          "error": null,
+          "is_cached": null,
+          "query": "SELECT DATE_TRUNC('month', date_trunc('month', order_date)) AS \"месяц\", COUNT(*) AS \"COUNT(*)\" \nFROM public.order_items GROUP BY DATE_TRUNC('month', date_trunc('month', order_date)) ORDER BY \"COUNT(*)\" DESC \n LIMIT 10000;\n\n",
+          "status": "success",
+          "stacktrace": null,
+          "rowcount": 6,
+          "sql_rowcount": 6,
+          "from_dttm": null,
+          "to_dttm": null,
+          "label_map": {
+            "месяц": [
+              "месяц"
+            ],
+            "COUNT(*)": [
+              "COUNT(*)"
+            ]
+          },
+          "colnames": [
+            "месяц",
+            "COUNT(*)"
+          ],
+          "indexnames": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "coltypes": [
+            2,
+            0
+          ],
+          "data": [
+            {
+              "месяц": 1780272000000,
+              "COUNT(*)": 240
+            },
+            {
+              "месяц": 1782864000000,
+              "COUNT(*)": 248
+            },
+            {
+              "месяц": 1785542400000,
+              "COUNT(*)": 248
+            },
+            {
+              "месяц": 1788220800000,
+              "COUNT(*)": 240
+            },
+            {
+              "месяц": 1790812800000,
+              "COUNT(*)": 248
+            },
+            {
+              "месяц": 1793491200000,
+              "COUNT(*)": 240
+            }
+          ],
+          "result_format": "json",
+          "applied_filters": [
+            {
+              "column": "order_date"
+            }
+          ],
+          "rejected_filters": []
+        }
+      ]
+    }
+  }
+]

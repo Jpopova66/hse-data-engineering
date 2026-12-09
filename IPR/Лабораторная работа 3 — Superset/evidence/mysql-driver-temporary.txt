@@ -1,0 +1,5 @@
+Resolved 1 package in 445ms
+Prepared 1 package in 292ms
+Installed 1 package in 7ms
+ + pymysql==1.2.4
+2.2.8

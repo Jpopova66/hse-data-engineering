@@ -1,0 +1,14 @@
+{
+  "dashboard": {
+    "status": 200,
+    "url": "http://localhost:8089/api/v1/dashboard/1",
+    "body": "{\"result\":{\"certification_details\":null,\"certified_by\":null,\"changed_by\":{\"first_name\":\"Admin\",\"id\":1,\"last_name\":\"Admin\"},\"changed_by_name\":\"Admin Admin\",\"changed_on\":\"2026-12-09T16:27:57.474609\",\"ch"
+  },
+  "sql_lab": {
+    "status": 200,
+    "url": "http://localhost:8089/superset/welcome/",
+    "body": "\n\n\n\n  <!DOCTYPE html>\n    \n  \n  <html>\n    <head>\n      \n\n\n      <title>\n          Superset  \n      </title>\n         <link rel=\"icon\"\n      type=\"image/png\"  href=\"/static/assets/images/favicon.png\" "
+  },
+  "edit_button": 0,
+  "sql_menu": 0
+}

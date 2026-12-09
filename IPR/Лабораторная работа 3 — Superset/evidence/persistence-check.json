@@ -1,0 +1,7 @@
+{
+  "dashboard_id": 1,
+  "title": "Продажи магазина",
+  "chart_count": 10,
+  "after_recreate": true,
+  "body": "Dashboards\nCharts\nDatasets\nSQL\nSettings\nFilters\nКатегория\n5 options\nПериод\nNo filter\nFilters out of scope (0)\nApply filters\nClear all\nПродажи магазина\nПродажи магазина\nPublished\nNot available\nnow\nEdit dashboard\nВыручка магазина, июнь–ноябрь 2026\n\nPostgreSQL: продажи. MySQL: доставки.\n\nОбзор\n \nКатегории и города\n \nДетали\n \n01 — Общая выручка\n1\n48,719,540\nВыручка магазина\n02 — Выручка по месяцам\n1\n07 — Выручка по месяцам (SQL)\n1"
+}
