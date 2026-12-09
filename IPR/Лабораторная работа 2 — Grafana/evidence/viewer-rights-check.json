@@ -1,0 +1,19 @@
+{
+  "dashboard_status": 200,
+  "viewer_can_edit": false,
+  "viewer_can_save": false,
+  "folder_uid": "production",
+  "folder_update_status": 403,
+  "folder_update_response": {
+    "accessErrorId": "ACE6271844757",
+    "message": "You'll need additional permissions to perform this action. Permissions needed: folders:write",
+    "title": "Access denied"
+  },
+  "admin_endpoint": "/api/admin/settings",
+  "admin_endpoint_status": 403,
+  "admin_response": {
+    "accessErrorId": "ACE1930613644",
+    "message": "You'll need additional permissions to perform this action. Permissions needed: settings:read",
+    "title": "Access denied"
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "datasources": {
+    "delivery-mysql": "OK",
+    "shop-pg": "OK",
+    "prometheus": "OK"
+  },
+  "dashboards": {
+    "lab2-server": {
+      "title": "Сервер",
+      "provisioned": true,
+      "folder": "Production"
+    },
+    "lab2-sales": {
+      "title": "Продажи магазина",
+      "provisioned": true,
+      "folder": "Продажи"
+    },
+    "lab2-summary": {
+      "title": "Сводный",
+      "provisioned": true,
+      "folder": "Продажи"
+    },
+    "lab2-node-full": {
+      "title": "Node Exporter Full — 1860",
+      "provisioned": true,
+      "folder": "Сообщество"
+    },
+    "lab2-postgres-exporter": {
+      "title": "PostgreSQL Database — 9628 (адаптация)",
+      "provisioned": true,
+      "folder": "Сообщество"
+    }
+  },
+  "server_panels": [
+    {
+      "title": "CPU, %",
+      "type": "timeseries",
+      "frames": 2
+    },
+    {
+      "title": "Доступность целей",
+      "type": "stat",
+      "frames": 4
+    },
+    {
+      "title": "Занятая память, %",
+      "type": "gauge",
+      "frames": 2
+    },
+    {
+      "title": "Свободно на корневых файловых системах",
+      "type": "bargauge",
+      "frames": 2
+    },
+    {
+      "title": "Цели и длительность сбора",
+      "type": "table",
+      "frames": 4
+    }
+  ],
+  "targets": [
+    {
+      "instance": "node-exporter:9100",
+      "health": "up"
+    },
+    {
+      "instance": "node-exporter-2:9100",
+      "health": "up"
+    },
+    {
+      "instance": "postgres-exporter:9187",
+      "health": "up"
+    },
+    {
+      "instance": "localhost:9090",
+      "health": "up"
+    }
+  ],
+  "alert_rules": {
+    "status": "success",
+    "data": {
+      "groups": [
+        {
+          "name": "lab2-30s",
+          "file": "Учебные алерты",
+          "folderUid": "lab2-alerts",
+          "rules": [
+            {
+              "state": "inactive",
+              "name": "NodeDown",
+              "query": "up{job=\"node\"}",
+              "queriedDatasourceUIDs": [
+                "prometheus"
+              ],
+              "duration": 60,
+              "annotations": {
+                "summary": "node_exporter недоступен"
+              },
+              "alerts": [
+                {
+                  "labels": {
+                    "__name__": "up",
+                    "alertname": "NodeDown",
+                    "env": "lab2",
+                    "grafana_folder": "Учебные алерты",
+                    "instance": "node-exporter-2:9100",
+                    "job": "node",
+                    "lab": "lab2",
+                    "severity": "critical",
+                    "team": "jpopova66"
+                  },
+                  "annotations": {
+                    "summary": "node_exporter недоступен"
+                  },
+                  "state": "Normal",
+                  "activeAt": "2026-12-09T17:58:30Z",
+                  "value": ""
+                },
+                {
+                  "labels": {
+                    "__name__": "up",
+                    "alertname": "NodeDown",
+                    "env": "lab2",
+                    "grafana_folder": "Учебные алерты",
+                    "instance": "node-exporter:9100",
+                    "job": "node",
+                    "lab": "lab2",
+                    "severity": "critical",
+                    "team": "jpopova66"
+                  },
+                  "annotations": {
+                    "summary": "node_exporter недоступен"
+                  },
+                  "state": "Normal",
+                  "activeAt": "2026-12-09T18:00:00Z",
+                  "value": ""
+                }
+              ],
+              "totals": {
+                "normal": 2
+              },
+              "totalsFiltered": {
+                "normal": 2
+              },
+              "uid": "lab2-node-down",
+              "folderUid": "lab2-alerts",
+              "labels": {
+                "lab": "lab2",
+                "severity": "critical"
+              },
+              "health": "ok",
+              "type": "alerting",
+              "lastEvaluation": "2026-12-09T18:12:30Z",
+              "evaluationTime": 0.003904272,
+              "isPaused": false,
+              "provenance": "file"
+            }
+          ],
+          "totals": {
+            "inactive": 1
+          },
+          "interval": 30,
+          "lastEvaluation": "2026-12-09T18:12:30Z",
+          "evaluationTime": 0.003904272
+        }
+      ],
+      "totals": {
+        "inactive": 1
+      }
+    }
+  },
+  "viewer": {
+    "dashboard_status": 200,
+    "viewer_can_edit": false,
+    "viewer_can_save": false,
+    "folder_uid": "production",
+    "folder_update_status": 403,
+    "folder_update_response": {
+      "accessErrorId": "ACE6271844757",
+      "message": "You'll need additional permissions to perform this action. Permissions needed: folders:write",
+      "title": "Access denied"
+    },
+    "admin_endpoint": "/api/admin/settings",
+    "admin_endpoint_status": 403,
+    "admin_response": {
+      "accessErrorId": "ACE1930613644",
+      "message": "You'll need additional permissions to perform this action. Permissions needed: settings:read",
+      "title": "Access denied"
+    }
+  },
+  "snapshot": {
+    "snapshot_is_public": true,
+    "snapshot_meta": {
+      "isSnapshot": true,
+      "type": "snapshot",
+      "canSave": false,
+      "canEdit": false,
+      "canAdmin": false,
+      "canStar": false,
+      "canDelete": false,
+      "slug": "",
+      "url": "",
+      "expires": "2076-11-26T18:10:39Z",
+      "created": "2026-12-09T18:10:39Z",
+      "updated": "0001-01-01T00:00:00Z",
+      "updatedBy": "",
+      "createdBy": "",
+      "version": 0,
+      "hasAcl": false,
+      "isFolder": false,
+      "folderId": 0,
+      "folderUid": "",
+      "folderTitle": "",
+      "folderUrl": "",
+      "provisioned": false,
+      "provisionedExternalId": "",
+      "annotationsPermissions": null
+    },
+    "unauthenticated_live_dashboard_status": 401,
+    "snapshot_data_unchanged": true,
+    "snapshot_data_sha256": "137e74fa310caae31337a1c1cd94c29073ddd2dcc853971a027dc6a69d2344f2",
+    "live_query_requests": 0,
+    "body": "Skip to main content\nGrafana\nСервер — учебный снапшот\nSearch...\nctrl+k\nSign in\nCPU, %\nnode-exporter-2:9100\nnode-exporter:9100\nДоступность целей\nlocalhost:9090\nUP\nnode-exporter-2:9100\nUP\nnode-exporter:9100\nUP\npostgres-exporter:9187\nUP\nЗанятая память, %\n9.82%\nnode-exporter-2:9100\n9.82%\nnode-exporter:9100\nСвободно на корневых файловых системах\nnode-exporter-2:9100\n16.7 GB\nnode-exporter:9100\n16.7 GB\nЦели и длительность сбора\nTime\n__name__\nenv\ninstance\njob\nteam\nValue\n2026-12-09 21:10:39.325\nscrape_duration_seconds\nlocalhost:9090\nprometheus\n6.04 ms\n2026-12-09 21:10:39.325\nscrape_duration_seconds\nlab2\nnode-exporter-2:9100\nnode\njpopova66\n33.6 ms\n2026-12-09 21:10:39.325\nscrape_duration_seconds\nlab2\nnode-exporter:9100\nnode\njpopova66\n35.5 ms\n2026-12-09 21:10:39.325\nscrape_duration_seconds\npostgres-exporter:9187\npostgres\n29.1 ms"
+  },
+  "annotations": [
+    {
+      "id": 5,
+      "dashboardId": 519622691442688,
+      "dashboardUID": "lab2-server",
+      "panelId": 1,
+      "userUID": "bg6rxzs2w3aiof",
+      "created": 1796839200766,
+      "updated": 1796839200766,
+      "time": 1796839200755,
+      "timeEnd": 1796839200755,
+      "text": "Нагрузочный тест",
+      "tags": [
+        "lab2",
+        "load"
+      ],
+      "login": "admin",
+      "email": "admin@localhost",
+      "avatarUrl": "/avatar/7ba684f146c9445720e4b9a8d6ed775de4804bc2dbe01fb6490b8cce05db9f43",
+      "data": {}
+    },
+    {
+      "id": 3,
+      "dashboardId": 519622691442688,
+      "dashboardUID": "lab2-server",
+      "panelId": 1,
+      "userUID": "bg6rxzs2w3aiof",
+      "created": 1796839175154,
+      "updated": 1796839175154,
+      "time": 1796839175125,
+      "timeEnd": 1796839175125,
+      "text": "Проверка нагрузки",
+      "tags": [
+        "lab2",
+        "load"
+      ],
+      "login": "admin",
+      "email": "admin@localhost",
+      "avatarUrl": "/avatar/7ba684f146c9445720e4b9a8d6ed775de4804bc2dbe01fb6490b8cce05db9f43",
+      "data": {}
+    }
+  ],
+  "result": "PASS"
+}

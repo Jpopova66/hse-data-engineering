@@ -1,0 +1,54 @@
+{
+  "key": "MgpAWhrU8qqocOAr3SWhbrusGC9vnYXN",
+  "url": "http://localhost:3001/dashboard/snapshot/MgpAWhrU8qqocOAr3SWhbrusGC9vnYXN",
+  "panels": [
+    {
+      "panel_id": 1,
+      "title": "CPU, %",
+      "frames": 2,
+      "rows": [
+        361,
+        341
+      ]
+    },
+    {
+      "panel_id": 2,
+      "title": "Доступность целей",
+      "frames": 4,
+      "rows": [
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "panel_id": 3,
+      "title": "Занятая память, %",
+      "frames": 2,
+      "rows": [
+        1,
+        1
+      ]
+    },
+    {
+      "panel_id": 4,
+      "title": "Свободно на корневых файловых системах",
+      "frames": 2,
+      "rows": [
+        1,
+        1
+      ]
+    },
+    {
+      "panel_id": 5,
+      "title": "Цели и длительность сбора",
+      "frames": 1,
+      "rows": [
+        4
+      ]
+    }
+  ],
+  "from": "2026-12-09T17:40:39.325000Z",
+  "to": "2026-12-09T18:10:39.325000Z"
+}

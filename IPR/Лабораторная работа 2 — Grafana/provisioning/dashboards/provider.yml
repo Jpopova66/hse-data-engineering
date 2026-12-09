@@ -1,0 +1,30 @@
+apiVersion: 1
+providers:
+  - name: server
+    orgId: 1
+    folder: Production
+    folderUid: production
+    type: file
+    disableDeletion: false
+    allowUiUpdates: false
+    updateIntervalSeconds: 5
+    options:
+      path: /var/lib/grafana/dashboards/server
+  - name: analytics
+    orgId: 1
+    folder: Продажи
+    folderUid: lab2-analytics
+    type: file
+    allowUiUpdates: false
+    updateIntervalSeconds: 5
+    options:
+      path: /var/lib/grafana/dashboards/analytics
+  - name: community
+    orgId: 1
+    folder: Сообщество
+    folderUid: lab2-community
+    type: file
+    allowUiUpdates: false
+    updateIntervalSeconds: 5
+    options:
+      path: /var/lib/grafana/dashboards/community

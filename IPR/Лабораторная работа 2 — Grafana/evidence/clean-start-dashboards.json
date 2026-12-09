@@ -1,0 +1,108 @@
+[
+  {
+    "id": 519623786156032,
+    "uid": "lab2-node-full",
+    "orgId": 1,
+    "title": "Node Exporter Full — 1860",
+    "uri": "db/node-exporter-full-e28094-1860",
+    "url": "/d/lab2-node-full/node-exporter-full-e28094-1860",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "linux"
+    ],
+    "isStarred": false,
+    "folderId": 519623311798272,
+    "folderUid": "lab2-community",
+    "folderTitle": "Сообщество",
+    "folderUrl": "/dashboards/f/lab2-community/soobschestvo",
+    "sortMeta": 0,
+    "isDeleted": false
+  },
+  {
+    "id": 519624121700352,
+    "uid": "lab2-postgres-exporter",
+    "orgId": 1,
+    "title": "PostgreSQL Database — 9628 (адаптация)",
+    "uri": "db/postgresql-database-e28094-9628-adaptacija",
+    "url": "/d/lab2-postgres-exporter/postgresql-database-e28094-9628-adaptacija",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "db",
+      "postgres",
+      "stats"
+    ],
+    "isStarred": false,
+    "description": "This dashboard works with postgres_exporter for prometheus",
+    "folderId": 519623311798272,
+    "folderUid": "lab2-community",
+    "folderTitle": "Сообщество",
+    "folderUrl": "/dashboards/f/lab2-community/soobschestvo",
+    "sortMeta": 0,
+    "isDeleted": false
+  },
+  {
+    "id": 519623035375616,
+    "uid": "lab2-sales",
+    "orgId": 1,
+    "title": "Продажи магазина",
+    "uri": "db/prodazhi-magazina",
+    "url": "/d/lab2-sales/prodazhi-magazina",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "HSE",
+      "lab2"
+    ],
+    "isStarred": false,
+    "folderId": 519622821064704,
+    "folderUid": "lab2-analytics",
+    "folderTitle": "Продажи",
+    "folderUrl": "/dashboards/f/lab2-analytics/prodazhi",
+    "sortMeta": 0,
+    "isDeleted": false
+  },
+  {
+    "id": 519623211536384,
+    "uid": "lab2-summary",
+    "orgId": 1,
+    "title": "Сводный",
+    "uri": "db/svodnyj",
+    "url": "/d/lab2-summary/svodnyj",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "HSE",
+      "lab2"
+    ],
+    "isStarred": false,
+    "folderId": 519622821064704,
+    "folderUid": "lab2-analytics",
+    "folderTitle": "Продажи",
+    "folderUrl": "/dashboards/f/lab2-analytics/prodazhi",
+    "sortMeta": 0,
+    "isDeleted": false
+  },
+  {
+    "id": 519622691442688,
+    "uid": "lab2-server",
+    "orgId": 1,
+    "title": "Сервер",
+    "uri": "db/server",
+    "url": "/d/lab2-server/server",
+    "slug": "",
+    "type": "dash-db",
+    "tags": [
+      "HSE",
+      "lab2"
+    ],
+    "isStarred": false,
+    "folderId": 519622506491904,
+    "folderUid": "lab2-provisioned",
+    "folderTitle": "Lab",
+    "folderUrl": "/dashboards/f/lab2-provisioned/lab",
+    "sortMeta": 0,
+    "isDeleted": false
+  }
+]

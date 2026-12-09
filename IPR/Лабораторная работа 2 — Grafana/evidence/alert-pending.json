@@ -1,0 +1,94 @@
+{
+  "status": "success",
+  "data": {
+    "groups": [
+      {
+        "name": "lab2-30s",
+        "file": "Учебные алерты",
+        "folderUid": "lab2-alerts",
+        "rules": [
+          {
+            "state": "pending",
+            "name": "NodeDown",
+            "query": "up{job=\"node\"}",
+            "queriedDatasourceUIDs": [
+              "prometheus"
+            ],
+            "duration": 60,
+            "annotations": {
+              "summary": "node_exporter недоступен"
+            },
+            "alerts": [
+              {
+                "labels": {
+                  "__name__": "up",
+                  "alertname": "NodeDown",
+                  "env": "lab2",
+                  "grafana_folder": "Учебные алерты",
+                  "instance": "node-exporter:9100",
+                  "job": "node",
+                  "lab": "lab2",
+                  "severity": "critical",
+                  "team": "jpopova66"
+                },
+                "annotations": {
+                  "summary": "node_exporter недоступен"
+                },
+                "state": "Pending",
+                "activeAt": "2026-12-09T17:58:30Z",
+                "value": "1e+00"
+              },
+              {
+                "labels": {
+                  "__name__": "up",
+                  "alertname": "NodeDown",
+                  "env": "lab2",
+                  "grafana_folder": "Учебные алерты",
+                  "instance": "node-exporter-2:9100",
+                  "job": "node",
+                  "lab": "lab2",
+                  "severity": "critical",
+                  "team": "jpopova66"
+                },
+                "annotations": {
+                  "summary": "node_exporter недоступен"
+                },
+                "state": "Normal",
+                "activeAt": "2026-12-09T17:58:30Z",
+                "value": ""
+              }
+            ],
+            "totals": {
+              "normal": 1,
+              "pending": 1
+            },
+            "totalsFiltered": {
+              "normal": 1,
+              "pending": 1
+            },
+            "uid": "lab2-node-down",
+            "folderUid": "lab2-alerts",
+            "labels": {
+              "lab": "lab2",
+              "severity": "critical"
+            },
+            "health": "ok",
+            "type": "alerting",
+            "lastEvaluation": "2026-12-09T17:58:30Z",
+            "evaluationTime": 0.011137303,
+            "isPaused": false
+          }
+        ],
+        "totals": {
+          "pending": 1
+        },
+        "interval": 30,
+        "lastEvaluation": "2026-12-09T17:58:30Z",
+        "evaluationTime": 0.011137303
+      }
+    ],
+    "totals": {
+      "pending": 1
+    }
+  }
+}

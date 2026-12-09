@@ -1,0 +1,12 @@
+{
+  "users": {
+    "allow_sign_up": "false",
+    "default_theme": "light"
+  },
+  "server": {
+    "root_url": "http://localhost:3001/"
+  },
+  "smtp_enabled": "false",
+  "new_password_accepted_after_explicit_change": true,
+  "old_password_accepted_after_explicit_change": false
+}

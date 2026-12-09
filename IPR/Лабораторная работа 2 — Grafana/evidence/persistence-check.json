@@ -1,0 +1,15 @@
+{
+  "before_source_uids": [
+    "delivery-mysql",
+    "shop-pg",
+    "prometheus"
+  ],
+  "after_source_uids": [
+    "delivery-mysql",
+    "shop-pg",
+    "prometheus"
+  ],
+  "before_dashboard_uid": "lab2-server",
+  "after_dashboard_uid": "lab2-server",
+  "after_panel_count": 5
+}

@@ -1,0 +1,73 @@
+name: hse-monitoring-lab2
+x-node: &node
+  image: prom/node-exporter:v1.13.1
+  command: ["--path.rootfs=/host", "--collector.filesystem.fs-types-exclude=^(autofs|binfmt_misc|bpf|cgroup2?|configfs|debugfs|devpts|devtmpfs|efivarfs|fusectl|hugetlbfs|iso9660|mqueue|nsfs|proc|procfs|pstore|rpc_pipefs|securityfs|selinuxfs|squashfs|sysfs|tracefs)$"]
+  volumes: ["/:/host:ro"]
+  pid: host
+services:
+  prometheus:
+    image: prom/prometheus:v3.8.0
+    ports: ["127.0.0.1:9091:9090"]
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.retention.time=7d"]
+    volumes:
+      - ./config:/etc/prometheus:ro
+      - prometheus-data:/prometheus
+  node-exporter:
+    <<: *node
+  node-exporter-2:
+    <<: *node
+  grafana:
+    image: grafana/grafana:13.3
+    ports: ["127.0.0.1:3001:3000"]
+    environment:
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD}
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_USERS_DEFAULT_THEME: light
+      GF_SMTP_ENABLED: "false"
+      GF_SERVER_ROOT_URL: http://localhost:3001/
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+    volumes:
+      - grafana-data:/var/lib/grafana
+      - ./provisioning:/etc/grafana/provisioning:ro
+      - ./dashboards:/var/lib/grafana/dashboards:ro
+    depends_on:
+      db: {condition: service_healthy}
+      mysql: {condition: service_healthy}
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: shop
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+      - pg-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d shop"]
+      interval: 5s
+      retries: 30
+  mysql:
+    image: mysql:8.0
+    environment:
+      MYSQL_DATABASE: delivery
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+    volumes:
+      - ./mysql-init.sql:/docker-entrypoint-initdb.d/mysql-init.sql:ro
+      - mysql-data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", "mysqladmin ping -h localhost -p$$MYSQL_ROOT_PASSWORD --silent"]
+      interval: 5s
+      retries: 60
+  postgres-exporter:
+    image: quay.io/prometheuscommunity/postgres-exporter:v0.17.1
+    command: ["--collector.postmaster"]
+    environment:
+      DATA_SOURCE_NAME: postgresql://postgres:${POSTGRES_PASSWORD}@db:5432/shop?sslmode=disable
+    depends_on:
+      db: {condition: service_healthy}
+volumes:
+  prometheus-data:
+  grafana-data:
+  pg-data:
+  mysql-data:
+

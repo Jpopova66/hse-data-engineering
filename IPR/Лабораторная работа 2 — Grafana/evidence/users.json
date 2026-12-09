@@ -1,0 +1,36 @@
+[
+  {
+    "orgId": 1,
+    "userId": 1,
+    "uid": "bg6rxzs2w3aiof",
+    "email": "admin@localhost",
+    "name": "",
+    "avatarUrl": "/avatar/7ba684f146c9445720e4b9a8d6ed775de4804bc2dbe01fb6490b8cce05db9f43",
+    "login": "admin",
+    "role": "Admin",
+    "lastSeenAt": "2026-12-09T17:52:27Z",
+    "created": "2026-12-09T17:52:21Z",
+    "lastSeenAtAge": "5 minutes",
+    "isDisabled": false,
+    "authLabels": null,
+    "isExternallySynced": false,
+    "isProvisioned": false
+  },
+  {
+    "orgId": 1,
+    "userId": 2,
+    "uid": "bg6ryiamcmmm8a",
+    "email": "ivan@example.com",
+    "name": "Ivan Viewer",
+    "avatarUrl": "/avatar/7540acb4f04b207c72715708ef0f417c9876b12a94a08173834874d3a3fc7446",
+    "login": "ivan",
+    "role": "Viewer",
+    "lastSeenAt": "2016-12-09T17:58:07Z",
+    "created": "2026-12-09T17:58:07Z",
+    "lastSeenAtAge": "10 years",
+    "isDisabled": false,
+    "authLabels": null,
+    "isExternallySynced": false,
+    "isProvisioned": false
+  }
+]

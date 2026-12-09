@@ -1,0 +1,223 @@
+{
+  "results": {
+    "A": {
+      "status": 200,
+      "frames": [
+        {
+          "schema": {
+            "refId": "A",
+            "meta": {
+              "type": "numeric-multi",
+              "typeVersion": [
+                0,
+                1
+              ],
+              "custom": {
+                "calculatedMinStep": 5000,
+                "resultType": "vector"
+              },
+              "executedQueryString": "Expr: up\nStep: 5s"
+            },
+            "fields": [
+              {
+                "name": "Time",
+                "type": "time",
+                "typeInfo": {
+                  "frame": "time.Time"
+                },
+                "config": {
+                  "interval": 5000
+                }
+              },
+              {
+                "name": "up",
+                "type": "number",
+                "typeInfo": {
+                  "frame": "float64"
+                },
+                "labels": {
+                  "__name__": "up",
+                  "instance": "localhost:9090",
+                  "job": "prometheus"
+                },
+                "config": {
+                  "displayNameFromDS": "localhost:9090"
+                }
+              }
+            ]
+          },
+          "data": {
+            "values": [
+              [
+                1796838442527
+              ],
+              [
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "schema": {
+            "refId": "A",
+            "meta": {
+              "type": "numeric-multi",
+              "typeVersion": [
+                0,
+                1
+              ],
+              "custom": {
+                "resultType": "vector"
+              }
+            },
+            "fields": [
+              {
+                "name": "Time",
+                "type": "time",
+                "typeInfo": {
+                  "frame": "time.Time"
+                },
+                "config": {
+                  "interval": 5000
+                }
+              },
+              {
+                "name": "up",
+                "type": "number",
+                "typeInfo": {
+                  "frame": "float64"
+                },
+                "labels": {
+                  "__name__": "up",
+                  "env": "lab2",
+                  "instance": "node-exporter-2:9100",
+                  "job": "node",
+                  "team": "jpopova66"
+                },
+                "config": {
+                  "displayNameFromDS": "node-exporter-2:9100"
+                }
+              }
+            ]
+          },
+          "data": {
+            "values": [
+              [
+                1796838442527
+              ],
+              [
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "schema": {
+            "refId": "A",
+            "meta": {
+              "type": "numeric-multi",
+              "typeVersion": [
+                0,
+                1
+              ],
+              "custom": {
+                "resultType": "vector"
+              }
+            },
+            "fields": [
+              {
+                "name": "Time",
+                "type": "time",
+                "typeInfo": {
+                  "frame": "time.Time"
+                },
+                "config": {
+                  "interval": 5000
+                }
+              },
+              {
+                "name": "up",
+                "type": "number",
+                "typeInfo": {
+                  "frame": "float64"
+                },
+                "labels": {
+                  "__name__": "up",
+                  "env": "lab2",
+                  "instance": "node-exporter:9100",
+                  "job": "node",
+                  "team": "jpopova66"
+                },
+                "config": {
+                  "displayNameFromDS": "node-exporter:9100"
+                }
+              }
+            ]
+          },
+          "data": {
+            "values": [
+              [
+                1796838442527
+              ],
+              [
+                1
+              ]
+            ]
+          }
+        },
+        {
+          "schema": {
+            "refId": "A",
+            "meta": {
+              "type": "numeric-multi",
+              "typeVersion": [
+                0,
+                1
+              ],
+              "custom": {
+                "resultType": "vector"
+              }
+            },
+            "fields": [
+              {
+                "name": "Time",
+                "type": "time",
+                "typeInfo": {
+                  "frame": "time.Time"
+                },
+                "config": {
+                  "interval": 5000
+                }
+              },
+              {
+                "name": "up",
+                "type": "number",
+                "typeInfo": {
+                  "frame": "float64"
+                },
+                "labels": {
+                  "__name__": "up",
+                  "instance": "postgres-exporter:9187",
+                  "job": "postgres"
+                },
+                "config": {
+                  "displayNameFromDS": "postgres-exporter:9187"
+                }
+              }
+            ]
+          },
+          "data": {
+            "values": [
+              [
+                1796838442527
+              ],
+              [
+                1
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

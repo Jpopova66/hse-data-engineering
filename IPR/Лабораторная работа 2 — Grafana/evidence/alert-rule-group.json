@@ -1,0 +1,113 @@
+{
+  "title": "lab2-30s",
+  "folderUid": "lab2-alerts",
+  "interval": 30,
+  "rules": [
+    {
+      "id": 1,
+      "uid": "lab2-node-down",
+      "orgID": 1,
+      "folderUID": "lab2-alerts",
+      "ruleGroup": "lab2-30s",
+      "title": "NodeDown",
+      "condition": "C",
+      "data": [
+        {
+          "refId": "A",
+          "queryType": "",
+          "relativeTimeRange": {
+            "from": 60,
+            "to": 0
+          },
+          "datasourceUid": "prometheus",
+          "model": {
+            "datasource": {
+              "type": "prometheus",
+              "uid": "prometheus"
+            },
+            "expr": "up{job=\"node\"}",
+            "instant": false,
+            "intervalMs": 5000,
+            "maxDataPoints": 43200,
+            "range": true,
+            "refId": "A"
+          }
+        },
+        {
+          "refId": "B",
+          "queryType": "",
+          "relativeTimeRange": {
+            "from": 0,
+            "to": 0
+          },
+          "datasourceUid": "__expr__",
+          "model": {
+            "expression": "A",
+            "intervalMs": 1000,
+            "maxDataPoints": 43200,
+            "reducer": "last",
+            "refId": "B",
+            "settings": {
+              "mode": "dropNN"
+            },
+            "type": "reduce"
+          }
+        },
+        {
+          "refId": "C",
+          "queryType": "",
+          "relativeTimeRange": {
+            "from": 0,
+            "to": 0
+          },
+          "datasourceUid": "__expr__",
+          "model": {
+            "conditions": [
+              {
+                "evaluator": {
+                  "params": [
+                    1
+                  ],
+                  "type": "lt"
+                },
+                "operator": {
+                  "type": "and"
+                },
+                "query": {
+                  "params": [
+                    "C"
+                  ]
+                },
+                "reducer": {
+                  "params": [],
+                  "type": "last"
+                },
+                "type": "query"
+              }
+            ],
+            "expression": "B",
+            "intervalMs": 1000,
+            "maxDataPoints": 43200,
+            "refId": "C",
+            "type": "threshold"
+          }
+        }
+      ],
+      "updated": "2026-12-09T17:58:08Z",
+      "noDataState": "NoData",
+      "execErrState": "Error",
+      "annotations": {
+        "summary": "node_exporter недоступен"
+      },
+      "labels": {
+        "lab": "lab2",
+        "severity": "critical"
+      },
+      "isPaused": false,
+      "notification_settings": null,
+      "record": null,
+      "for": "1m",
+      "keep_firing_for": "0s"
+    }
+  ]
+}

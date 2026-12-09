@@ -1,0 +1,46 @@
+{
+  "status": "success",
+  "data": {
+    "groups": [
+      {
+        "name": "lab2-30s",
+        "file": "Учебные алерты",
+        "folderUid": "lab2-alerts",
+        "rules": [
+          {
+            "state": "inactive",
+            "name": "NodeDown",
+            "query": "up{job=\"node\"}",
+            "queriedDatasourceUIDs": [
+              "prometheus"
+            ],
+            "duration": 60,
+            "annotations": {
+              "summary": "node_exporter недоступен"
+            },
+            "uid": "lab2-node-down",
+            "folderUid": "lab2-alerts",
+            "labels": {
+              "lab": "lab2",
+              "severity": "critical"
+            },
+            "health": "ok",
+            "type": "alerting",
+            "lastEvaluation": "0001-01-01T00:00:00Z",
+            "evaluationTime": 0,
+            "isPaused": false
+          }
+        ],
+        "totals": {
+          "inactive": 1
+        },
+        "interval": 30,
+        "lastEvaluation": "0001-01-01T00:00:00Z",
+        "evaluationTime": 0
+      }
+    ],
+    "totals": {
+      "inactive": 1
+    }
+  }
+}

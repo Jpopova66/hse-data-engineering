@@ -1,0 +1,241 @@
+{
+  "revenue": {
+    "results": {
+      "A": {
+        "status": 200,
+        "frames": [
+          {
+            "schema": {
+              "refId": "A",
+              "meta": {
+                "typeVersion": [
+                  0,
+                  0
+                ],
+                "executedQueryString": "SELECT date_trunc('month',o.order_date) AS time,\nSUM(o.quantity*p.price) AS revenue FROM orders o\nJOIN products p ON p.id=o.product_id GROUP BY 1 ORDER BY 1;"
+              },
+              "fields": [
+                {
+                  "name": "Time",
+                  "type": "time",
+                  "typeInfo": {
+                    "frame": "time.Time",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "revenue",
+                  "type": "number",
+                  "typeInfo": {
+                    "frame": "float64",
+                    "nullable": true
+                  }
+                }
+              ]
+            },
+            "data": {
+              "values": [
+                [
+                  1780272000000,
+                  1782864000000,
+                  1785542400000,
+                  1788220800000,
+                  1790812800000,
+                  1793491200000
+                ],
+                [
+                  7077240,
+                  6701080,
+                  7729880,
+                  7438030,
+                  9577050,
+                  8823350
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "top_products": {
+    "results": {
+      "A": {
+        "status": 200,
+        "frames": [
+          {
+            "schema": {
+              "refId": "A",
+              "meta": {
+                "typeVersion": [
+                  0,
+                  0
+                ],
+                "executedQueryString": "SELECT p.name AS product,SUM(o.quantity*p.price) AS revenue\nFROM orders o JOIN products p ON p.id=o.product_id\nGROUP BY p.name ORDER BY revenue DESC LIMIT 10;"
+              },
+              "fields": [
+                {
+                  "name": "product",
+                  "type": "string",
+                  "typeInfo": {
+                    "frame": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "revenue",
+                  "type": "number",
+                  "typeInfo": {
+                    "frame": "float64",
+                    "nullable": true
+                  }
+                }
+              ]
+            },
+            "data": {
+              "values": [
+                [
+                  "Ноутбук Pro",
+                  "Смартфон X1",
+                  "Велосипед",
+                  "Наушники Air",
+                  "Куртка зимняя",
+                  "Джинсы",
+                  "Гантели 10 кг",
+                  "Футболка",
+                  "Коврик для йоги",
+                  "Учебник по SQL"
+                ],
+                [
+                  22047550,
+                  8697100,
+                  7821870,
+                  2205240,
+                  2187810,
+                  1260840,
+                  1043510,
+                  487230,
+                  434070,
+                  359910
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "city_average": {
+    "results": {
+      "A": {
+        "status": 200,
+        "frames": [
+          {
+            "schema": {
+              "refId": "A",
+              "meta": {
+                "typeVersion": [
+                  0,
+                  0
+                ],
+                "executedQueryString": "SELECT o.city,ROUND(AVG(o.quantity*p.price),2) AS avg_check\nFROM orders o JOIN products p ON p.id=o.product_id\nGROUP BY o.city ORDER BY avg_check DESC;"
+              },
+              "fields": [
+                {
+                  "name": "city",
+                  "type": "string",
+                  "typeInfo": {
+                    "frame": "string",
+                    "nullable": true
+                  }
+                },
+                {
+                  "name": "avg_check",
+                  "type": "number",
+                  "typeInfo": {
+                    "frame": "float64",
+                    "nullable": true
+                  }
+                }
+              ]
+            },
+            "data": {
+              "values": [
+                [
+                  "Москва",
+                  "Казань",
+                  "Новосибирск",
+                  "Санкт-Петербург",
+                  "Екатеринбург"
+                ],
+                [
+                  37833.4,
+                  34746.59,
+                  30700.7,
+                  30023.88,
+                  28556.52
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "deliveries": {
+    "results": {
+      "A": {
+        "status": 200,
+        "frames": [
+          {
+            "schema": {
+              "refId": "A",
+              "meta": {
+                "typeVersion": [
+                  0,
+                  0
+                ],
+                "executedQueryString": "SELECT district,SUM(orders_count) AS orders FROM deliveries\nGROUP BY district ORDER BY orders DESC;"
+              },
+              "fields": [
+                {
+                  "name": "district",
+                  "type": "string",
+                  "typeInfo": {
+                    "frame": "string"
+                  }
+                },
+                {
+                  "name": "orders",
+                  "type": "number",
+                  "typeInfo": {
+                    "frame": "float64",
+                    "nullable": true
+                  }
+                }
+              ]
+            },
+            "data": {
+              "values": [
+                [
+                  "Центр",
+                  "Юг",
+                  "Восток",
+                  "Север",
+                  "Запад"
+                ],
+                [
+                  786,
+                  680,
+                  679,
+                  625,
+                  566
+                ]
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

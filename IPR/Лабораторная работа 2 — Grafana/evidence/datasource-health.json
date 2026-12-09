@@ -1,0 +1,20 @@
+{
+  "prometheus": {
+    "details": {
+      "application": "Prometheus",
+      "features": {
+        "rulerApiEnabled": false
+      }
+    },
+    "message": "Successfully queried the Prometheus API.",
+    "status": "OK"
+  },
+  "shop-pg": {
+    "message": "Database Connection OK",
+    "status": "OK"
+  },
+  "delivery-mysql": {
+    "message": "Database Connection OK",
+    "status": "OK"
+  }
+}

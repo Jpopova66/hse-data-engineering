@@ -1,0 +1,18 @@
+{
+  "deleted_volume": "hse-monitoring-lab2_grafana-data",
+  "before_sources": 3,
+  "before_dashboards": 5,
+  "after_sources": 3,
+  "after_dashboards": 5,
+  "restored_server_uid": "lab2-server",
+  "server_panels": 5,
+  "provisioned": true,
+  "ui_save_blocked": true,
+  "ui_save_response": "POST /api/dashboards/db: 400 {\"message\":\"Cannot save provisioned dashboard\"}",
+  "folder": "Lab",
+  "source_uids": [
+    "delivery-mysql",
+    "shop-pg",
+    "prometheus"
+  ]
+}

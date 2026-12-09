@@ -1,0 +1,62 @@
+[
+  {
+    "id": 3,
+    "uid": "delivery-mysql",
+    "orgId": 1,
+    "name": "MySQL delivery",
+    "type": "mysql",
+    "typeName": "MySQL",
+    "typeLogoUrl": "public/plugins/mysql/img/mysql_logo.svg",
+    "access": "proxy",
+    "url": "mysql:3306",
+    "user": "root",
+    "database": "",
+    "basicAuth": false,
+    "isDefault": false,
+    "jsonData": {
+      "database": "delivery"
+    },
+    "readOnly": true
+  },
+  {
+    "id": 2,
+    "uid": "shop-pg",
+    "orgId": 1,
+    "name": "PostgreSQL shop",
+    "type": "grafana-postgresql-datasource",
+    "typeName": "PostgreSQL",
+    "typeLogoUrl": "public/plugins/grafana-postgresql-datasource/img/postgresql_logo.svg",
+    "access": "proxy",
+    "url": "db:5432",
+    "user": "postgres",
+    "database": "",
+    "basicAuth": false,
+    "isDefault": false,
+    "jsonData": {
+      "database": "shop",
+      "postgresVersion": 1600,
+      "sslmode": "disable"
+    },
+    "readOnly": true
+  },
+  {
+    "id": 1,
+    "uid": "prometheus",
+    "orgId": 1,
+    "name": "Prometheus",
+    "type": "prometheus",
+    "typeName": "Prometheus",
+    "typeLogoUrl": "public/plugins/prometheus/img/prometheus_logo.svg",
+    "access": "proxy",
+    "url": "http://prometheus:9090",
+    "user": "",
+    "database": "",
+    "basicAuth": false,
+    "isDefault": true,
+    "jsonData": {
+      "httpMethod": "POST",
+      "timeInterval": "5s"
+    },
+    "readOnly": true
+  }
+]

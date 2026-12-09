@@ -1,0 +1,16 @@
+{
+  "node_id": 1860,
+  "node_revision": 46,
+  "node_uid": "lab2-node-full",
+  "postgres_id": 9628,
+  "postgres_revision": 8,
+  "postgres_uid": "lab2-postgres-exporter",
+  "postgres_changes": [
+    "Removed Kubernetes-only namespace/release label matchers",
+    "Migrated legacy graph/singlestat panels to timeseries/stat",
+    "Selected standalone postgres exporter instance",
+    "Enabled postmaster collector",
+    "Mapped legacy stat units to current fieldConfig units",
+    "Removed rate() from process memory gauges"
+  ]
+}

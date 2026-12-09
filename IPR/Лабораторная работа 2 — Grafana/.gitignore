@@ -1,0 +1,8 @@
+.env
+.browser*
+*.log
+!evidence/*.log
+__pycache__/
+publish/
+
+.snapshot-private.json
