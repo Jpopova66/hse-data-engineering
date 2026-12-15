@@ -1,0 +1,12 @@
+Bash syntax: PASS
+./
+./main.py
+./VERSION
+./
+./main.py
+./VERSION
+1.0.0: hello from myapp
+Archive contents: PASS
+1.0.1: hello from myapp v1.0.1
+Archive contents: PASS
+Offline checks only. Artifactory HTTP operations were not rerun.

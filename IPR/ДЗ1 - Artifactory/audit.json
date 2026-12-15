@@ -1,0 +1,141 @@
+{
+  "checked_on": "2026-12-15",
+  "author": "Попова Юлия Валерьевна",
+  "source_repo": "vladoky/artifactory-lab-students",
+  "source_commit": "2d0aabcf80079340dd1a598292f8c48ec0d40d64",
+  "reviewed_repository": "Jpopova66/hse-data-engineering",
+  "reviewed_commit": "ddc2bfebcd718ed6f275eb4e5e9d3befb1b55b96",
+  "status": "All 15 mandatory report outputs present; historical evidence, no server rerun",
+  "requirements": [
+    {
+      "path": "task01-run/README.md",
+      "git_blob_sha": "f3be9b90ece7ef1f0422405f3ce10fc9cdc4d1e4"
+    },
+    {
+      "path": "task02-health/README.md",
+      "git_blob_sha": "47065bbd57f7fcf26654a237c443f95e20b3b888"
+    },
+    {
+      "path": "task03-login/README.md",
+      "git_blob_sha": "35c6bc61d3d5b1cd2474db946c5dec0d709f80d4"
+    },
+    {
+      "path": "task04-repo-ui/README.md",
+      "git_blob_sha": "f03239e9a4012267daae88f9d2343026d2e9c3e7"
+    },
+    {
+      "path": "task05-repo-api/README.md",
+      "git_blob_sha": "3621050ae8dc044ae35d82c65ec5bc863ec86a93"
+    },
+    {
+      "path": "task06-build-app/README.md",
+      "git_blob_sha": "2595d72a99c49cd494763b3c43ddb89194cbf28b"
+    },
+    {
+      "path": "task07-upload/README.md",
+      "git_blob_sha": "31362373a0e4c617bcf87bb4e66f85a67a03c06e"
+    },
+    {
+      "path": "task08-ui-artifact/README.md",
+      "git_blob_sha": "f7a3c414e8912a458fdf3ed227ef33b3744a569b"
+    },
+    {
+      "path": "task09-download/README.md",
+      "git_blob_sha": "b1a057057fcc561618f31b298f1ea4b2be75bce7"
+    },
+    {
+      "path": "task10-verify/README.md",
+      "git_blob_sha": "f8fed514aca9033e8d0f270e55af8d0c7fe66c02"
+    },
+    {
+      "path": "task11-new-version/README.md",
+      "git_blob_sha": "f70c85f0d76b5436248d32e7b73f70f932dd616b"
+    },
+    {
+      "path": "task12-file-info/README.md",
+      "git_blob_sha": "d60553155d37fd10a3b86ef8bb08b4f0d84d5a28"
+    },
+    {
+      "path": "task13-pipe/README.md",
+      "git_blob_sha": "170288428e4729f9ed0c75be922be56f74f625f4"
+    },
+    {
+      "path": "task14-checksum/README.md",
+      "git_blob_sha": "66bd81fc6f015f70c2d96420a1a9320d6ca5981d"
+    },
+    {
+      "path": "task15-aql/README.md",
+      "git_blob_sha": "0cc893ca5dbb88768df1e4c4b178bdfcb696bd13"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "evidence/task01.png",
+      "git_blob_sha": "3e508085e301d4cec3286d9f02331976b27a5be3"
+    },
+    {
+      "path": "evidence/task02-health.png",
+      "git_blob_sha": "157f3aeb5d3c6fa87f9eceea7c7db3ce72940e7d"
+    },
+    {
+      "path": "evidence/task02-ui.png",
+      "git_blob_sha": "261d103ac5ea5b41b5063e3b2cd97ae4f1fe59c3"
+    },
+    {
+      "path": "evidence/task03-password.png",
+      "git_blob_sha": "ada5dd1cc9666455c3473850fe2885b5d1d6de13"
+    },
+    {
+      "path": "evidence/task03-onboarding.png",
+      "git_blob_sha": "2b1fe5d8074e205696a6bb5e812c0e3a38c1fd0d"
+    },
+    {
+      "path": "evidence/task04.png",
+      "git_blob_sha": "01f3d2e8401ae794f48b841372949c81093b9215"
+    },
+    {
+      "path": "evidence/task05.png",
+      "git_blob_sha": "00d040ffbf6e752d174aa4815f647962fe628bae"
+    },
+    {
+      "path": "evidence/task06.txt",
+      "git_blob_sha": "ec5b842df893ada6722bead4923f2d4532a2774c"
+    },
+    {
+      "path": "evidence/task07.png",
+      "git_blob_sha": "c34fe1bfcb636c0a0ac8926fd051c6e0af44e82d"
+    },
+    {
+      "path": "evidence/task08.png",
+      "git_blob_sha": "ee680beb286859b8f3ee929179b60fc008270dac"
+    },
+    {
+      "path": "evidence/task09.png",
+      "git_blob_sha": "14b0fb343cf2a0299371f472388620f9a402a88b"
+    },
+    {
+      "path": "evidence/task10.txt",
+      "git_blob_sha": "fe648772d1e9c212fdff4421ba00652293958b01"
+    },
+    {
+      "path": "evidence/task11.png",
+      "git_blob_sha": "8407e88f0a0f1a5318872a530bfb9f3abb7c4be2"
+    },
+    {
+      "path": "evidence/task12.png",
+      "git_blob_sha": "3a8d425d59fbac729ed3295b3bd83588e0ec74f6"
+    },
+    {
+      "path": "evidence/task13.txt",
+      "git_blob_sha": "5c2f0a732211853aa5c0bc0dcbc4ea05169f0027"
+    },
+    {
+      "path": "evidence/task14.png",
+      "git_blob_sha": "34f9ef06f53120744b314dda1bf0a709fb330818"
+    },
+    {
+      "path": "evidence/task15.png",
+      "git_blob_sha": "0156ee22bbdc5918e858226fc8a1f0a2da3a1d9d"
+    }
+  ]
+}
