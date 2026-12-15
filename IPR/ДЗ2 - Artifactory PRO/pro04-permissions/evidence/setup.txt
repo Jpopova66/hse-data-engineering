@@ -1,0 +1,4 @@
+User developer and permission myapp-dev created through OSS UI.
+User has no groups and is not admin.
+Read=1, Deploy/Cache=1, Annotate=0, Delete/Overwrite=0, Manage=0.
+Password and UI login are disabled; the checks use a 15-minute user token inheriting these permissions.

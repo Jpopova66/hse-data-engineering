@@ -1,0 +1,46 @@
+name: Artifactory publish
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare application
+        env:
+          VERSION: ${{ github.run_number }}
+        run: |
+          mkdir -p myapp
+          printf "%s\n" "print('hello from CI')" > myapp/main.py
+          printf '%s\n' "$VERSION" > myapp/VERSION
+      - name: Package
+        env:
+          VERSION: ${{ github.run_number }}
+        run: tar -czf "myapp-$VERSION.tar.gz" -C myapp .
+      - name: Publish with checksum
+        env:
+          ART_URL: ${{ secrets.ART_URL }}
+          ART_USER: ${{ secrets.ART_USER }}
+          ART_PASSWORD: ${{ secrets.ART_PASSWORD }}
+          VERSION: ${{ github.run_number }}
+        run: |
+          set -euo pipefail
+          : "${ART_URL:?Set ART_URL secret}"
+          : "${ART_USER:?Set ART_USER secret}"
+          : "${ART_PASSWORD:?Set ART_PASSWORD secret}"
+          FILE="myapp-$VERSION.tar.gz"
+          SUM="$(sha256sum "$FILE" | cut -d' ' -f1)"
+          CODE=$(curl --silent --show-error --connect-timeout 15 --max-time 180 \
+            -o response.json -w '%{http_code}' \
+            --user "$ART_USER:$ART_PASSWORD" \
+            -H "X-Checksum-Sha256: $SUM" -T "$FILE" \
+            "${ART_URL%/}/myapp-local/myapp/$VERSION/myapp-$VERSION.tar.gz")
+          if [ "$CODE" != 201 ]; then
+            echo "Publication failed: HTTP $CODE"
+            exit 1
+          fi
+          echo "Published, HTTP $CODE"

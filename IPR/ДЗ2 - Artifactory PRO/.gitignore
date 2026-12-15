@@ -1,0 +1,7 @@
+.env
+*.key
+.netrc
+build/
+deploy/
+*.tar.gz
+.local*

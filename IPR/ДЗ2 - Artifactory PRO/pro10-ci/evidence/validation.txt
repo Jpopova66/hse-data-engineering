@@ -1,0 +1,5 @@
+Workflow YAML structure: PASS
+Shell steps executed locally (not GitHub Actions):
+Published, HTTP 201
+EXIT_CODE=0
+Hosted GitHub Actions run: not performed; no externally reachable common Artifactory server provided.

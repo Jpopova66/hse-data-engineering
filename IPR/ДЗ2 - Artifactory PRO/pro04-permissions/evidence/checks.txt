@@ -1,0 +1,11 @@
+Authentication: Bearer token for persistent user developer; password and UI login disabled.
+PUT developer-test/test.txt HTTP 201
+DELETE developer-test/test.txt HTTP 403
+{
+  "errors" : [ {
+    "status" : 403,
+    "message" : "Artifact deletion error: Not enough permissions to delete/overwrite all artifacts under 'myapp-local/developer-test/test.txt' (user: 'developer' needs DELETE permission)."
+  } ]
+}
+GET after denied DELETE HTTP 200; file still exists.
+Admin cleanup DELETE HTTP 204

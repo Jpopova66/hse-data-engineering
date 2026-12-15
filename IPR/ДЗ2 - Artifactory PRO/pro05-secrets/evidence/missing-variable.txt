@@ -1,0 +1,3 @@
+pro02-publish/../scripts/common.sh: line 6: ART_PASSWORD: Задайте переменную ART_PASSWORD
+
+EXIT_CODE=1

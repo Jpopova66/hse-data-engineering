@@ -1,0 +1,17 @@
+{
+  "repo" : "myapp-local",
+  "path" : "/myapp",
+  "created" : "2026-12-15T17:48:23.262Z",
+  "createdBy" : "admin",
+  "lastModified" : "2026-12-15T17:48:23.262Z",
+  "modifiedBy" : "admin",
+  "lastUpdated" : "2026-12-15T17:48:23.262Z",
+  "children" : [ {
+    "uri" : "/1.0.3",
+    "folder" : true
+  }, {
+    "uri" : "/1.0.4",
+    "folder" : true
+  } ],
+  "uri" : "http://localhost:8081/artifactory/api/storage/myapp-local/myapp"
+}

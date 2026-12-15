@@ -1,0 +1,4 @@
+Опубликовано 1.1.0: HTTP 201
+SHA-256 upload=22d7a5e4ac48409d707ab7a27eb3d50452fa10ddbbe2feacf11785fdafa64c76 download=22d7a5e4ac48409d707ab7a27eb3d50452fa10ddbbe2feacf11785fdafa64c76
+
+EXIT_CODE=0
